@@ -1,0 +1,463 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/nexa/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:03:03+00:00",
+  "status": "complete",
+  "slug": "nexa",
+  "name": "Nexa",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Plana Collection",
+  "finish": "Fenix and Laminate",
+  "opening_systems": "with handle, handleless and integrated",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "New Nexa Fenix and Laminate",
+  "summary": "Discover Nexa, the new modern kitchen by Cucine LUBE. Minimalist design and Fenix doors—the technological, anti-fingerprint, and regenerable material for a unique kitchen space.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/442/cat-Nexa.pdf?t=1797636098"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/443/st-Nexa.pdf?t=1797636098"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/nexa",
+  "delos": {
+    "name": "Nexa",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "Discover Nexa, the new modern kitchen by Cucine LUBE. Minimalist design and Fenix doors—the technological, anti-fingerprint, and regenerable material for a unique kitchen space.",
+    "asset_filename": "lube-kitchens-modern-nexa.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-nexa.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Nexa",
+      "source_url": "https://www.cucinelube.it/public/images/16613_01-nexa-compo-4.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16580_01-nexa-compo-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16581_02-nexa-compo-1.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16582_03-nexa-compo-1.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16583_04-nexa-compo-1.jpg",
+      "width": 792,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16584_05-nexa-compo-1.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16585_06-nexa-compo-1.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16586_07-nexa-compo-1.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16587_08-nexa-compo-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16772_nexa-composizione-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16590_01-nexa-compo-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16591_02-nexa-compo-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16592_03-nexa-compo-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16593_04-nexa-compo-2.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16594_05-nexa-compo-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16595_06-nexa-compo-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16596_07-nexa-compo-2.jpg",
+      "width": 1800,
+      "height": 1800
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16597_08-nexa-compo-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16773_nexa-composizione-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16598_01-nexa-compo-3.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16599_02-nexa-compo-3.jpg",
+      "width": 1920,
+      "height": 1079
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16600_03-nexa-compo-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16601_04-nexa-compo-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16602_05-nexa-compo-3.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16603_06-nexa-compo-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16774_nexa-composizione-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16606_02-nexa-compo-4.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16607_03-nexa-compo-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16608_04-nexa-compo-4.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16609_05-nexa-compo-4.jpg",
+      "width": 888,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16610_06-nexa-compo-4.jpg",
+      "width": 888,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16611_07-nexa-compo-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16612_08-nexa-compo-4.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16775_nexa-composizione-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16615_01-nexa-compo-5.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16616_02-nexa-compo-5.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16617_03-nexa-compo-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16618_04-nexa-compo-5.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16619_05-nexa-compo-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16620_06-nexa-compo-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16621_07-nexa-compo-5.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16776_nexa-composizione-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16623_01-nexa-compo-6.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16624_02-nexa-compo-6.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16625_03-nexa-compo-6.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16626_04-nexa-compo-6.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16627_05-nexa-compo-6.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16629_07-nexa-compo-6.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16630_08-nexa-compo-6.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16631_09-nexa-compo-6.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Nexa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16777_nexa-composizione-06.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 51,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/chairs/",
+  "source_section": "tables-and-chairs/chairs",
+  "scraped_at": "2026-12-19T12:06:48+00:00",
+  "status": "complete",
+  "slug": "callisia",
+  "name": "Callisia",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "chairs",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Chairs",
+  "delos_category": "Living",
+  "style": "Classic",
+  "collection": null,
+  "summary": "Callisia is a classic chair by LUBE with wood and lacquered finishes.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/callisia.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "chair",
+    "style": "Classic",
+    "materials": [
+      "Wood/Lacquered"
+    ],
+    "elements": [
+      "Chairs / Stools"
+    ],
+    "materials_en": [
+      "Wood/Lacquered"
+    ],
+    "elements_en": [
+      "Chair / Stool"
+    ],
+    "filter_ids": [
+      "1",
+      "13",
+      "9",
+      "7",
+      "8"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/chairs/callisia",
+  "delos": {
+    "name": "Callisia Chair",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Classic",
+    "description": "Callisia is a classic chair by LUBE with wood and lacquered finishes.",
+    "asset_filename": "lube-furniture-chairs-callisia.webp",
+    "image_url": "/images/catalog/lube-furniture-chairs-callisia.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Callisia - Chairs / Stools - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/callisia.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

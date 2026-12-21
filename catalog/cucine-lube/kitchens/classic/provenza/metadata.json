@@ -1,0 +1,479 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/classic-kitchens/provenza/",
+  "source_section": "classic-kitchens",
+  "scraped_at": "2026-12-19T12:04:48+00:00",
+  "status": "complete",
+  "slug": "provenza",
+  "name": "Provenza",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "classic",
+  "category_label": "Kitchens",
+  "subcategory_label": "Classic Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": "Signum Collection",
+  "finish": "Veneered, Lacquered and Solid wood",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Provenza Veneered, Lacquered and Solid wood",
+  "summary": "LUBE Provenza is a classic kitchen model from the Signum Collection, with a veneered, lacquered and solid wood finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/502/cat-provenza.pdf?t=1797626455"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/503/st-provenza.pdf?t=1797626455"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/classic/provenza",
+  "delos": {
+    "name": "Provenza",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Provenza is a classic kitchen model from the Signum Collection, with a veneered, lacquered and solid wood finish.",
+    "asset_filename": "lube-kitchens-classic-provenza.webp",
+    "image_url": "/images/catalog/lube-kitchens-classic-provenza.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Classic Kitchens Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_3775_01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3778_02.jpg",
+      "width": 1835,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3779_03.jpg",
+      "width": 1835,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3777_04.jpg",
+      "width": 1835,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14401_provenza-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3784_05.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3785_06.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3786_07.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3787_08.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3788_09.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14402_provenza-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3790_10.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3789_11.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3791_12.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3793_13.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3792_14.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14403_provenza-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3795_15.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3794_16.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3796_17.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14404_provenza-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3797_18.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3798_19.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3799_20.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3801_21.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3800_22.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14405_provenza-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3805_23.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3803_24.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3804_25.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3806_26.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3807_27.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14406_provenza-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3808_28.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3809_29.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3810_30.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14407_provenza-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3811_31.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3812_32.jpg",
+      "width": 1588,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3813_33.jpg",
+      "width": 1588,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/14408_provenza-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3814_34.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_17097_provenza.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3815_35.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14409_provenza-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3816_36.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3817_37.jpg",
+      "width": 1757,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3818_38.jpg",
+      "width": 1757,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3819_39.jpg",
+      "width": 1757,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/14410_provenza-10.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3821_40.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3820_41.jpg",
+      "width": 1920,
+      "height": 1150
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Provenza Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/14411_provenza-11.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 53,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

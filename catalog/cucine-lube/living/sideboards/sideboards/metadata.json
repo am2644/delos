@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/living-area/sideboards/",
+  "source_section": "living-area",
+  "scraped_at": "2026-12-19T12:06:08+00:00",
+  "status": "complete",
+  "slug": "sideboards",
+  "name": "Sideboards",
+  "brand": "LUBE",
+  "catalog_category": "living",
+  "catalog_subcategory": "sideboards",
+  "category_label": "Living area",
+  "subcategory_label": "Sideboards",
+  "delos_category": "Living",
+  "style": "Modern",
+  "source_heading": "Sideboards",
+  "index_label": "Sideboards",
+  "summary": "LUBE Sideboards: modern living solution from the Living LUBE collection. Traditionally conceived as furniture for storing things, for all intents and purposes today's sideboards offer a unique design choice in terms of quality and manufacture.",
+  "description_file": "description.md",
+  "documents": [],
+  "model_dir": "cucine-lube/living/sideboards/sideboards",
+  "delos": {
+    "name": "Sideboards",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "LUBE Sideboards: modern living solution from the Living LUBE collection. Traditionally conceived as furniture for storing things, for all intents and purposes today's sideboards offer a unique design choice in terms of quality and manufacture.",
+    "asset_filename": "lube-living-sideboards-sideboards.webp",
+    "image_url": "/images/catalog/lube-living-sideboards-sideboards.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Living area - Sideboards Round",
+      "source_url": "https://www.cucinelube.it/public/images/i_15768_04-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27776_cucine-lube-immagina-06-06.jpeg",
+      "width": 1574,
+      "height": 1920
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Flavour",
+      "source_url": "https://www.cucinelube.it/public/images/i_18759_flavour-comp06-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14277_luna-7.jpg",
+      "width": 1687,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14290_luna-5.jpg",
+      "width": 1774,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14303_04.jpg",
+      "width": 1476,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14305_55.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14308_59.jpg",
+      "width": 1920,
+      "height": 994
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14168_5-78.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14170_clover-15.jpg",
+      "width": 1161,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14171_clover-16.jpg",
+      "width": 1182,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14172_clover-17.jpg",
+      "width": 1453,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14173_clover-18.jpg",
+      "width": 1253,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14176_clover-19.jpg",
+      "width": 1457,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14177_clover-20.jpg",
+      "width": 1251,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14174_clover-21.jpg",
+      "width": 1450,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14175_clover-22.jpg",
+      "width": 1071,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14178_clover-23.jpg",
+      "width": 1458,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Sideboards Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14179_clover-24.jpg",
+      "width": 1064,
+      "height": 1080
+    }
+  ],
+  "image_count": 19,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

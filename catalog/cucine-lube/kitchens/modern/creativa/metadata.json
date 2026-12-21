@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/creativa/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:03:49+00:00",
+  "status": "complete",
+  "slug": "creativa",
+  "name": "Creativa",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Signum Collection",
+  "finish": "Lacquered and Melamine",
+  "opening_systems": null,
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Creativa Lacquered and Melamine",
+  "summary": "Modern Creativa Kitchen by LUBE: customize the kitchen to your liking and make your LUBE Creativa Modern Kitchen unique.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/458/cat-creativa.pdf?t=1797622130"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/459/st-creativa.pdf?t=1797622130"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/creativa",
+  "delos": {
+    "name": "Creativa",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "Modern Creativa Kitchen by LUBE: customize the kitchen to your liking and make your LUBE Creativa Modern Kitchen unique.",
+    "asset_filename": "lube-kitchens-modern-creativa.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-creativa.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/13379_creativa.jpg",
+      "width": 1920,
+      "height": 1001
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_729_cucine-lube-creativa-comp2-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_731_cucine-lube-creativa-comp2-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_730_cucine-lube-creativa-comp2-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_733_cucine-lube-creativa-comp2-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_732_cucine-lube-creativa-comp2-05.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_734_cucine-lube-creativa-comp2-06.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_735_cucine-lube-creativa-comp2-07.jpg",
+      "width": 864,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14250_creativa-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_737_12.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_736_13.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_738_14.jpg",
+      "width": 1080,
+      "height": 1000
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_739_15.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_740_cucine-lube-creativa-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_741_17.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14462_creativa-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_743_18.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_742_19.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_745_20.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_746_21.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_747_23.jpg",
+      "width": 1920,
+      "height": 1650
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_748_24.jpg",
+      "width": 890,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14252_creativa-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_750_25.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_749_26.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_752_27.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_751_28.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_754_29.jpg",
+      "width": 1920,
+      "height": 1360
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_753_30.jpg",
+      "width": 1920,
+      "height": 1422
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_755_31.jpg",
+      "width": 905,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14253_creativa-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_756_32.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_758_33.jpg",
+      "width": 1920,
+      "height": 1095
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_757_34.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_760_35.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_759_36.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14254_creativa-6.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_767_42.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_766_43.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_770_44.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_768_45.jpg",
+      "width": 1920,
+      "height": 1176
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_769_46.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Creativa Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/14463_creativa-08.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 43,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

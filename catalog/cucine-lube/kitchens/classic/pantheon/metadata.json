@@ -1,0 +1,743 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/classic-kitchens/pantheon/",
+  "source_section": "classic-kitchens",
+  "scraped_at": "2026-12-19T12:04:44+00:00",
+  "status": "complete",
+  "slug": "pantheon",
+  "name": "Pantheon",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "classic",
+  "category_label": "Kitchens",
+  "subcategory_label": "Classic Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": "Signum Collection",
+  "finish": "Veneered and Solid wood",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Pantheon Veneered and Solid wood",
+  "summary": "LUBE Pantheon is a classic kitchen model from the Signum Collection, with a veneered and solid wood finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/499/cat-pantheon.pdf?t=1797618058"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/500/st-pantheon.pdf?t=1797618058"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/classic/pantheon",
+  "delos": {
+    "name": "Pantheon",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Pantheon is a classic kitchen model from the Signum Collection, with a veneered and solid wood finish.",
+    "asset_filename": "lube-kitchens-classic-pantheon.webp",
+    "image_url": "/images/catalog/lube-kitchens-classic-pantheon.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Classic Kitchens Pantheon",
+      "source_url": "https://www.cucinelube.it/public/images/i_18335_pantheon-08.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3583_01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3585_02.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3584_03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3588_04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3587_05.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3586_06.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14383_pantheon-01.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3593_07.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3589_08.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3594_09.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3590_10.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3591_11.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3592_12.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3595_13.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3596_14.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14384_pantheon-02.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3598_15.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3597_16.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3599_17.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3600_18.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3601_19.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3602_20.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3603_21.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3604_22.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3605_23.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3606_24.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3607_25.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14385_pantheon-03.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3609_26.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3608_27.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3611_28.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3610_29.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3613_31.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3614_32.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14386_pantheon-04.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3616_33.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3617_34.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3615_36.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3618_37.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14387_pantheon-05.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3619_38.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3620_39.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3621_40.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3622_41.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14388_pantheon-06.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3624_42.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3623_43.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3626_44.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3625_45.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3627_46.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3628_47.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14389_pantheon-07.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3630_49.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3633_50.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3634_51.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3629_52.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3632_53.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3635_54.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3636_55.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/14390_pantheon-08.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3637_56.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3638_57.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3639_58.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3640_59.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14391_pantheon-09.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3642_60.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3641_61.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3643_62.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3644_63.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3645_64.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3646_65.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3647_66.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/14392_pantheon-10.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3649_67.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3648_68.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3651_69.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3650_70.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/79_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3652_71.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/80_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3653_72.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/81_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/14393_pantheon-11.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/82_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_3654_72.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/83_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_3655_73.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/84_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_3656_74.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/85_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_3657_75.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/86_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Pantheon Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/14394_pantheon-12.jpg",
+      "width": 1500,
+      "height": 1500
+    }
+  ],
+  "image_count": 86,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

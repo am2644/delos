@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/chairs/",
+  "source_section": "tables-and-chairs/chairs",
+  "scraped_at": "2026-12-19T12:07:11+00:00",
+  "status": "complete",
+  "slug": "vanity",
+  "name": "Vanity",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "chairs",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Chairs",
+  "delos_category": "Living",
+  "style": "Classic",
+  "collection": null,
+  "summary": "Vanity is a classic chair by LUBE with wood and lacquered finishes.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/vanity.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "chair",
+    "style": "Classic",
+    "materials": [
+      "Wood/Lacquered"
+    ],
+    "elements": [
+      "Chairs / Stools"
+    ],
+    "materials_en": [
+      "Wood/Lacquered"
+    ],
+    "elements_en": [
+      "Chair / Stool"
+    ],
+    "filter_ids": [
+      "1",
+      "13",
+      "9",
+      "14",
+      "8",
+      "7"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/chairs/vanity",
+  "delos": {
+    "name": "Vanity Chair",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Classic",
+    "description": "Vanity is a classic chair by LUBE with wood and lacquered finishes.",
+    "asset_filename": "lube-furniture-chairs-vanity.webp",
+    "image_url": "/images/catalog/lube-furniture-chairs-vanity.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Vanity - Chairs / Stools - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/vanity.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

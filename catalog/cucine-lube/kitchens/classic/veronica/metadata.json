@@ -1,0 +1,679 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/classic-kitchens/veronica/",
+  "source_section": "classic-kitchens",
+  "scraped_at": "2026-12-19T12:04:53+00:00",
+  "status": "complete",
+  "slug": "veronica",
+  "name": "Veronica",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "classic",
+  "category_label": "Kitchens",
+  "subcategory_label": "Classic Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": "Signum Collection",
+  "finish": "Veneered and Solid wood",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Veronica Veneered and Solid wood",
+  "summary": "LUBE Veronica is a classic kitchen model from the Signum Collection, with a veneered and solid wood finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/505/cat-veronica.pdf?t=1797673325"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/506/st-veronica.pdf?t=1797673325"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/classic/veronica",
+  "delos": {
+    "name": "Veronica",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Veronica is a classic kitchen model from the Signum Collection, with a veneered and solid wood finish.",
+    "asset_filename": "lube-kitchens-classic-veronica.webp",
+    "image_url": "/images/catalog/lube-kitchens-classic-veronica.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Classic Kitchens Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_24840_cucine-lube-veronica.jpg",
+      "width": 1920,
+      "height": 1012
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14833_cucina-generale-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14830_ante.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14831_cappa-mensole.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14832_colonne-con-mensole-led.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14756_v01-2.jpg",
+      "width": 1832,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14753_v01-1.jpg",
+      "width": 1184,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14758_v01-3.jpg",
+      "width": 1848,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14757_v01-4.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14754_v01-5.jpg",
+      "width": 904,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14761_v01-6.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14760_v01-7.jpg",
+      "width": 1715,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14755_v01-8.jpg",
+      "width": 1821,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14759_v01-9.jpg",
+      "width": 1044,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14412_veronica-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_14765_v02-2.jpg",
+      "width": 1920,
+      "height": 1060
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_14767_v02-1.jpg",
+      "width": 1168,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_14768_v02-3.jpg",
+      "width": 1820,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_14764_v02-4.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_14762_v02-5.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_14766_v02-6.jpg",
+      "width": 1709,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_14763_v02-7.jpg",
+      "width": 919,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14413_veronica-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_14794_v04-2.jpg",
+      "width": 1920,
+      "height": 1076
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_14788_v04-1.jpg",
+      "width": 1184,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_14793_v04-3.jpg",
+      "width": 1829,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_14791_v04-4.jpg",
+      "width": 1920,
+      "height": 1078
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_14790_v04-5.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_14797_v04-6.jpg",
+      "width": 904,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_14792_v04-7.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_14795_v04-8.jpg",
+      "width": 1600,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_14796_v04-9.jpg",
+      "width": 1830,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_14789_v04-10.jpg",
+      "width": 906,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16118_veronica-04.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_14801_v05-2.jpg",
+      "width": 1920,
+      "height": 1036
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_14798_v05-1.jpg",
+      "width": 1163,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_14803_v05-3.jpg",
+      "width": 1830,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_14806_v05-4.jpg",
+      "width": 913,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_14804_v05-5.jpg",
+      "width": 896,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_14799_v05-6.jpg",
+      "width": 909,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_14802_v05-7.jpg",
+      "width": 1708,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_14800_v05-8.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_14805_v05-9.jpg",
+      "width": 1888,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14416_veronica-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_14809_v06-2.jpg",
+      "width": 1920,
+      "height": 1009
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_14807_v06-1.jpg",
+      "width": 1130,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_14810_v06-3.jpg",
+      "width": 1830,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_14811_v06-4.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_14808_v06-5.jpg",
+      "width": 929,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_14812_v06-6.jpg",
+      "width": 1711,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14417_veronica-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_14817_v07-2.jpg",
+      "width": 1920,
+      "height": 1059
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_14813_v07-1.jpg",
+      "width": 1166,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_14816_v07-3.jpg",
+      "width": 1832,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_14815_v07-4.jpg",
+      "width": 917,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_14814_v07-5.jpg",
+      "width": 923,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_14818_v07-6.jpg",
+      "width": 919,
+      "height": 1080
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16120_veronica-07.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_14822_v08-2.jpg",
+      "width": 1873,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_14823_v08-1.jpg",
+      "width": 1115,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_14825_v08-3.jpg",
+      "width": 1822,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_14827_v08-4.jpg",
+      "width": 914,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_14819_v08-5.jpg",
+      "width": 895,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_14820_v08-6.jpg",
+      "width": 919,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_14824_v08-7.jpg",
+      "width": 1665,
+      "height": 1080
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_14826_v08-8.jpg",
+      "width": 1920,
+      "height": 1049
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_14821_v08-9.jpg",
+      "width": 906,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/14419_veronica-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_14831_v09-2.jpg",
+      "width": 1830,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_14828_v09-1.jpg",
+      "width": 1171,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_14836_v09-3.jpg",
+      "width": 1920,
+      "height": 927
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_14833_v09-4.jpg",
+      "width": 919,
+      "height": 1080
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_14830_v09-5.jpg",
+      "width": 902,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_14829_v09-6.jpg",
+      "width": 899,
+      "height": 1080
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_14834_v09-7.jpg",
+      "width": 920,
+      "height": 1080
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_14835_v09-8.jpg",
+      "width": 1770,
+      "height": 1080
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_14832_v09-9.jpg",
+      "width": 906,
+      "height": 1080
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Veronica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14421_veronica-09.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 78,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

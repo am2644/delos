@@ -1,0 +1,767 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/luna/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:04:01+00:00",
+  "status": "complete",
+  "slug": "luna",
+  "name": "Luna",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Signum Collection",
+  "finish": "Veneered and Lacquered",
+  "opening_systems": "integrated opening solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Luna Veneered and Lacquered",
+  "summary": "LUBE Luna is a modern kitchen model from the Signum Collection, with a veneered and lacquered finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/468/cat-luna.pdf?t=1797623881"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/469/st-luna.pdf?t=1797623881"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/luna",
+  "delos": {
+    "name": "Luna",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "LUBE Luna is a modern kitchen model from the Signum Collection, with a veneered and lacquered finish.",
+    "asset_filename": "lube-kitchens-modern-luna.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-luna.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Luna",
+      "source_url": "https://www.cucinelube.it/public/images/16404_4-luna.jpg",
+      "width": 1920,
+      "height": 1076
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Christmas",
+      "source_url": "https://www.cucinelube.it/public/images/16408_dsc05731.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Christmas",
+      "source_url": "https://www.cucinelube.it/public/images/16410_dsc05736.jpg",
+      "width": 1920,
+      "height": 1192
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Christmas",
+      "source_url": "https://www.cucinelube.it/public/images/16412_dsc05747.jpg",
+      "width": 1920,
+      "height": 1329
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Christmas",
+      "source_url": "https://www.cucinelube.it/public/images/16406_dsc05770.jpg",
+      "width": 720,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Christmas",
+      "source_url": "https://www.cucinelube.it/public/images/16407_dsc05803.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Christmas",
+      "source_url": "https://www.cucinelube.it/public/images/16409_dsc05760.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Christmas",
+      "source_url": "https://www.cucinelube.it/public/images/16411_dsc05838.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Christmas",
+      "source_url": "https://www.cucinelube.it/public/images/16413_dsc05791.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Christmas",
+      "source_url": "https://www.cucinelube.it/public/images/16414_dsc05769.jpg",
+      "width": 1616,
+      "height": 1920
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Christmas",
+      "source_url": "https://www.cucinelube.it/public/images/16415_dsc05825-living.jpg",
+      "width": 1920,
+      "height": 1496
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3151_02.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3152_01.jpg",
+      "width": 914,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3153_03.jpg",
+      "width": 1732,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3154_04.jpg",
+      "width": 1476,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3155_05.jpg",
+      "width": 892,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3156_06.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14278_luna-1.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3158_08.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3157_07.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3159_09.jpg",
+      "width": 1734,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3160_10.jpg",
+      "width": 1707,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3161_11.jpg",
+      "width": 892,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3162_12.jpg",
+      "width": 1800,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3163_13.jpg",
+      "width": 1737,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14279_luna-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3165_15.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3164_14.jpg",
+      "width": 909,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3166_16.jpg",
+      "width": 892,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3167_17.jpg",
+      "width": 1460,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3168_18.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14280_luna-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3172_20.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3171_19.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3170_21.jpg",
+      "width": 1920,
+      "height": 1070
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3169_22.jpg",
+      "width": 1792,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3173_23.jpg",
+      "width": 1625,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3174_24.jpg",
+      "width": 1709,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14281_luna-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3176_26.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3175_25.jpg",
+      "width": 924,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3177_27.jpg",
+      "width": 1920,
+      "height": 994
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3178_28.jpg",
+      "width": 1680,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3179_29.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14448_luna-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3180_31.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3181_30.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3184_32.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3182_33.jpg",
+      "width": 1775,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3183_34.jpg",
+      "width": 1774,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14282_luna-6.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3186_36.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3185_35.jpg",
+      "width": 911,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3189_37.jpg",
+      "width": 892,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3187_38.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_20416_cucine-lube-luna-comp07-01.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_20417_cucine-lube-luna-comp07-02.jpg",
+      "width": 791,
+      "height": 1080
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_20418_cucine-lube-luna-comp07-03.jpg",
+      "width": 1696,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14283_luna-7.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3196_43.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3192_42.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3197_44.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3195_45.jpg",
+      "width": 1729,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3193_46.jpg",
+      "width": 1362,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3194_47.jpg",
+      "width": 791,
+      "height": 1080
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3198_48.jpg",
+      "width": 1687,
+      "height": 1080
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/14284_luna-8.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3200_50.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3199_49.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3201_51.jpg",
+      "width": 1456,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3203_52.jpg",
+      "width": 1630,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3204_53.jpg",
+      "width": 1309,
+      "height": 1080
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3202_54.jpg",
+      "width": 1687,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3205_55.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3206_56.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14285_luna-9.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3213_58.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3208_57.jpg",
+      "width": 911,
+      "height": 1080
+    },
+    {
+      "file": "images/79_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3212_59.jpg",
+      "width": 1920,
+      "height": 994
+    },
+    {
+      "file": "images/80_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3210_60.jpg",
+      "width": 1717,
+      "height": 1080
+    },
+    {
+      "file": "images/81_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3209_61.jpg",
+      "width": 892,
+      "height": 1080
+    },
+    {
+      "file": "images/82_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3211_62.jpg",
+      "width": 996,
+      "height": 1080
+    },
+    {
+      "file": "images/83_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3214_63.jpg",
+      "width": 1795,
+      "height": 1080
+    },
+    {
+      "file": "images/84_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/14286_luna-10.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/85_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_25890_cucine-lube-luna-1.jpg",
+      "width": 1920,
+      "height": 1026
+    },
+    {
+      "file": "images/86_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_25891_cucine-lube-luna-4.jpg",
+      "width": 1899,
+      "height": 1080
+    },
+    {
+      "file": "images/87_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_25888_cucine-lube-luna-2.jpg",
+      "width": 907,
+      "height": 1080
+    },
+    {
+      "file": "images/88_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_25889_cucine-lube-luna-3.jpg",
+      "width": 905,
+      "height": 1080
+    },
+    {
+      "file": "images/89_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Luna Luna",
+      "source_url": "https://www.cucinelube.it/public/images/14287_luna-11.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 89,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

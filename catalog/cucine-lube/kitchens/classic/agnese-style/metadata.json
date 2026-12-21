@@ -1,0 +1,655 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/classic-kitchens/agnese-style/",
+  "source_section": "classic-kitchens",
+  "scraped_at": "2026-12-19T12:04:20+00:00",
+  "status": "complete",
+  "slug": "agnese-style",
+  "name": "Agnese Style",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "classic",
+  "category_label": "Kitchens",
+  "subcategory_label": "Classic Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": "Signum Collection",
+  "finish": "Veneered and Solid wood",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "New Agnese Style Veneered and Solid wood",
+  "summary": "LUBE Agnese Style is a classic kitchen model from the Signum Collection, with a veneered and solid wood finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/486/cat-agnese-style.pdf?t=1797652889"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/487/st-agnese-style.pdf?t=1797652889"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/classic/agnese-style",
+  "delos": {
+    "name": "Agnese Style",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Agnese Style is a classic kitchen model from the Signum Collection, with a veneered and solid wood finish.",
+    "asset_filename": "lube-kitchens-classic-agnese-style.webp",
+    "image_url": "/images/catalog/lube-kitchens-classic-agnese-style.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Classic Kitchens Agnese Style",
+      "source_url": "https://www.cucinelube.it/public/images/13846_cucine-lube-agnese-style-7-1.jpg",
+      "width": 1920,
+      "height": 1104
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/13476_cucine-lube-agnese-style-1-1.jpg",
+      "width": 1878,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/13477_cucine-lube-agnese-style-1-2.jpg",
+      "width": 1784,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/13478_cucine-lube-agnese-style-1-3.jpg",
+      "width": 1782,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/13479_cucine-lube-agnese-style-1-4.jpg",
+      "width": 1437,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/13475_cucine-lube-agnese-style-1-5.jpg",
+      "width": 892,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14485_cucine-lube-agnese-style-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/13513_cucine-lube-agnese-style-2-1.jpg",
+      "width": 1877,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/13510_cucine-lube-agnese-style-2-2.jpg",
+      "width": 1640,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/13512_cucine-lube-agnese-style-2-3.jpg",
+      "width": 1589,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/13514_cucine-lube-agnese-style-2-4.jpg",
+      "width": 1666,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/13511_cucine-lube-agnese-style-2-5.jpg",
+      "width": 892,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16111_agnese-style-composizione-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/13520_cucine-lube-agnese-style-3-1.jpg",
+      "width": 1878,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/13518_cucine-lube-agnese-style-3-2.jpg",
+      "width": 1782,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/13517_cucine-lube-agnese-style-3-3.jpg",
+      "width": 1521,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/13515_cucine-lube-agnese-style-3-4.jpg",
+      "width": 1636,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/13516_cucine-lube-agnese-style-3-5.jpg",
+      "width": 1107,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/13519_cucine-lube-agnese-style-3-6.jpg",
+      "width": 1214,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/13521_cucine-lube-agnese-style-3-7.jpg",
+      "width": 960,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14487_cucine-lube-agnese-style-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/13785_cucine-lube-agnese-style-4-1.jpg",
+      "width": 1882,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/13786_cucine-lube-agnese-style-4-2.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/13787_cucine-lube-agnese-style-4-3.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/13800_cucine-lube-agnese-style-4-4.jpg",
+      "width": 1157,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/13801_cucine-lube-agnese-style-4-5.jpg",
+      "width": 1107,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14488_cucine-lube-agnese-style-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/13802_cucine-lube-agnese-style-5-1.jpg",
+      "width": 1883,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/13803_cucine-lube-agnese-style-5-2.jpg",
+      "width": 1782,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/13804_cucine-lube-agnese-style-5-3.jpg",
+      "width": 1890,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/13806_cucine-lube-agnese-style-5-4.jpg",
+      "width": 1745,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/13805_cucine-lube-agnese-style-5-5.jpg",
+      "width": 966,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16112_agnese-style-composizione-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/13810_cucine-lube-agnese-style-6-1.jpg",
+      "width": 1878,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/13811_cucine-lube-agnese-style-6-2.jpg",
+      "width": 1741,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/13809_cucine-lube-agnese-style-6-3.jpg",
+      "width": 1668,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/13812_cucine-lube-agnese-style-6-4.jpg",
+      "width": 1212,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/13814_cucine-lube-agnese-style-6-5.jpg",
+      "width": 1568,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/13813_cucine-lube-agnese-style-6-6.jpg",
+      "width": 957,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/15789_agnese-style-composizione-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/13815_cucine-lube-agnese-style-7-1.jpg",
+      "width": 1878,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/13816_cucine-lube-agnese-style-7-2.jpg",
+      "width": 1782,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/13817_cucine-lube-agnese-style-7-3.jpg",
+      "width": 1782,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/13818_cucine-lube-agnese-style-7-4.jpg",
+      "width": 1646,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/13819_cucine-lube-agnese-style-7-5.jpg",
+      "width": 1652,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/13820_cucine-lube-agnese-style-7-6.jpg",
+      "width": 1876,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/13821_cucine-lube-agnese-style-7-7.jpg",
+      "width": 1438,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/13822_cucine-lube-agnese-style-7-8.jpg",
+      "width": 998,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14492_cucine-lube-agnese-style-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/13823_cucine-lube-agnese-style-8-1.jpg",
+      "width": 1875,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/13824_cucine-lube-agnese-style-8-2.jpg",
+      "width": 1782,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/13826_cucine-lube-agnese-style-8-3.jpg",
+      "width": 1878,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/13827_cucine-lube-agnese-style-8-4.jpg",
+      "width": 1854,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/13825_cucine-lube-agnese-style-8-5.jpg",
+      "width": 892,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/16113_agnese-style-composizione-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/13829_cucine-lube-agnese-style-9-1.jpg",
+      "width": 1879,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/13833_cucine-lube-agnese-style-9-2.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/13832_cucine-lube-agnese-style-9-3.jpg",
+      "width": 1629,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/13831_cucine-lube-agnese-style-9-4.jpg",
+      "width": 1656,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/13834_cucine-lube-agnese-style-9-5.jpg",
+      "width": 1459,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/13830_cucine-lube-agnese-style-9-6.jpg",
+      "width": 892,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/16114_agnese-style-composizione-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/13835_cucine-lube-agnese-style-10-1.jpg",
+      "width": 1881,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/13836_cucine-lube-agnese-style-10-2.jpg",
+      "width": 1782,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/13837_cucine-lube-agnese-style-10-3.jpg",
+      "width": 1441,
+      "height": 1080
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/13838_cucine-lube-agnese-style-10-4.jpg",
+      "width": 1884,
+      "height": 1080
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/13839_cucine-lube-agnese-style-10-5.jpg",
+      "width": 1837,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/14496_cucine-lube-agnese-style-10.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/13840_cucine-lube-agnese-style-11-1.jpg",
+      "width": 1878,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/13842_cucine-lube-agnese-style-11-2.jpg",
+      "width": 1511,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/13841_cucine-lube-agnese-style-11-3.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/13843_cucine-lube-agnese-style-11-4.jpg",
+      "width": 866,
+      "height": 1080
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/13845_cucine-lube-agnese-style-11-5.jpg",
+      "width": 1665,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/13844_cucine-lube-agnese-style-11-6.jpg",
+      "width": 891,
+      "height": 1080
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Agnese Style Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/14497_cucine-lube-agnese-style-11.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 75,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

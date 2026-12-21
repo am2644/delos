@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/borgo-antico-kitchens/luisa/",
+  "source_section": "borgo-antico-kitchens",
+  "scraped_at": "2026-12-19T12:05:01+00:00",
+  "status": "complete",
+  "slug": "luisa",
+  "name": "Luisa",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "borgo-antico",
+  "category_label": "Kitchens",
+  "subcategory_label": "Borgo Antico Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": null,
+  "finish": "Solid wood and Masonry",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Luisa Solid wood and Masonry",
+  "summary": "LUBE Luisa is a classic kitchen model from the Borgo Antico collection, with a solid wood and masonry finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/517/cat-muratura.pdf?t=1797622830"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/518/st-muratura.pdf?t=1797622830"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/borgo-antico/luisa",
+  "delos": {
+    "name": "Luisa",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Luisa is a classic kitchen model from the Borgo Antico collection, with a solid wood and masonry finish.",
+    "asset_filename": "lube-kitchens-borgo-antico-luisa.webp",
+    "image_url": "/images/catalog/lube-kitchens-borgo-antico-luisa.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Borgo Antico Kitchens Luisa",
+      "source_url": "https://www.cucinelube.it/public/images/i_3748_01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Plastered composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3749_02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Plastered composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3751_03.jpg",
+      "width": 720,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Plastered composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3752_04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Plastered composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_16272_gessata.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Clay composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3754_05.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Clay composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3753_06.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Clay composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3755_07.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Clay composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3756_08.jpg",
+      "width": 600,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Clay composition",
+      "source_url": "https://www.cucinelube.it/public/images/16087_cucine-lube-luisa-comp-creta.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Antiqued Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3757_09.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Antiqued Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3758_10.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Antiqued Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3759_11.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Antiqued Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_16274_noce-antico.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Rustic White composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3761_12.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Rustic White composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3760_13.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Rustic White composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3762_14.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Rustic White composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3763_15.jpg",
+      "width": 707,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Luisa Rustic White composition",
+      "source_url": "https://www.cucinelube.it/public/images/16086_cucine-lube-luisa-comp-bianco-rustico.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 19,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

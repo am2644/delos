@@ -1,0 +1,586 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/living-area/modern-style/",
+  "source_section": "living-area",
+  "scraped_at": "2026-12-19T12:05:29+00:00",
+  "status": "complete",
+  "slug": "modern-style",
+  "name": "Modern Style",
+  "brand": "LUBE",
+  "catalog_category": "living",
+  "catalog_subcategory": "modern",
+  "category_label": "Living area",
+  "subcategory_label": "Modern",
+  "delos_category": "Living",
+  "style": "Modern",
+  "source_heading": "Modern style",
+  "index_label": "Modern style",
+  "summary": "LUBE Modern Style: modern living solution from the Living LUBE collection. All kitchen models, whether classic or modern, include living solutions to be tailored to the desires of those who live in the home.",
+  "description_file": "description.md",
+  "documents": [],
+  "model_dir": "cucine-lube/living/modern/modern-style",
+  "delos": {
+    "name": "Modern Style",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "LUBE Modern Style: modern living solution from the Living LUBE collection. All kitchen models, whether classic or modern, include living solutions to be tailored to the desires of those who live in the home.",
+    "asset_filename": "lube-living-modern-modern-style.webp",
+    "image_url": "/images/catalog/lube-living-modern-modern-style.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Living area - Modern style Nexa",
+      "source_url": "https://www.cucinelube.it/public/images/16780_08-nexa-compo-4.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_26330_comp2-05.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27822_cucine-lube-immagina-comp-18-08.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27779_cucine-lube-immagina-04-06.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27565_cucine-lube-immagina-11-08.jpg",
+      "width": 1920,
+      "height": 1513
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27563_cucine-lube-immagina-11-09.jpg",
+      "width": 1920,
+      "height": 1920
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27566_cucine-lube-immagina-15-09.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Unica",
+      "source_url": "https://www.cucinelube.it/public/images/i_22994_cucina-lube-unica-02-7.jpg",
+      "width": 1920,
+      "height": 998
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Unica",
+      "source_url": "https://www.cucinelube.it/public/images/i_23146_cucina-lube-unica-12-7.jpg",
+      "width": 1920,
+      "height": 1015
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Unica",
+      "source_url": "https://www.cucinelube.it/public/images/i_23149_cucina-lube-unica-05-9.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Unica",
+      "source_url": "https://www.cucinelube.it/public/images/i_23147_cucina-lube-unica-06-6.jpg",
+      "width": 1920,
+      "height": 995
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Unica",
+      "source_url": "https://www.cucinelube.it/public/images/i_23148_cucina-lube-unica-13-8.jpg",
+      "width": 1920,
+      "height": 1000
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Unica",
+      "source_url": "https://www.cucinelube.it/public/images/i_23145_cucina-lube-unica-11-7.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_22708_clover.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_17117_rovere-polvere-02.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Round",
+      "source_url": "https://www.cucinelube.it/public/images/i_15764_08-2.jpg",
+      "width": 1714,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14265_luna-1.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14266_luna-2.jpg",
+      "width": 1737,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14267_luna-3.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14271_luna-4.jpg",
+      "width": 1709,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14272_luna-5.jpg",
+      "width": 1774,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14273_luna-6.jpg",
+      "width": 1696,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14274_luna-7.jpg",
+      "width": 1687,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14275_luna-8.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14276_luna-9.jpg",
+      "width": 1795,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14281_luna-10.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14282_luna-11.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14165_35-59.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14283_luna-12.jpg",
+      "width": 1775,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14284_luna-13.jpg",
+      "width": 1729,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14291_luna-14.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14304_04.jpg",
+      "width": 1476,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14306_55.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14307_59.jpg",
+      "width": 1920,
+      "height": 994
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14309_57.jpg",
+      "width": 911,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14310_luna-19.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14151_1-65.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14152_clover-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14155_clover-3.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14156_10-95.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14158_16-107.jpg",
+      "width": 1650,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14159_17-115.jpg",
+      "width": 1823,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14160_19-05.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14162_30-33.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14163_clover-10.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14164_34-46.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14180_12-100.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14185_22-13.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14188_creativa-1.jpg",
+      "width": 1920,
+      "height": 1000
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14189_creativa-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14190_creativa-3.jpg",
+      "width": 1920,
+      "height": 1422
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14191_creativa-4.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14192_creativa-5.jpg",
+      "width": 1920,
+      "height": 1000
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14193_creativa-6.jpg",
+      "width": 1920,
+      "height": 1176
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14200_creativa-7.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14201_creativa-8.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14202_creativa-9.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14207_creativa-10.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14208_creativa-11.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14210_creativa-12.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14212_creativa-13.jpg",
+      "width": 1920,
+      "height": 1360
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14215_creativa-14.jpg",
+      "width": 1920,
+      "height": 1095
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14218_creativa-15.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Gallery",
+      "source_url": "https://www.cucinelube.it/public/images/i_14222_gallery-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Gallery",
+      "source_url": "https://www.cucinelube.it/public/images/i_14223_gallery-2.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Gallery",
+      "source_url": "https://www.cucinelube.it/public/images/i_14224_gallery-3.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Gallery",
+      "source_url": "https://www.cucinelube.it/public/images/i_14226_gallery-5.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modern style Gallery",
+      "source_url": "https://www.cucinelube.it/public/images/i_14225_gallery-4.jpg",
+      "width": 1315,
+      "height": 1080
+    }
+  ],
+  "image_count": 68,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

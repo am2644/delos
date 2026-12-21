@@ -1,0 +1,458 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/living-area/classic-style/",
+  "source_section": "living-area",
+  "scraped_at": "2026-12-19T12:05:45+00:00",
+  "status": "complete",
+  "slug": "classic-style",
+  "name": "Classic Style",
+  "brand": "LUBE",
+  "catalog_category": "living",
+  "catalog_subcategory": "classic",
+  "category_label": "Living area",
+  "subcategory_label": "Classic",
+  "delos_category": "Living",
+  "style": "Classic",
+  "source_heading": "Classic style",
+  "index_label": "Classic style",
+  "summary": "LUBE Classic Style: classic living solution from the Living LUBE collection. The key elements of classic and modern living.",
+  "description_file": "description.md",
+  "documents": [],
+  "model_dir": "cucine-lube/living/classic/classic-style",
+  "delos": {
+    "name": "Classic Style",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Classic",
+    "description": "LUBE Classic Style: classic living solution from the Living LUBE collection. The key elements of classic and modern living.",
+    "asset_filename": "lube-living-classic-classic-style.webp",
+    "image_url": "/images/catalog/lube-living-classic-classic-style.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Living area - Classic style Flavour",
+      "source_url": "https://www.cucinelube.it/public/images/i_19201_flavour-comp06-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Flavour",
+      "source_url": "https://www.cucinelube.it/public/images/i_19199_flavour-comp10-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Flavour",
+      "source_url": "https://www.cucinelube.it/public/images/i_19200_flavour-comp12-7.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14939_v01-7.jpg",
+      "width": 1715,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14946_v01-8.jpg",
+      "width": 1821,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14952_v02-6.jpg",
+      "width": 1709,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14945_v02-7.jpg",
+      "width": 919,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14948_v04-8.jpg",
+      "width": 1600,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14951_v04-9.jpg",
+      "width": 1830,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14941_v05-7.jpg",
+      "width": 1708,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14947_v05-9.jpg",
+      "width": 1888,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14943_v06-6.jpg",
+      "width": 1711,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14949_v08-8.jpg",
+      "width": 1920,
+      "height": 1049
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Veronica",
+      "source_url": "https://www.cucinelube.it/public/images/i_14942_v09-8.jpg",
+      "width": 1770,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14364_provenza-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14365_provenza-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14438_provenza-1.jpg",
+      "width": 1212,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14439_provenza-2.jpg",
+      "width": 1354,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14440_provenza-3.jpg",
+      "width": 1396,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14441_provenza-4.jpg",
+      "width": 1364,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14442_provenza-5.jpg",
+      "width": 1365,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14443_provenza-6.jpg",
+      "width": 1387,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Agnese",
+      "source_url": "https://www.cucinelube.it/public/images/i_14337_agnese-3.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Agnese",
+      "source_url": "https://www.cucinelube.it/public/images/i_14336_agnese-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Agnese",
+      "source_url": "https://www.cucinelube.it/public/images/i_14338_agnese-4.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Agnese",
+      "source_url": "https://www.cucinelube.it/public/images/i_14343_agnese-9.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Agnese",
+      "source_url": "https://www.cucinelube.it/public/images/i_14340_agnese-6.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Agnese",
+      "source_url": "https://www.cucinelube.it/public/images/i_14341_agnese-7.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Agnese",
+      "source_url": "https://www.cucinelube.it/public/images/i_14342_agnese-8.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_14345_claudia-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_14347_claudia-3.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_14346_claudia-2.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_14348_claudia-4.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_14349_claudia-5.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_14355_laura-8.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_14350_laura-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_14351_laura-4.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_14352_laura-5.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_14353_laura-6.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_14354_laura-7.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_14444_laura-1.jpg",
+      "width": 1102,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_14445_laura-2.jpg",
+      "width": 1327,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Pantheon",
+      "source_url": "https://www.cucinelube.it/public/images/i_14356_pantheon-1.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Pantheon",
+      "source_url": "https://www.cucinelube.it/public/images/i_14357_pantheon-2.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Pantheon",
+      "source_url": "https://www.cucinelube.it/public/images/i_14358_pantheon-3.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Pantheon",
+      "source_url": "https://www.cucinelube.it/public/images/i_14359_pantheon-4.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Pantheon",
+      "source_url": "https://www.cucinelube.it/public/images/i_14360_pantheon-5.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Anita",
+      "source_url": "https://www.cucinelube.it/public/images/i_14361_anita-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Anita",
+      "source_url": "https://www.cucinelube.it/public/images/i_14362_beatrice-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Anita",
+      "source_url": "https://www.cucinelube.it/public/images/i_14363_onelia-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Rebecca",
+      "source_url": "https://www.cucinelube.it/public/images/i_14366_rebecca-1.jpg",
+      "width": 1920,
+      "height": 1106
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Classic style Rebecca",
+      "source_url": "https://www.cucinelube.it/public/images/i_14367_rebecca-2.jpg",
+      "width": 1920,
+      "height": 1445
+    }
+  ],
+  "image_count": 52,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

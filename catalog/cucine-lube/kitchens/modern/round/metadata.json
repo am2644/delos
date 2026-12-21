@@ -1,0 +1,811 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/round/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:04:07+00:00",
+  "status": "complete",
+  "slug": "round",
+  "name": "Round",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Signum Collection",
+  "finish": "PET",
+  "opening_systems": "with handle, handleless and integrated",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Round PET",
+  "summary": "LUBE Round is a modern kitchen model from the Signum Collection, with a pet finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/479/cat-round.pdf?t=1797614854"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/480/st-round.pdf?t=1797614854"
+    },
+    {
+      "title": "News Flyer",
+      "url": "https://www.cucinelube.it/public/upload/482/flyer-around-me-collezione-moderna.pdf?t=1797614854"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/round",
+  "delos": {
+    "name": "Round",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "LUBE Round is a modern kitchen model from the Signum Collection, with a pet finish.",
+    "asset_filename": "lube-kitchens-modern-round.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-round.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Round",
+      "source_url": "https://www.cucinelube.it/public/images/i_24920_cucine-lube-round-01.jpg",
+      "width": 1920,
+      "height": 1127
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14876_round-01.jpg",
+      "width": 1920,
+      "height": 1123
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14877_round-02.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14878_round-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14871_round-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14872_round-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14873_round-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14874_round-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14875_round-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14846_cucina-generale-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14848_boiserie.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14849_isola-con-mensole-led.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14847_gambone.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_24510_cucine-lube-round-01-01.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_24511_cucine-lube-round-01-02.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_24512_cucine-lube-round-01-03.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_24513_cucine-lube-round-01-04.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14466_cucine-lube-round-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_24515_cucine-lube-round-02-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_24514_cucine-lube-round-02-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_24516_cucine-lube-round-02-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14467_cucine-lube-round-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_24519_cucine-lube-round-03-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_24517_cucine-lube-round-03-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_24518_cucine-lube-round-03-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_24520_cucine-lube-round-03-04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14468_cucine-lube-round-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog reference var. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_24521_cucine-lube-round-03-01-variante.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog reference var. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_24596_round-composizione-03-var-dettaglio.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog reference var. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14469_cucine-lube-round-03-var.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_24523_cucine-lube-round-04-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_24522_cucine-lube-round-04-02.jpg",
+      "width": 960,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_24524_cucine-lube-round-04-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_24526_cucine-lube-round-04-04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_24525_cucine-lube-round-04-05.jpg",
+      "width": 960,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14470_round-04.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_24528_cucine-lube-round-05-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_24527_cucine-lube-round-05-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_24529_cucine-lube-round-05-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_24530_cucine-lube-round-05-04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14471_cucine-lube-round-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog reference var. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_24531_cucine-lube-round-05-01-variante.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog reference var. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_24595_round-composizione-05-var-dettaglio.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog reference var. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14472_cucine-lube-round-05-var.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_24535_cucine-lube-round-06-01.jpg",
+      "width": 1766,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_24532_cucine-lube-round-06-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_24533_cucine-lube-round-06-03.jpg",
+      "width": 1766,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_24534_cucine-lube-round-06-04.jpg",
+      "width": 1766,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14473_cucine-lube-round-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_24537_cucine-lube-round-07-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_24536_cucine-lube-round-07-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_24538_cucine-lube-round-07-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14474_cucine-lube-round-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_24539_cucine-lube-round-08-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_24540_cucine-lube-round-08-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_24541_cucine-lube-round-08-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_24542_cucine-lube-round-08-04.jpg",
+      "width": 1920,
+      "height": 1079
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/14475_cucine-lube-round-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_24544_cucine-lube-round-09-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_24543_cucine-lube-round-09-02.jpg",
+      "width": 844,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_24545_cucine-lube-round-09-03.jpg",
+      "width": 1728,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_24546_cucine-lube-round-09-04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14476_cucine-lube-round-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_24547_cucine-lube-round-10-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_24548_cucine-lube-round-10-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_24550_cucine-lube-round-10-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_24549_cucine-lube-round-10-04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/14477_cucine-lube-round-10.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_24551_cucine-lube-round-11-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_24552_cucine-lube-round-11-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_24553_cucine-lube-round-11-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/14478_cucine-lube-round-11.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_24560_cucine-lube-round-12-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_24559_cucine-lube-round-12-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_24558_cucine-lube-round-12-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_24561_cucine-lube-round-12-04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/14479_cucine-lube-round-12.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_24564_cucine-lube-round-13-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/79_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_24563_cucine-lube-round-13-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/80_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_24562_cucine-lube-round-13-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/81_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/14480_cucine-lube-round-13.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/82_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_23940_cucine-lube-round-5-1.jpg",
+      "width": 1800,
+      "height": 1080
+    },
+    {
+      "file": "images/83_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_23960_cucine-lube-round-05-2.jpg",
+      "width": 1080,
+      "height": 1081
+    },
+    {
+      "file": "images/84_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/14661_cucine-lube-round-comp14.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/85_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/i_23941_cucine-lube-round-7-1.jpg",
+      "width": 1920,
+      "height": 1030
+    },
+    {
+      "file": "images/86_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/i_23945_cucine-lube-round-7-2.jpg",
+      "width": 1750,
+      "height": 1080
+    },
+    {
+      "file": "images/87_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/14482_cucine-lube-round-15.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/88_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Round",
+      "source_url": "https://www.cucinelube.it/public/images/i_25130_cucine-lube-round-2.jpg",
+      "width": 1622,
+      "height": 1080
+    },
+    {
+      "file": "images/89_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Round",
+      "source_url": "https://www.cucinelube.it/public/images/i_25131_cucine-lube-round-5.jpg",
+      "width": 1470,
+      "height": 1080
+    },
+    {
+      "file": "images/90_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Round",
+      "source_url": "https://www.cucinelube.it/public/images/i_25127_cucine-lube-round-1.jpg",
+      "width": 1078,
+      "height": 1080
+    },
+    {
+      "file": "images/91_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Round",
+      "source_url": "https://www.cucinelube.it/public/images/i_25128_cucine-lube-round-4.jpg",
+      "width": 1254,
+      "height": 1080
+    },
+    {
+      "file": "images/92_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Round",
+      "source_url": "https://www.cucinelube.it/public/images/i_25126_cucine-lube-round-3.jpg",
+      "width": 1083,
+      "height": 1080
+    },
+    {
+      "file": "images/93_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Round",
+      "source_url": "https://www.cucinelube.it/public/images/i_25129_cucine-lube-round-6.jpg",
+      "width": 1601,
+      "height": 1080
+    },
+    {
+      "file": "images/94_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Round Round",
+      "source_url": "https://www.cucinelube.it/public/images/14483_cucine-lube-round-16.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 94,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

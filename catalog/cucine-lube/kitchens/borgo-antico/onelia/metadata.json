@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/borgo-antico-kitchens/onelia/",
+  "source_section": "borgo-antico-kitchens",
+  "scraped_at": "2026-12-19T12:05:03+00:00",
+  "status": "complete",
+  "slug": "onelia",
+  "name": "Onelia",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "borgo-antico",
+  "category_label": "Kitchens",
+  "subcategory_label": "Borgo Antico Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": null,
+  "finish": "Solid wood and Masonry",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Onelia Solid wood and Masonry",
+  "summary": "LUBE Onelia is a classic kitchen model from the Borgo Antico collection, with a solid wood and masonry finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/520/cat-muratura.pdf?t=1797614560"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/521/st-muratura.pdf?t=1797614560"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/borgo-antico/onelia",
+  "delos": {
+    "name": "Onelia",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Onelia is a classic kitchen model from the Borgo Antico collection, with a solid wood and masonry finish.",
+    "asset_filename": "lube-kitchens-borgo-antico-onelia.webp",
+    "image_url": "/images/catalog/lube-kitchens-borgo-antico-onelia.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Borgo Antico Kitchens Onelia",
+      "source_url": "https://www.cucinelube.it/public/images/i_3764_01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Lacquered White with Grey Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3766_02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Lacquered White with Grey Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3767_03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Lacquered White with Grey Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/16089_cucine-lube-onelia-comp-bianco.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Lacquered Ivory with Orange Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3769_04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Lacquered Ivory with Orange Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3768_05.jpg",
+      "width": 850,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Lacquered Ivory with Orange Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3770_06.jpg",
+      "width": 813,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Lacquered Ivory with Orange Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3771_07.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Lacquered Ivory with Orange Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/16088_cucine-lube-onelia-comp-avorio.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Walnut-stained Ash composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3773_08.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Walnut-stained Ash composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3772_09.jpg",
+      "width": 859,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Walnut-stained Ash composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3774_10.jpg",
+      "width": 852,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Onelia Walnut-stained Ash composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_16278_frassino-tinto-noce.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 13,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

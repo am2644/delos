@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/chairs/",
+  "source_section": "tables-and-chairs/chairs",
+  "scraped_at": "2026-12-19T12:06:54+00:00",
+  "status": "complete",
+  "slug": "freed",
+  "name": "Freed",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "chairs",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Chairs",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Freed is a modern chair by LUBE with plastic material.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/freed.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "chair",
+    "style": "Modern",
+    "materials": [
+      "Plastic material"
+    ],
+    "elements": [],
+    "materials_en": [
+      "Plastic material"
+    ],
+    "elements_en": [],
+    "filter_ids": [
+      "2",
+      "10",
+      "14",
+      "7",
+      "8"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/chairs/freed",
+  "delos": {
+    "name": "Freed Chair",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Freed is a modern chair by LUBE with plastic material.",
+    "asset_filename": "lube-furniture-chairs-freed.webp",
+    "image_url": "/images/catalog/lube-furniture-chairs-freed.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Freed - - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/freed.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

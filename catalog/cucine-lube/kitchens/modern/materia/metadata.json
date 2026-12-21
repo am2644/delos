@@ -1,0 +1,638 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/materia/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:03:00+00:00",
+  "status": "complete",
+  "slug": "materia",
+  "name": "Materia",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Plana Collection",
+  "finish": null,
+  "opening_systems": null,
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Preview Materia",
+  "summary": "LUBE Materia is a modern kitchen model from the Plana Collection.",
+  "description_file": "description.md",
+  "documents": [],
+  "model_dir": "cucine-lube/kitchens/modern/materia",
+  "delos": {
+    "name": "Materia",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "LUBE Materia is a modern kitchen model from the Plana Collection.",
+    "asset_filename": "lube-kitchens-modern-materia.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-materia.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Materia",
+      "source_url": "https://www.cucinelube.it/public/images/17669_1-materia.jpg",
+      "width": 1920,
+      "height": 1074
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/17575_lube-materia-01-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/17576_lube-materia-01-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/17577_lube-materia-01-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/17578_lube-materia-01-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/17579_lube-materia-01-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/17580_lube-materia-01-06.jpg",
+      "width": 907,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/17581_lube-materia-01-07.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/17582_lube-materia-01-08.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/17583_lube-materia-01-tavolo.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/17660_materia-1.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/17590_lube-materia-02-07.jpg",
+      "width": 1543,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/17584_lube-materia-02-01.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/17585_lube-materia-02-02.jpg",
+      "width": 1543,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/17586_lube-materia-02-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/17587_lube-materia-02-04.jpg",
+      "width": 771,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/17588_lube-materia-02-05.jpg",
+      "width": 1697,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/17589_lube-materia-02-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/17661_materia-2.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/17591_lube-materia-03-01.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/17592_lube-materia-03-02.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/17593_lube-materia-03-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/17594_lube-materia-03-04.jpg",
+      "width": 771,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/17595_lube-materia-03-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/17662_materia-3.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/17596_lube-materia-04-01-1.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/17597_lube-materia-04-01.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/17598_lube-materia-04-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/17599_lube-materia-04-03-1v.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/17600_lube-materia-04-04.jpg",
+      "width": 907,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/17601_lube-materia-04-05.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/17602_lube-materia-04-06.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/17603_lube-materia-04-07.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/17663_materia-4.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/17605_261119-materia-05-a.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/17606_261119-materia-05-b.jpg",
+      "width": 1543,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/17607_261119-materia-05-c.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/17608_261119-materia-05-d.jpg",
+      "width": 1697,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/17609_261119-materia-05-f.jpg",
+      "width": 771,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/17610_261119-materia-05-g.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/17664_materia-5.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/17611_lube-materia-06-01.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/17612_lube-materia-06-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/17613_lube-materia-06-03.jpg",
+      "width": 771,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/17614_lube-materia-06-04a.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/17615_lube-materia-06-04b.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/17616_lube-materia-06-05.jpg",
+      "width": 1543,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/17617_lube-materia-06-06.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/17665_materia-6.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/17619_lube-materia-07-01.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/17620_lube-materia-07-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/17621_lube-materia-07-03.jpg",
+      "width": 771,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/17622_lube-materia-07-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/17623_lube-materia-07-05-1.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/17624_lube-materia-07-05-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/17625_lube-materia-07-06.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/17666_materia-7.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/17627_lube-materia-09-a.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/17628_lube-materia-09-b.jpg",
+      "width": 1920,
+      "height": 1344
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/17629_lube-materia-09-c.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/17630_lube-materia-09-d.jpg",
+      "width": 771,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/17631_lube-materia-09-e.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/17632_lube-materia-09-f.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/17633_lube-materia-09-g.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/17634_lube-materia-09-h.jpg",
+      "width": 771,
+      "height": 1080
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/17667_materia-8.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/17635_lube-materia-10-01.jpg",
+      "width": 1851,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/17636_lube-materia-10-02.jpg",
+      "width": 1697,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/17637_lube-materia-10-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/17638_lube-materia-10-04.jpg",
+      "width": 771,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/17639_lube-materia-10-05.jpg",
+      "width": 1543,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/17640_lube-materia-10-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/17641_lube-materia-10-07.jpg",
+      "width": 771,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Materia Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/17668_materia-9.jpg",
+      "width": 1500,
+      "height": 1500
+    }
+  ],
+  "image_count": 74,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

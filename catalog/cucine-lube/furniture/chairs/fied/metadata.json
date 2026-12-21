@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/chairs/",
+  "source_section": "tables-and-chairs/chairs",
+  "scraped_at": "2026-12-19T12:06:53+00:00",
+  "status": "complete",
+  "slug": "fied",
+  "name": "Fied",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "chairs",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Chairs",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Fied is a modern chair by LUBE with covered and padded upholstery.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/fied.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "chair",
+    "style": "Modern",
+    "materials": [
+      "Covered/Padded"
+    ],
+    "elements": [
+      "Chairs / Stools"
+    ],
+    "materials_en": [
+      "Covered/Padded"
+    ],
+    "elements_en": [
+      "Chair / Stool"
+    ],
+    "filter_ids": [
+      "2",
+      "12",
+      "9",
+      "7",
+      "14"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/chairs/fied",
+  "delos": {
+    "name": "Fied Chair",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Fied is a modern chair by LUBE with covered and padded upholstery.",
+    "asset_filename": "lube-furniture-chairs-fied.webp",
+    "image_url": "/images/catalog/lube-furniture-chairs-fied.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Fied - Chairs / Stools - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/fied.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

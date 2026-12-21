@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/tables/",
+  "source_section": "tables-and-chairs/tables",
+  "scraped_at": "2026-12-19T12:06:26+00:00",
+  "status": "complete",
+  "slug": "nak",
+  "name": "Nak",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "tables",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Tables",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Nak is a modern fixed dining table by LUBE with a metal structure.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/nak.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "table",
+    "style": "Modern",
+    "materials": [
+      "Metal structure"
+    ],
+    "elements": [
+      "Fissi"
+    ],
+    "materials_en": [
+      "Metal structure"
+    ],
+    "elements_en": [
+      "Fixed"
+    ],
+    "filter_ids": [
+      "2",
+      "22",
+      "5",
+      "8",
+      "7",
+      "38"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/tables/nak",
+  "delos": {
+    "name": "Nak Table",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Nak is a modern fixed dining table by LUBE with a metal structure.",
+    "asset_filename": "lube-furniture-tables-nak.webp",
+    "image_url": "/images/catalog/lube-furniture-tables-nak.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Nak - Tavolo - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/nak.jpg",
+      "width": 1000,
+      "height": 1001
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

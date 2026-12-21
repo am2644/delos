@@ -1,0 +1,1011 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/shade-lab/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:03:22+00:00",
+  "status": "complete",
+  "slug": "shade-lab",
+  "name": "Shade Lab",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Plana Collection",
+  "finish": "Lacquered",
+  "opening_systems": "with handle, handleless and integrated",
+  "hero_video": "https://www.cucinelube.it/public/video/2025/Lube_ShadeLab_Orizzontale.mp4",
+  "hero_source": "gallery_fallback",
+  "index_label": "New Shade Lab Lacquered",
+  "summary": "Modern Shade Lab Kitchen by LUBE: customize the kitchen to your liking and make your LUBE Shade Lab Modern Kitchen unique.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/448/cat-shadelab.pdf?t=1797615355"
+    },
+    {
+      "title": "Shade Lab Update Catalog",
+      "url": "https://www.cucinelube.it/public/upload/449/cat-ShadeLab-update.pdf?t=1797615355"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/450/st-ShadeLab.pdf?t=1797615355"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/shade-lab",
+  "delos": {
+    "name": "Shade Lab",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "Modern Shade Lab Kitchen by LUBE: customize the kitchen to your liking and make your LUBE Shade Lab Modern Kitchen unique.",
+    "asset_filename": "lube-kitchens-modern-shade-lab.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-shade-lab.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16656_01-shadelab-compo-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16657_02-shadelab-compo-1.jpg",
+      "width": 1920,
+      "height": 1081
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16661_03-shadelab-compo-1.jpg",
+      "width": 900,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16658_04-shadelab-compo-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16662_05-shadelab-compo-1.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16659_06-shadelab-compo-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16660_07-shadelab-compo-1.jpg",
+      "width": 1920,
+      "height": 1081
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16761_shadelab-update-composizione-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16667_01-shadelab-compo-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16668_02-shadelab-compo-2.jpg",
+      "width": 1920,
+      "height": 1078
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16669_03-shadelab-compo-2.jpg",
+      "width": 1920,
+      "height": 1264
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16664_04-shadelab-compo-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16665_05-shadelab-compo-2.jpg",
+      "width": 888,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16666_06-shadelab-compo-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16671_07-shadelab-compo-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16793_08-shade-lab-compo-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16762_shadelab-update-composizione-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16677_01-shadelab-compo-3.jpg",
+      "width": 1920,
+      "height": 1242
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16678_02-shadelab-compo-3.jpg",
+      "width": 1920,
+      "height": 1242
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16676_03-shadelab-compo-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16679_04-shadelab-compo-3.jpg",
+      "width": 1920,
+      "height": 1242
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16675_05-shadelab-compo-3.jpg",
+      "width": 1920,
+      "height": 1920
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16673_06-shadelab-compo-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16674_07-shadelab-compo-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16763_shadelab-update-composizione-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16683_01-shadelab-compo-4.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16687_02-shadelab-compo-4.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16684_03-shadelab-compo-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16682_04-shadelab-compo-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16681_05-shadelab-compo-4.jpg",
+      "width": 900,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16686_06-shadelab-compo-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16688_07-shadelab-compo-4.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16685_08-shadelab-compo-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16792_shadelab-update-composizione-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16693_01-shadelab-compo-5.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16695_02-shadelab-compo-5.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16690_03-shadelab-compo-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16691_04-shadelab-compo-5.jpg",
+      "width": 819,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16692_05-shadelab-compo-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16694_06-shadelab-compo-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16696_07-shadelab-compo-5.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16765_shadelab-update-composizione-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15461_01-sl-comp-01.jpg",
+      "width": 1920,
+      "height": 1172
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15462_01-sl-comp-01-alt.jpg",
+      "width": 1920,
+      "height": 1242
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15463_02-sl-comp-01.jpg",
+      "width": 1920,
+      "height": 1165
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15464_03-sl-comp-01.jpg",
+      "width": 1920,
+      "height": 1242
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15465_04-sl-comp-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15466_05-sl-comp-01.jpg",
+      "width": 1920,
+      "height": 1164
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15467_06-sl-comp-01.jpg",
+      "width": 925,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15468_07-sl-comp-01.jpg",
+      "width": 1920,
+      "height": 1242
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15469_08-sl-comp-01.jpg",
+      "width": 1920,
+      "height": 1242
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15470_09-sl-comp-01.jpg",
+      "width": 925,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/15182_cucine-lube-shadelab-comp01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/15471_01-sl-comp-02.jpg",
+      "width": 1920,
+      "height": 1172
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/15472_02-sl-comp-02.jpg",
+      "width": 1920,
+      "height": 1053
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/15473_03-sl-comp-02.jpg",
+      "width": 1920,
+      "height": 1053
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/15474_04-sl-comp-02.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/15475_05-sl-comp-02.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/15476_06-sl-comp-02.jpg",
+      "width": 1920,
+      "height": 1053
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/15183_cucine-lube-shadelab-comp02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/15811_sl07-generale-mod.jpg",
+      "width": 1920,
+      "height": 1242
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/15478_02-sl-comp-03.jpg",
+      "width": 1920,
+      "height": 1242
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/15479_03-sl-comp-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/15813_sl07-02-mod.jpg",
+      "width": 1920,
+      "height": 1242
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/15812_sl07-03-mod.jpg",
+      "width": 1920,
+      "height": 1920
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/15482_06-sl-comp-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/15483_07-sl-comp-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/15484_08-sl-comp-03.jpg",
+      "width": 925,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/15184_cucine-lube-shadelab-comp03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/15485_01-sl-comp-04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/15486_02-sl-comp-04-alt.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/15487_02-sl-comp-04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/15488_03-sl-comp-04.jpg",
+      "width": 925,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/15489_04-sl-comp-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/15490_05-sl-comp-04.jpg",
+      "width": 925,
+      "height": 1080
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/15491_06-sl-comp-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/15492_07-sl-comp-04.jpg",
+      "width": 1920,
+      "height": 1110
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/15191_cucine-lube-shadelab-comp04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/79_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/15493_01-sl-comp-05.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/80_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/15494_02-sl-comp-05.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/81_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/15495_03-sl-comp-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/82_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/15496_04-sl-comp-05.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/83_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/15497_05-sl-comp-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/84_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/15498_06-sl-comp-05.jpg",
+      "width": 1920,
+      "height": 1076
+    },
+    {
+      "file": "images/85_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/15192_cucine-lube-shadelab-comp05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/86_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog reference var. 5",
+      "source_url": "https://www.cucinelube.it/public/images/15671_shade-lab-comp5-var.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/87_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog reference var. 5",
+      "source_url": "https://www.cucinelube.it/public/images/15672_cucine-lube-shadelab-comp05-var02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/88_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/15499_01-sl-comp-06.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/89_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/15500_02-sl-comp-06.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/90_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/15501_03-sl-comp-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/91_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/15502_04-sl-comp-06.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/92_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/15503_05-sl-comp-06.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/93_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/15504_06-sl-comp-06.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/94_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/15193_cucine-lube-shadelab-comp06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/95_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/15505_01-sl-comp-07.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/96_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/15506_02-sl-comp-07.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/97_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/15507_03-sl-comp-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/98_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/15508_04-sl-comp-07.jpg",
+      "width": 925,
+      "height": 1080
+    },
+    {
+      "file": "images/99_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/15509_05-sl-comp-07.jpg",
+      "width": 925,
+      "height": 1080
+    },
+    {
+      "file": "images/100_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/15510_06-sl-comp-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/101_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/15188_cucine-lube-shadelab-comp07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/102_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/15511_01-sl-comp-08.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/103_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/15512_02-sl-comp-08.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/104_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/15513_03-sl-comp-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/105_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/15514_04-sl-comp-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/106_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/15515_05-sl-comp-08.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/107_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/15516_06-sl-comp-08.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/108_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/15517_07-sl-comp-08.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/109_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/15518_08-sl-comp-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/110_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/15519_09-sl-comp-08.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/111_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/15194_cucine-lube-shadelab-comp08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/112_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/15520_01-sl-comp-09.jpg",
+      "width": 1920,
+      "height": 1164
+    },
+    {
+      "file": "images/113_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/15521_02-sl-comp-09.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/114_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/15522_03-sl-comp-09.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/115_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/15523_04-sl-comp-09.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/116_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/15524_05-sl-comp-09.jpg",
+      "width": 1200,
+      "height": 1080
+    },
+    {
+      "file": "images/117_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/15525_06-sl-comp-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/118_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/15526_07-sl-comp-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/119_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Shade Lab Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/15189_cucine-lube-shadelab-comp09.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 119,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

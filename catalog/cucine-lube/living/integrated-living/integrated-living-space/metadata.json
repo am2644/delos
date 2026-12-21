@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/living-area/integrated-living-space/",
+  "source_section": "living-area",
+  "scraped_at": "2026-12-19T12:05:55+00:00",
+  "status": "complete",
+  "slug": "integrated-living-space",
+  "name": "Integrated Living Space",
+  "brand": "LUBE",
+  "catalog_category": "living",
+  "catalog_subcategory": "integrated-living",
+  "category_label": "Living area",
+  "subcategory_label": "Integrated Living",
+  "delos_category": "Living",
+  "style": "Modern",
+  "source_heading": "Integrated living space",
+  "index_label": "Integrated living space",
+  "summary": "LUBE Integrated Living Space: modern living solution from the Living LUBE collection. Integrated living spaces offer a unique beauty in perfect harmony with the kitchen environment.",
+  "description_file": "description.md",
+  "documents": [],
+  "model_dir": "cucine-lube/living/integrated-living/integrated-living-space",
+  "delos": {
+    "name": "Integrated Living Space",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "LUBE Integrated Living Space: modern living solution from the Living LUBE collection. Integrated living spaces offer a unique beauty in perfect harmony with the kitchen environment.",
+    "asset_filename": "lube-living-integrated-living-integrated-living-space.webp",
+    "image_url": "/images/catalog/lube-living-integrated-living-integrated-living-space.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Living area - Integrated living space Immagina Plus",
+      "source_url": "https://www.cucinelube.it/public/images/i_14289_luna-11.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27572_cucine-lube-immagina-10-04.jpg",
+      "width": 1585,
+      "height": 1920
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14287_luna-10.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14288_luna-13.jpg",
+      "width": 1729,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14182_clover-26.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14197_creativa-7.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14198_creativa-8.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14204_creativa-9.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Agnese",
+      "source_url": "https://www.cucinelube.it/public/images/i_14384_agnese-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Agnese",
+      "source_url": "https://www.cucinelube.it/public/images/i_14383_agnese-1.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_14385_claudia-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_14386_claudia-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_14387_laura-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Beatrice",
+      "source_url": "https://www.cucinelube.it/public/images/i_14388_beatrice-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Integrated living space Rebecca",
+      "source_url": "https://www.cucinelube.it/public/images/i_14389_rebecca-1.jpg",
+      "width": 1920,
+      "height": 1445
+    }
+  ],
+  "image_count": 15,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

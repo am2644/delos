@@ -1,0 +1,1591 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/clover/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:03:35+00:00",
+  "status": "complete",
+  "slug": "clover",
+  "name": "Clover",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Plana Collection",
+  "finish": "Lacquered and Porcelain stoneware",
+  "opening_systems": "with handle, handleless and integrated",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Clover Lacquered and Porcelain stoneware",
+  "summary": "Modern Clover Kitchen by LUBE: Customize the kitchen to your liking and make your LUBE Clover Modern Kitchen unique.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/453/cat-clover.pdf?t=1797637146"
+    },
+    {
+      "title": "Design Collection Catalog",
+      "url": "https://www.cucinelube.it/public/upload/454/cat-clover-design-collection.pdf?t=1797637146"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/455/st-clover.pdf?t=1797637146"
+    },
+    {
+      "title": "Design Collection Card",
+      "url": "https://www.cucinelube.it/public/upload/456/st-clover-design-collection.pdf?t=1797637146"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/clover",
+  "delos": {
+    "name": "Clover",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "Modern Clover Kitchen by LUBE: Customize the kitchen to your liking and make your LUBE Clover Modern Kitchen unique.",
+    "asset_filename": "lube-kitchens-modern-clover.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-clover.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_17020_clover-design-collection-mutina.jpg",
+      "width": 1920,
+      "height": 1037
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/13560_01-composizione-21-clover.jpg",
+      "width": 1244,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/13562_03-composizione-21-clover.jpg",
+      "width": 1920,
+      "height": 1305
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/13559_02-composizione-21-clover.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/13561_04-composizione-21-clover.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/13558_05-composizione-21-clover.jpg",
+      "width": 720,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/13563_06-composizione-21-clover.jpg",
+      "width": 1920,
+      "height": 1356
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/16827_00-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14708_01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14711_02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14709_03.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14707_04.jpg",
+      "width": 889,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14706_05.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_14710_06.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16828_01-clover-dc.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_14715_gres-mutina-gesso-03.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_14712_gres-mutina-gesso-04.jpg",
+      "width": 889,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_16905_gres-mutina-gesso-05.jpg",
+      "width": 888,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16829_02-clover-dc.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_14717_gres-mutina-avana-02.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_14719_gres-mutina-avana-03.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_14716_gres-mutina-avana-04.jpg",
+      "width": 1920,
+      "height": 1037
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_14720_gres-mutina-avana-05.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16830_03-clover-dc.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14644_cucine-lube-design-collection-compo4-3.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14642_cucine-lube-design-collection-compo4-1.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14641_cucine-lube-design-collection-compo4-2.jpg",
+      "width": 1776,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14643_cucine-lube-design-collection-compo4-4.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_16910_noce-canaletto-dogato-05.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_16911_noce-canaletto-dogato-06.jpg",
+      "width": 1215,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16831_04-clover-dc.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_16913_rovere-polvere-01.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_16914_rovere-polvere-02.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_16915_rovere-polvere-03.jpg",
+      "width": 888,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_16916_rovere-polvere-04.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_16917_rovere-polvere-05.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_16918_rovere-polvere-06.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16832_05-clover-dc.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_16920_rovere-tan-dogato-01.jpg",
+      "width": 1920,
+      "height": 1152
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_16921_rovere-tan-dogato-02.jpg",
+      "width": 1920,
+      "height": 1152
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_16923_rovere-tan-dogato-04.jpg",
+      "width": 1920,
+      "height": 1152
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_16925_rovere-tan-dogato-05.jpg",
+      "width": 1920,
+      "height": 1152
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_16926_rovere-tan-dogato-06.jpg",
+      "width": 1920,
+      "height": 1152
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_16927_rovere-tan-dogato-07.jpg",
+      "width": 868,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16833_06-clover-dc.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_22525_cucine-lube-clover-dc-2.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_22524_cucine-lube-clover-dc-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_22522_cucine-lube-clover-dc-1.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_22523_cucine-lube-clover-dc-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Design Collection Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16834_07-clover-dc.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_218_04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_219_03.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_220_05.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_221_06.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_223_07.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_222_08.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16835_01-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_227_10.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_228_11.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_225_12.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_224_13.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_229_14.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_226_09.jpg",
+      "width": 887,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14465_clover-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_231_16.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_232_17.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_233_18.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_234_19.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_230_15.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_235_20.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_236_21.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16836_03-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_239_23.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_237_24.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_241_25.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_238_22.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_240_26.jpg",
+      "width": 776,
+      "height": 1080
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_242_27.jpg",
+      "width": 1920,
+      "height": 1210
+    },
+    {
+      "file": "images/79_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_243_28.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/80_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16837_04-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/81_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_246_30.jpg",
+      "width": 1920,
+      "height": 1057
+    },
+    {
+      "file": "images/82_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_244_31.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/83_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_245_29.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/84_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_249_32.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/85_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_248_33.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/86_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_247_34.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/87_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16838_05-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/88_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_259_36.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/89_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_261_37.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/90_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_258_35.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/91_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_260_38.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/92_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_257_39.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/93_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_263_41.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/94_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_262_40.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/95_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14233_clover-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/96_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_265_43.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/97_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_266_44.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/98_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_264_42.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/99_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_267_45.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/100_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_268_46.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/101_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16839_06-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/102_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_270_48.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/103_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_271_49.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/104_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_269_47.jpg",
+      "width": 935,
+      "height": 1080
+    },
+    {
+      "file": "images/105_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_272_50.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/106_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_273_51.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/107_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_274_52.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/108_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/16840_08-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/109_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_277_54.jpg",
+      "width": 1855,
+      "height": 1080
+    },
+    {
+      "file": "images/110_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_279_55.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/111_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_278_56.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/112_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_275_53.jpg",
+      "width": 1230,
+      "height": 1080
+    },
+    {
+      "file": "images/113_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_281_59.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/114_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_276_57.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/115_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_280_58.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/116_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14237_clover-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/117_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_282_61.jpg",
+      "width": 1920,
+      "height": 1059
+    },
+    {
+      "file": "images/118_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_285_62.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/119_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_284_63.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/120_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_286_64.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/121_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_287_65.jpg",
+      "width": 1920,
+      "height": 1056
+    },
+    {
+      "file": "images/122_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16272_10-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/123_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_288_67.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/124_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_291_68.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/125_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_290_69.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/126_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_292_70.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/127_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_293_71.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/128_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_294_72.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/129_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_295_73.jpg",
+      "width": 1920,
+      "height": 1163
+    },
+    {
+      "file": "images/130_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_289_66.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/131_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16841_11-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/132_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_297_75.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/133_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_298_76.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/134_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_299_77.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/135_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_300_78.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/136_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_301_79.jpg",
+      "width": 1920,
+      "height": 1450
+    },
+    {
+      "file": "images/137_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/16842_12-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/138_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_303_81.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/139_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_302_80.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/140_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_305_82.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/141_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_20400_cucine-lube-clover-comp13-01.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/142_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_306_83.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/143_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_308_86.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/144_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_20401_cucine-lube-clover-comp13-02.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/145_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_20402_cucine-lube-clover-comp13-03.jpg",
+      "width": 1824,
+      "height": 1080
+    },
+    {
+      "file": "images/146_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/16843_13-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/147_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_310_89.jpg",
+      "width": 1863,
+      "height": 1080
+    },
+    {
+      "file": "images/148_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_312_90.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/149_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_311_88.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/150_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_314_91.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/151_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_313_92.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/152_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_315_93.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/153_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_20403_cucine-lube-clover-comp14-01.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/154_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_317_95.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/155_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/16844_14-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/156_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/i_320_97.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/157_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/i_321_98.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/158_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/i_319_96.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/159_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/i_322_99.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/160_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/i_318_100.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/161_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/16845_15-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/162_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_323_102.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/163_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_324_101.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/164_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_325_103.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/165_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_326_104.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/166_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_327_105.jpg",
+      "width": 1867,
+      "height": 1080
+    },
+    {
+      "file": "images/167_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_328_106.jpg",
+      "width": 1920,
+      "height": 1426
+    },
+    {
+      "file": "images/168_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_329_107.jpg",
+      "width": 1650,
+      "height": 1080
+    },
+    {
+      "file": "images/169_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/16846_16-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/170_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/i_331_109.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/171_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/i_332_110.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/172_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/i_330_108.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/173_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/i_333_111.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/174_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/16847_17-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/175_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/i_334_113.jpg",
+      "width": 1823,
+      "height": 1080
+    },
+    {
+      "file": "images/176_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/i_335_112.jpg",
+      "width": 1823,
+      "height": 1080
+    },
+    {
+      "file": "images/177_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/i_337_114.jpg",
+      "width": 1823,
+      "height": 1080
+    },
+    {
+      "file": "images/178_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/i_336_115.jpg",
+      "width": 1823,
+      "height": 1080
+    },
+    {
+      "file": "images/179_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/i_338_116.jpg",
+      "width": 1823,
+      "height": 1080
+    },
+    {
+      "file": "images/180_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/16848_18-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/181_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 19",
+      "source_url": "https://www.cucinelube.it/public/images/i_339_118.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/182_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 19",
+      "source_url": "https://www.cucinelube.it/public/images/i_341_119.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/183_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 19",
+      "source_url": "https://www.cucinelube.it/public/images/i_343_120.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/184_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 19",
+      "source_url": "https://www.cucinelube.it/public/images/i_342_117.jpg",
+      "width": 916,
+      "height": 1080
+    },
+    {
+      "file": "images/185_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 19",
+      "source_url": "https://www.cucinelube.it/public/images/i_340_121.jpg",
+      "width": 1919,
+      "height": 1080
+    },
+    {
+      "file": "images/186_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Composition Catalog Ref. 19",
+      "source_url": "https://www.cucinelube.it/public/images/16849_19-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/187_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_25900_cucine-lube-clover-1.jpg",
+      "width": 1848,
+      "height": 1080
+    },
+    {
+      "file": "images/188_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_25899_cucine-lube-clover-2.jpg",
+      "width": 979,
+      "height": 1080
+    },
+    {
+      "file": "images/189_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_25901_cucine-lube-clover-3.jpg",
+      "width": 912,
+      "height": 1080
+    },
+    {
+      "file": "images/190_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_25902_cucine-lube-clover-4.jpg",
+      "width": 1848,
+      "height": 1080
+    },
+    {
+      "file": "images/191_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Clover Clover",
+      "source_url": "https://www.cucinelube.it/public/images/16850_25-clover.jpg",
+      "width": 1500,
+      "height": 1500
+    }
+  ],
+  "image_count": 191,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

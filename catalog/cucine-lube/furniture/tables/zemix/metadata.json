@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/tables/",
+  "source_section": "tables-and-chairs/tables",
+  "scraped_at": "2026-12-19T12:06:42+00:00",
+  "status": "complete",
+  "slug": "zemix",
+  "name": "Zemix",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "tables",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Tables",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Zemix is a modern extendable dining table by LUBE with metal.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/zemix.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "table",
+    "style": "Modern",
+    "materials": [
+      "Metal"
+    ],
+    "elements": [
+      "Fissi",
+      "Allungabili"
+    ],
+    "materials_en": [
+      "Metal"
+    ],
+    "elements_en": [
+      "Fixed",
+      "Extendable"
+    ],
+    "filter_ids": [
+      "2",
+      "11",
+      "5",
+      "7",
+      "38",
+      "39"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/tables/zemix",
+  "delos": {
+    "name": "Zemix Table",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Zemix is a modern extendable dining table by LUBE with metal.",
+    "asset_filename": "lube-furniture-tables-zemix.webp",
+    "image_url": "/images/catalog/lube-furniture-tables-zemix.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Zemix - Tavolo - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/zemix.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

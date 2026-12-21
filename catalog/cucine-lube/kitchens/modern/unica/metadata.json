@@ -1,0 +1,975 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/unica/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:04:14+00:00",
+  "status": "complete",
+  "slug": "unica",
+  "name": "Unica",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Signum Collection",
+  "finish": "Melamine",
+  "opening_systems": "with handle, handleless and integrated",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Unica Melamine",
+  "summary": "LUBE Unica is a modern kitchen model from the Signum Collection, with a melamine finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/483/cat-unica.pdf?t=1797649207"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/484/st-unica.pdf?t=1797649207"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/unica",
+  "delos": {
+    "name": "Unica",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "LUBE Unica is a modern kitchen model from the Signum Collection, with a melamine finish.",
+    "asset_filename": "lube-kitchens-modern-unica.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-unica.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Unica",
+      "source_url": "https://www.cucinelube.it/public/images/i_24886_cucine-lube-unica-3.jpg",
+      "width": 1920,
+      "height": 960
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14910_unica-01.jpg",
+      "width": 1920,
+      "height": 960
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14911_unica-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14912_unica-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14913_unica-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14914_unica-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14915_unica-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14916_unica-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14917_unica-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_22986_cucina-lube-unica-01-1.jpg",
+      "width": 1920,
+      "height": 998
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_22985_cucina-lube-unica-01-2.jpg",
+      "width": 1506,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_22980_cucina-lube-unica-01-3.jpg",
+      "width": 815,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_22984_cucina-lube-unica-01-4.jpg",
+      "width": 956,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_22981_cucina-lube-unica-01-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_22983_cucina-lube-unica-01-6.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_22982_cucina-lube-unica-01-7.jpg",
+      "width": 1920,
+      "height": 999
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14309_unica-composizione-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_22989_cucina-lube-unica-02-1.jpg",
+      "width": 1920,
+      "height": 997
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_22991_cucina-lube-unica-02-4.jpg",
+      "width": 1920,
+      "height": 995
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_22988_cucina-lube-unica-02-3.jpg",
+      "width": 959,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_22987_cucina-lube-unica-02-2.jpg",
+      "width": 815,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_22990_cucina-lube-unica-02-5.jpg",
+      "width": 959,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_22992_cucina-lube-unica-02-6.jpg",
+      "width": 963,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_22993_cucina-lube-unica-02-7.jpg",
+      "width": 1920,
+      "height": 998
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14310_unica-composizione-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_23000_cucina-lube-unica-03-1.jpg",
+      "width": 1920,
+      "height": 997
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_22999_cucina-lube-unica-03-6.jpg",
+      "width": 1920,
+      "height": 995
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_22995_cucina-lube-unica-03-2.jpg",
+      "width": 816,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_22996_cucina-lube-unica-03-3.jpg",
+      "width": 968,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_22998_cucina-lube-unica-03-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_22997_cucina-lube-unica-03-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_23001_cucina-lube-unica-03-7.jpg",
+      "width": 1665,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14449_unica-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_23008_cucina-lube-unica-04-1.jpg",
+      "width": 1920,
+      "height": 991
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_23002_cucina-lube-unica-04-2.jpg",
+      "width": 816,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_23004_cucina-lube-unica-04-3.jpg",
+      "width": 956,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_23006_cucina-lube-unica-04-4.jpg",
+      "width": 956,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_23005_cucina-lube-unica-04-5.jpg",
+      "width": 1567,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_23003_cucina-lube-unica-04-6.jpg",
+      "width": 957,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_23007_cucina-lube-unica-04-7.jpg",
+      "width": 956,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14450_unica-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_23014_cucina-lube-unica-05-1.jpg",
+      "width": 1920,
+      "height": 997
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_23011_cucina-lube-unica-05-2.jpg",
+      "width": 816,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_23009_cucina-lube-unica-05-3.jpg",
+      "width": 956,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_23013_cucina-lube-unica-05-4.jpg",
+      "width": 1133,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_23012_cucina-lube-unica-05-5.jpg",
+      "width": 1133,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_23010_cucina-lube-unica-05-6.jpg",
+      "width": 1133,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_23015_cucina-lube-unica-05-7.jpg",
+      "width": 1920,
+      "height": 992
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_23016_cucina-lube-unica-05-8.jpg",
+      "width": 958,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_23017_cucina-lube-unica-05-9.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14311_unica-composizione-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_23026_cucina-lube-unica-06-1.jpg",
+      "width": 1920,
+      "height": 995
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_23027_cucina-lube-unica-06-2.jpg",
+      "width": 816,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_23028_cucina-lube-unica-06-3.jpg",
+      "width": 1920,
+      "height": 1065
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_23030_cucina-lube-unica-06-4.jpg",
+      "width": 959,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_23029_cucina-lube-unica-06-5.jpg",
+      "width": 960,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_23031_cucina-lube-unica-06-6.jpg",
+      "width": 1920,
+      "height": 995
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14451_unica-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_23034_cucina-lube-unica-07-1.jpg",
+      "width": 1920,
+      "height": 998
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_23032_cucina-lube-unica-07-2.jpg",
+      "width": 818,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_23033_cucina-lube-unica-07-3.jpg",
+      "width": 956,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_23036_cucina-lube-unica-07-4.jpg",
+      "width": 1920,
+      "height": 992
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_23035_cucina-lube-unica-07-5.jpg",
+      "width": 958,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14452_unica-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_23037_cucina-lube-unica-08-1.jpg",
+      "width": 1920,
+      "height": 996
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_23038_cucina-lube-unica-08-2.jpg",
+      "width": 816,
+      "height": 1080
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_23041_cucina-lube-unica-08-5.jpg",
+      "width": 1920,
+      "height": 995
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_23039_cucina-lube-unica-08-3.jpg",
+      "width": 958,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_23040_cucina-lube-unica-08-4.jpg",
+      "width": 955,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_23042_cucina-lube-unica-08-6.jpg",
+      "width": 1563,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/14312_unica-composizione-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_23048_cucina-lube-unica-09-1.jpg",
+      "width": 1920,
+      "height": 999
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_23043_cucina-lube-unica-09-2.jpg",
+      "width": 816,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_23045_cucina-lube-unica-09-3.jpg",
+      "width": 962,
+      "height": 1080
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_23044_cucina-lube-unica-09-4.jpg",
+      "width": 964,
+      "height": 1080
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_23047_cucina-lube-unica-09-5.jpg",
+      "width": 1920,
+      "height": 990
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_23046_cucina-lube-unica-09-6.jpg",
+      "width": 864,
+      "height": 1080
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14313_unica-composizione-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/79_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_23054_cucina-lube-unica-10-1.jpg",
+      "width": 1920,
+      "height": 996
+    },
+    {
+      "file": "images/80_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_23049_cucina-lube-unica-10-2.jpg",
+      "width": 816,
+      "height": 1080
+    },
+    {
+      "file": "images/81_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_23050_cucina-lube-unica-10-3.jpg",
+      "width": 956,
+      "height": 1080
+    },
+    {
+      "file": "images/82_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_23051_cucina-lube-unica-10-4.jpg",
+      "width": 960,
+      "height": 1080
+    },
+    {
+      "file": "images/83_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_23055_cucina-lube-unica-10-5.jpg",
+      "width": 1920,
+      "height": 998
+    },
+    {
+      "file": "images/84_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_23052_cucina-lube-unica-10-6.jpg",
+      "width": 1075,
+      "height": 1080
+    },
+    {
+      "file": "images/85_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_23053_cucina-lube-unica-10-7.jpg",
+      "width": 1075,
+      "height": 1080
+    },
+    {
+      "file": "images/86_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/14453_unica-10.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/87_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_23061_cucina-lube-unica-11-1.jpg",
+      "width": 1920,
+      "height": 998
+    },
+    {
+      "file": "images/88_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_23057_cucina-lube-unica-11-2.jpg",
+      "width": 814,
+      "height": 1080
+    },
+    {
+      "file": "images/89_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_23058_cucina-lube-unica-11-3.jpg",
+      "width": 955,
+      "height": 1080
+    },
+    {
+      "file": "images/90_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_23056_cucina-lube-unica-11-4.jpg",
+      "width": 956,
+      "height": 1080
+    },
+    {
+      "file": "images/91_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_23059_cucina-lube-unica-11-5.jpg",
+      "width": 1920,
+      "height": 994
+    },
+    {
+      "file": "images/92_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_23060_cucina-lube-unica-11-7.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/93_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_23062_cucina-lube-unica-11-6.jpg",
+      "width": 1920,
+      "height": 1253
+    },
+    {
+      "file": "images/94_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/14454_unica-11.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/95_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_23064_cucina-lube-unica-12-1.jpg",
+      "width": 1920,
+      "height": 999
+    },
+    {
+      "file": "images/96_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_23063_cucina-lube-unica-12-2.jpg",
+      "width": 814,
+      "height": 1080
+    },
+    {
+      "file": "images/97_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_23065_cucina-lube-unica-12-3.jpg",
+      "width": 958,
+      "height": 1080
+    },
+    {
+      "file": "images/98_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_23066_cucina-lube-unica-12-4.jpg",
+      "width": 962,
+      "height": 1080
+    },
+    {
+      "file": "images/99_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_23068_cucina-lube-unica-12-5.jpg",
+      "width": 1920,
+      "height": 995
+    },
+    {
+      "file": "images/100_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_23067_cucina-lube-unica-12-6.jpg",
+      "width": 1920,
+      "height": 996
+    },
+    {
+      "file": "images/101_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_23069_cucina-lube-unica-12-7.jpg",
+      "width": 1920,
+      "height": 1015
+    },
+    {
+      "file": "images/102_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/14314_unica-composizione-12.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/103_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_23075_cucina-lube-unica-13-1.jpg",
+      "width": 1920,
+      "height": 1003
+    },
+    {
+      "file": "images/104_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_23070_cucina-lube-unica-13-2.jpg",
+      "width": 813,
+      "height": 1080
+    },
+    {
+      "file": "images/105_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_23071_cucina-lube-unica-13-3.jpg",
+      "width": 956,
+      "height": 1080
+    },
+    {
+      "file": "images/106_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_23072_cucina-lube-unica-13-4.jpg",
+      "width": 962,
+      "height": 1080
+    },
+    {
+      "file": "images/107_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_23076_cucina-lube-unica-13-5.jpg",
+      "width": 1920,
+      "height": 994
+    },
+    {
+      "file": "images/108_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_23074_cucina-lube-unica-13-6.jpg",
+      "width": 955,
+      "height": 1080
+    },
+    {
+      "file": "images/109_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_23073_cucina-lube-unica-13-7.jpg",
+      "width": 959,
+      "height": 1080
+    },
+    {
+      "file": "images/110_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_23077_cucina-lube-unica-13-8.jpg",
+      "width": 1920,
+      "height": 1000
+    },
+    {
+      "file": "images/111_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/14455_unica-13.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/112_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_24008_cucine-lube-unica-01.jpg",
+      "width": 1783,
+      "height": 1080
+    },
+    {
+      "file": "images/113_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_24009_cucine-lube-unica-02.jpg",
+      "width": 1920,
+      "height": 1163
+    },
+    {
+      "file": "images/114_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_24010_cucine-lube-unica-03.jpg",
+      "width": 1783,
+      "height": 1080
+    },
+    {
+      "file": "images/115_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Unica Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/14315_unica-composizione-14.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 115,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

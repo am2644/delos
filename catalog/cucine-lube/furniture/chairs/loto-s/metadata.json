@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/chairs/",
+  "source_section": "tables-and-chairs/chairs",
+  "scraped_at": "2026-12-19T12:07:00+00:00",
+  "status": "complete",
+  "slug": "loto-s",
+  "name": "Loto",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "chairs",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Chairs",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Loto is a modern chair by LUBE with wood and lacquered finishes.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/loto-s.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "chair",
+    "style": "Modern",
+    "materials": [
+      "Wood/Lacquered"
+    ],
+    "elements": [
+      "Chairs / Stools"
+    ],
+    "materials_en": [
+      "Wood/Lacquered"
+    ],
+    "elements_en": [
+      "Chair / Stool"
+    ],
+    "filter_ids": [
+      "2",
+      "13",
+      "9",
+      "14",
+      "7",
+      "8"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/chairs/loto-s",
+  "delos": {
+    "name": "Loto Chair",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Loto is a modern chair by LUBE with wood and lacquered finishes.",
+    "asset_filename": "lube-furniture-chairs-loto-s.webp",
+    "image_url": "/images/catalog/lube-furniture-chairs-loto-s.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Loto - Chairs / Stools - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/loto-s.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

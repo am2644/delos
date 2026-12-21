@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/tables/",
+  "source_section": "tables-and-chairs/tables",
+  "scraped_at": "2026-12-19T12:06:42+00:00",
+  "status": "complete",
+  "slug": "zenar",
+  "name": "Zenar",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "tables",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Tables",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Zenar is a modern extendable dining table by LUBE with a metal structure.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/zenar.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "table",
+    "style": "Modern",
+    "materials": [
+      "Metal structure"
+    ],
+    "elements": [
+      "Allungabili"
+    ],
+    "materials_en": [
+      "Metal structure"
+    ],
+    "elements_en": [
+      "Extendable"
+    ],
+    "filter_ids": [
+      "2",
+      "5",
+      "7",
+      "22",
+      "8",
+      "25",
+      "39"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/tables/zenar",
+  "delos": {
+    "name": "Zenar Table",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Zenar is a modern extendable dining table by LUBE with a metal structure.",
+    "asset_filename": "lube-furniture-tables-zenar.webp",
+    "image_url": "/images/catalog/lube-furniture-tables-zenar.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Zenar - Penisola - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/zenar.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

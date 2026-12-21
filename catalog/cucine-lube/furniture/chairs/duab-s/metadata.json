@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/chairs/",
+  "source_section": "tables-and-chairs/chairs",
+  "scraped_at": "2026-12-19T12:06:51+00:00",
+  "status": "complete",
+  "slug": "duab-s",
+  "name": "Duab",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "chairs",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Chairs",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Duab is a modern bench by LUBE with metal.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/duab-s.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "bench",
+    "style": "Modern",
+    "materials": [
+      "Metal"
+    ],
+    "elements": [
+      "Benchs",
+      "Chairs / Stools"
+    ],
+    "materials_en": [
+      "Metal"
+    ],
+    "elements_en": [
+      "Bench",
+      "Chair / Stool"
+    ],
+    "filter_ids": [
+      "2",
+      "11",
+      "15",
+      "7",
+      "9",
+      "8"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/chairs/duab-s",
+  "delos": {
+    "name": "Duab Bench",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Duab is a modern bench by LUBE with metal.",
+    "asset_filename": "lube-furniture-chairs-duab-s.webp",
+    "image_url": "/images/catalog/lube-furniture-chairs-duab-s.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Duab - Benchs - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/duab-s.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

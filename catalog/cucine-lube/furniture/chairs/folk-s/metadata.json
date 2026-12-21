@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/chairs/",
+  "source_section": "tables-and-chairs/chairs",
+  "scraped_at": "2026-12-19T12:06:54+00:00",
+  "status": "complete",
+  "slug": "folk-s",
+  "name": "Folk",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "chairs",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Chairs",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Folk is a modern bench by LUBE with wood and lacquered finishes.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/folk-s.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "bench",
+    "style": "Modern",
+    "materials": [
+      "Wood/Lacquered"
+    ],
+    "elements": [
+      "Benchs",
+      "Chairs / Stools"
+    ],
+    "materials_en": [
+      "Wood/Lacquered"
+    ],
+    "elements_en": [
+      "Bench",
+      "Chair / Stool"
+    ],
+    "filter_ids": [
+      "2",
+      "13",
+      "15",
+      "9",
+      "7",
+      "8"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/chairs/folk-s",
+  "delos": {
+    "name": "Folk Bench",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Folk is a modern bench by LUBE with wood and lacquered finishes.",
+    "asset_filename": "lube-furniture-chairs-folk-s.webp",
+    "image_url": "/images/catalog/lube-furniture-chairs-folk-s.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Folk - Benchs - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/folk-s.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

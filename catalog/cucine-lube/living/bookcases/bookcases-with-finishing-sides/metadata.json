@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/living-area/bookcases-with-finishing-sides/",
+  "source_section": "living-area",
+  "scraped_at": "2026-12-19T12:05:47+00:00",
+  "status": "complete",
+  "slug": "bookcases-with-finishing-sides",
+  "name": "Bookcases with Finishing Sides",
+  "brand": "LUBE",
+  "catalog_category": "living",
+  "catalog_subcategory": "bookcases",
+  "category_label": "Living area",
+  "subcategory_label": "Bookcases",
+  "delos_category": "Living",
+  "style": "Modern",
+  "source_heading": "Bookcases with finishing sides",
+  "index_label": "Bookcases with finishing sides",
+  "summary": "LUBE Bookcases with Finishing Sides: modern living solution from the Living LUBE collection. Bookcases with finishing sides integrate perfectly with the modularity of the kitchen, creating compositions that are always different and unique.",
+  "description_file": "description.md",
+  "documents": [],
+  "model_dir": "cucine-lube/living/bookcases/bookcases-with-finishing-sides",
+  "delos": {
+    "name": "Bookcases with Finishing Sides",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "LUBE Bookcases with Finishing Sides: modern living solution from the Living LUBE collection. Bookcases with finishing sides integrate perfectly with the modularity of the kitchen, creating compositions that are always different and unique.",
+    "asset_filename": "lube-living-bookcases-bookcases-with-finishing-sides.webp",
+    "image_url": "/images/catalog/lube-living-bookcases-bookcases-with-finishing-sides.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Living area - Bookcases with finishing sides Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27569_cucine-lube-immagina-07-08.jpg",
+      "width": 1920,
+      "height": 1428
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27568_cucine-lube-immagina-07-07.jpg",
+      "width": 1920,
+      "height": 1428
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Flavour",
+      "source_url": "https://www.cucinelube.it/public/images/i_18758_flavour-comp06-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_17120_rovere-polvere-02.jpg",
+      "width": 1920,
+      "height": 1167
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14269_luna-3.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14285_luna-12.jpg",
+      "width": 1775,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14280_luna-8.jpg",
+      "width": 1781,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14286_luna-13.jpg",
+      "width": 1729,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14292_luna-14.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14153_clover-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14154_clover-3.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14157_10-95.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14166_clover-12.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14181_12-100.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14184_22-13.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14194_creativa-1.jpg",
+      "width": 1920,
+      "height": 1000
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14195_creativa-3.jpg",
+      "width": 1920,
+      "height": 1422
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14196_creativa-4.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14199_creativa-8.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14203_creativa-9.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14205_12.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14211_creativa-13.jpg",
+      "width": 1920,
+      "height": 1360
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14213_creativa-14.jpg",
+      "width": 1920,
+      "height": 1095
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Bookcases with finishing sides Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14217_creativa-15.jpg",
+      "width": 1000,
+      "height": 1080
+    }
+  ],
+  "image_count": 24,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

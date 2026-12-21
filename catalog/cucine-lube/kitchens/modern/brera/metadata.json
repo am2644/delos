@@ -1,0 +1,1403 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/brera/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:03:14+00:00",
+  "status": "complete",
+  "slug": "brera",
+  "name": "Brera",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Plana Collection",
+  "finish": "Veneered",
+  "opening_systems": "with handle, handleless and integrated",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "New Brera Veneered",
+  "summary": "Modern Brera Kitchen by LUBE: Customize the kitchen to your liking and make your LUBE Brera Modern Kitchen unique.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Brera catalogue",
+      "url": "https://www.cucinelube.it/public/upload/445/cat-Brera.pdf?t=1797614854"
+    },
+    {
+      "title": "Brera Update Catalog",
+      "url": "https://www.cucinelube.it/public/upload/446/cat-Brera-update.pdf?t=1797614854"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/447/st-Brera.pdf?t=1797614854"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/brera",
+  "delos": {
+    "name": "Brera",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "Modern Brera Kitchen by LUBE: Customize the kitchen to your liking and make your LUBE Brera Modern Kitchen unique.",
+    "asset_filename": "lube-kitchens-modern-brera.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-brera.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Brera",
+      "source_url": "https://www.cucinelube.it/public/images/14933_cucine-lube-brera-02376.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14927_cucine-lube-brera-02371.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14923_cucine-lube-brera-02390.jpg",
+      "width": 720,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14924_cucine-lube-brera-02478.jpg",
+      "width": 1551,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14926_cucine-lube-brera-02458.jpg",
+      "width": 1625,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14929_cucine-lube-brera-02470.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14930_cucine-lube-brera-02402.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14931_cucine-lube-brera-02467.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14925_cucine-lube-brera-02395.jpg",
+      "width": 1077,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14932_cucine-lube-brera-02444.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16526_01-brera-compo-1.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16527_02-brera-compo-1.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16528_03-brera-compo-1.jpg",
+      "width": 1920,
+      "height": 1075
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16529_04-brera-compo-1.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16530_05-brera-compo-1.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16531_06-brera-compo-1.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16532_07-brera-compo-1.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16533_08-brera-compo-1.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16766_brera-update-composizione-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16535_01-brera-compo-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16536_02-brera-compo-2.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16537_03-brera-compo-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16538_04-brera-compo-2.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16539_05-brera-compo-2.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16540_06-brera-compo-2.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16541_07-brera-compo-2.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16542_08-brera-compo-2.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16543_09-brera-compo-2.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16544_10-brera-compo-2.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16767_brera-update-composizione-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16546_01-brera-compo-3.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16547_02-brera-compo-3.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16548_03-brera-compo-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16549_04-brera-compo-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16550_05-brera-compo-3.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16551_06-brera-compo-3.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16768_brera-update-composizione-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16554_01-brera-compo-4.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16555_02-brera-compo-4.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16556_03-brera-compo-4.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16557_04-brera-compo-4.jpg",
+      "width": 926,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16558_05-brera-compo-4.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16559_06-brera-compo-4.jpg",
+      "width": 1260,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16560_07-brera-compo-4.jpg",
+      "width": 1920,
+      "height": 1152
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16778_brera-update-composizione-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16562_01-brera-compo-5.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16563_02-brera-compo-5.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16565_04-brera-compo-5.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16566_05-brera-compo-5.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16564_03-brera-compo-5.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16567_06-brera-compo-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16568_07-brera-compo-5.jpg",
+      "width": 888,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16569_08-brera-compo-5.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16570_09-brera-compo-5.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16770_brera-update-composizione-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16572_01-brera-compo-6.jpg",
+      "width": 1920,
+      "height": 1152
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16573_02-brera-compo-6.jpg",
+      "width": 1920,
+      "height": 1152
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16574_03-brera-compo-6.jpg",
+      "width": 900,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16575_04-brera-compo-6.jpg",
+      "width": 900,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16576_05-brera-compo-6.jpg",
+      "width": 900,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16577_06-brera-compo-6.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16578_07-brera-compo-6.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16771_brera-update-composizione-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16130_01-compo-01-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16131_05-compo-01-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16133_08-compo-01-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16128_09-compo-01-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16129_06-compo-01-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16132_02-compo-01-brera.jpg",
+      "width": 1920,
+      "height": 1238
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16125_03-compo-01-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16126_04-compo-01-brera.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16127_07-compo-01-brera.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16051_cucine-lube-brera-comp01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16134_01-compo-02-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16135_02-compo-02-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16136_03-compo-02-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16137_04-compo-02-brera.jpg",
+      "width": 972,
+      "height": 1080
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16138_05-compo-02-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/79_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16139_06-compo-02-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/80_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16140_07-compo-02-brera.jpg",
+      "width": 972,
+      "height": 1080
+    },
+    {
+      "file": "images/81_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16141_08-compo-02-brera.jpg",
+      "width": 972,
+      "height": 1080
+    },
+    {
+      "file": "images/82_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16142_09-compo-02-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/83_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16052_cucine-lube-brera-comp02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/84_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16304_01-compo-03-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/85_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16305_09-compo-03-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/86_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16306_02-compo-03-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/87_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16307_03-compo-03-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/88_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16308_04-compo-03-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/89_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16309_05-compo-03-brera.jpg",
+      "width": 960,
+      "height": 1080
+    },
+    {
+      "file": "images/90_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16310_06-compo-03-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/91_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16311_07-compo-03-brera.jpg",
+      "width": 1068,
+      "height": 1080
+    },
+    {
+      "file": "images/92_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16312_08-compo-03-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/93_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16313_10-compo-03-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/94_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16314_brera-composizione-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/95_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16153_01-compo-04-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/96_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16154_02-compo-04-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/97_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16155_03-compo-04-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/98_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16156_04-compo-04-brera.jpg",
+      "width": 990,
+      "height": 1080
+    },
+    {
+      "file": "images/99_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16158_05-compo-04-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/100_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16159_06-compo-04-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/101_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16160_07-compo-04-brera.jpg",
+      "width": 1920,
+      "height": 1199
+    },
+    {
+      "file": "images/102_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16054_cucine-lube-brera-comp04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/103_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16161_01-compo-05-brera.jpg",
+      "width": 1920,
+      "height": 1244
+    },
+    {
+      "file": "images/104_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16162_02-compo-05-brera.jpg",
+      "width": 1920,
+      "height": 1238
+    },
+    {
+      "file": "images/105_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16163_03-compo-05-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/106_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16164_04-compo-05-brera.jpg",
+      "width": 945,
+      "height": 1080
+    },
+    {
+      "file": "images/107_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16165_05-compo-05-brera.jpg",
+      "width": 1920,
+      "height": 1382
+    },
+    {
+      "file": "images/108_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16166_06-compo-05-brera.jpg",
+      "width": 1920,
+      "height": 1238
+    },
+    {
+      "file": "images/109_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16167_07-compo-05-brera.jpg",
+      "width": 945,
+      "height": 1080
+    },
+    {
+      "file": "images/110_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16168_08-compo-05-brera.jpg",
+      "width": 1920,
+      "height": 1189
+    },
+    {
+      "file": "images/111_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/16055_cucine-lube-brera-comp05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/112_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16169_01-compo-06-brera.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/113_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16170_02-compo-06-brera.jpg",
+      "width": 1920,
+      "height": 1238
+    },
+    {
+      "file": "images/114_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16171_03-compo-06-brera.jpg",
+      "width": 918,
+      "height": 1080
+    },
+    {
+      "file": "images/115_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16172_04-compo-06-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/116_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16173_05-compo-06-brera.jpg",
+      "width": 918,
+      "height": 1080
+    },
+    {
+      "file": "images/117_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16174_06-compo-06-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/118_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16175_07-compo-06-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/119_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16176_08-compo-06-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/120_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16177_09-compo-06-brera.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/121_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/16056_cucine-lube-brera-comp06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/122_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16178_01-compo-07-brera.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/123_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16179_02-compo-07-brera.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/124_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16180_03-compo-07-brera.jpg",
+      "width": 900,
+      "height": 1080
+    },
+    {
+      "file": "images/125_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16181_04-compo-07-brera.jpg",
+      "width": 900,
+      "height": 1080
+    },
+    {
+      "file": "images/126_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16182_05-compo-07-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/127_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16183_06-compo-07-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/128_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16184_07-compo-07-brera.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/129_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16185_08-compo-07-brera.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/130_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16186_09-compo-07-brera.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/131_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/16057_cucine-lube-brera-comp07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/132_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/16187_01-compo-08-brera.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/133_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/16243_08-compo-08-brera.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/134_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/16189_03-compo-08-brera.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/135_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/16190_04-compo-08-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/136_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/16191_05-compo-08-brera.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/137_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/16192_06-compo-08-brera.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/138_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/16193_07-compo-08-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/139_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/16058_cucine-lube-brera-comp08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/140_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/16194_01-compo-09-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/141_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/16195_02-compo-09-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/142_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/16196_03-compo-09-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/143_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/16197_04-compo-09-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/144_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/16198_05-compo-09-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/145_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/16199_06-compo-09-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/146_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/16059_brera-09.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/147_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16200_01-compo-10-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/148_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16201_02-compo-10-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/149_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16202_03-compo-10-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/150_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16203_04-compo-10-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/151_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16204_05-compo-10-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/152_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16205_06-compo-10-brera.jpg",
+      "width": 990,
+      "height": 1080
+    },
+    {
+      "file": "images/153_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16206_07-compo-10-brera.jpg",
+      "width": 990,
+      "height": 1080
+    },
+    {
+      "file": "images/154_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16207_08-compo-10-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/155_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16208_09-compo-10-brera.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/156_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16060_cucine-lube-brera-comp10.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/157_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16209_01-compo-11-brera.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/158_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16210_02-compo-11-brera.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/159_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16211_03-compo-11-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/160_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16212_04-compo-11-brera.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/161_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16213_05-compo-11-brera.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/162_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16214_06-compo-11-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/163_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16215_07-compo-11-brera.jpg",
+      "width": 1920,
+      "height": 737
+    },
+    {
+      "file": "images/164_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16216_08-compo-11-brera.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/165_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16217_09-compo-11-brera.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/166_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16218_10-compo-11-brera.jpg",
+      "width": 810,
+      "height": 1080
+    },
+    {
+      "file": "images/167_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16219_11-compo-11-brera.jpg",
+      "width": 1920,
+      "height": 1171
+    },
+    {
+      "file": "images/168_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Brera Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/16061_cucine-lube-brera-comp11.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 168,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

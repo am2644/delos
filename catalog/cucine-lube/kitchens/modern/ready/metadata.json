@@ -1,0 +1,319 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/ready/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:03:46+00:00",
+  "status": "complete",
+  "slug": "ready",
+  "name": "Ready",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Plana Collection",
+  "finish": "Melamine",
+  "opening_systems": "with handle and handleless",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "New Ready Melamine",
+  "summary": "LUBE Ready is a modern kitchen model from the Plana Collection, with a melamine finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/476/cat-ready.pdf?t=1797623279"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/477/st-ready.pdf?t=1797623279"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/ready",
+  "delos": {
+    "name": "Ready",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "LUBE Ready is a modern kitchen model from the Plana Collection, with a melamine finish.",
+    "asset_filename": "lube-kitchens-modern-ready.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-ready.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Ready",
+      "source_url": "https://www.cucinelube.it/public/images/16800_02-d.jpg",
+      "width": 1440,
+      "height": 864
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14589_01-ready-compo-1.jpg",
+      "width": 1640,
+      "height": 959
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14590_02-ready-compo-1.jpg",
+      "width": 1521,
+      "height": 1034
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14592_04-ready-compo-1.jpg",
+      "width": 1137,
+      "height": 1383
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/16795_03-ready-compo-1.jpg",
+      "width": 1136,
+      "height": 1385
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14591_05-ready-compo-1.jpg",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14645_cucine-lube-ready-comp01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16798_02-c.jpg",
+      "width": 1440,
+      "height": 864
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16796_02-b.jpg",
+      "width": 1440,
+      "height": 864
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/16797_02-a.jpg",
+      "width": 800,
+      "height": 960
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14646_cucine-lube-ready-comp02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14612_01-ready-compo-3.jpg",
+      "width": 1628,
+      "height": 966
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14609_02-ready-compo-3.jpg",
+      "width": 1629,
+      "height": 965
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14610_04-ready-compo-3.jpg",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14611_03-ready-compo-3.jpg",
+      "width": 1134,
+      "height": 1387
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14647_cucine-lube-ready-comp03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14625_01-ready-compo-4.jpg",
+      "width": 1619,
+      "height": 972
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14626_02-ready-compo-4.jpg",
+      "width": 1619,
+      "height": 971
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14624_03-ready-compo-4.jpg",
+      "width": 1619,
+      "height": 971
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14627_04-ready-compo-4.jpg",
+      "width": 1145,
+      "height": 1373
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14628_05-ready-compo-4.jpg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14623_06-ready-compo-4.jpg",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14648_cucine-lube-ready-comp04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14580_01-ready-compo-5.jpg",
+      "width": 1630,
+      "height": 965
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14579_02-ready-compo-5.jpg",
+      "width": 1520,
+      "height": 1035
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14582_03-ready-compo-5.jpg",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14581_04-ready-compo-5.jpg",
+      "width": 1135,
+      "height": 1386
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14649_cucine-lube-ready-comp05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14637_01-ready-compo-6.jpg",
+      "width": 1662,
+      "height": 946
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14639_03-ready-compo-6.jpg",
+      "width": 1637,
+      "height": 961
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14640_04-ready-compo-6.jpg",
+      "width": 1391,
+      "height": 1131
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14638_02-ready-compo-6.jpg",
+      "width": 1124,
+      "height": 1399
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Ready Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14650_cucine-lube-ready-comp06.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 33,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

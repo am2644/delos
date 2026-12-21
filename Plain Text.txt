@@ -1,0 +1,68 @@
+You are a Senior Full-Stack Engineer and UI/UX Designer. I want to build the foundational MVP (Phase 1: UI/UX + Architecture + Mocked Backend) for an interactive AI Sales & Design Concierge demo for **Delos International** (a luxury Italian kitchen & interior brand operating in Iraq).
+
+DO NOT implement the real LLM/AI Agent logic yet—we will plug that in during Phase 2. Focus on nailing the luxury brand aesthetic, clean architecture, database models, and a fully clickable end-to-end demo using clean mock services.
+
+### STEP 1: Brand & Design Analysis (Mandatory First Step)
+1. Fetch and inspect Delos International's official website: `https://delos-international.net` (check homepage, about, showrooms/branches, and kitchen/catalog pages if accessible).
+2. Extract their exact visual identity:
+   - Color palette (background, surface, primary, accent/gold/neutral tones, text hierarchy)
+   - Typography style (luxury serif/sans pairings, letter-spacing, casing)
+   - Layout feel (minimalist, editorial, high-end Italian architectural luxury—NOT a generic SaaS/tech chatbot template)
+   - Real showroom locations in Iraq and key brands/product categories they feature (e.g., Cucine LUBE, CREO, etc.).
+3. Summarize these findings in a short `DESIGN_SYSTEM.md` file in the root directory before writing any application code.
+
+### STEP 2: Project Structure (Monorepo)
+Create a clean monorepo with two folders:
+- `/backend`: Python **FastAPI** (Pydantic v2, SQLAlchemy + SQLite for local demo persistence, CORS configured, clean layered architecture).
+- `/frontend`: **React + Vite + TypeScript + Tailwind CSS** (with `lucide-react` for minimal icons).
+
+### STEP 3: Backend Architecture (FastAPI)
+Build a modular backend ready for future AI agent integration:
+1. **Database Models (SQLite via SQLAlchemy) + Seed Script:**
+   - `CatalogItem`: id, name, brand (e.g., LUBE, CREO), category (Kitchen, Wardrobe, Living), style (Modern, Classic, Minimal), price_per_sqm_min, price_per_sqm_max, description, image_url.
+   - `Showroom`: id, city, name, address, phone, whatsapp_number, working_hours, lat, lng.
+   - `Lead`: id, session_id, customer_name, phone, city, space_type, area_sqm, preferred_style, estimated_budget, nearest_showroom_id, ai_summary, status, created_at.
+   - `ChatMessage`: id, session_id, role (`user` | `assistant`), content, metadata_json (for rich UI cards), created_at.
+   - Auto-seed realistic sample data based on what you found on Delos's website on startup if tables are empty.
+
+2. **Pluggable Agent Interface (`services/agent_service.py`):**
+   - Define an abstract `BaseAgentService` with an async `process_message(session_id: str, message: str) -> AgentResponse` method.
+   - Implement `MockAgentService(BaseAgentService)` that simulates realistic multi-step responses based on keywords/intents:
+     - Catalog Q&A (returns text + matching `catalog_cards`)
+     - Price estimation by area/sqm & style (returns text + `estimate_card`)
+     - Nearest showroom recommendation by city (returns text + `showroom_card`)
+     - Saving/updating a summarized customer `Lead` record in SQLite.
+   - Keep this cleanly decoupled so I can swap `MockAgentService` with a real LangGraph/LLM agent in Phase 2 without touching API routes or frontend code.
+
+3. **REST API Endpoints:**
+   - `POST /api/chat` (accepts `session_id`, `message`; persists messages; returns assistant reply + optional structured payload for cards + updated lead summary)
+   - `GET /api/chat/{session_id}` (chat history)
+   - `GET /api/catalog` (filterable by style/category)
+   - `GET /api/showrooms`
+   - `POST /api/estimate` (calculates estimate range from `area_sqm` + `catalog_item_id`)
+   - `GET /api/leads` (returns captured & summarized leads for the demo dashboard)
+
+### STEP 4: Frontend Architecture (React + Tailwind)
+Design the interface strictly according to `DESIGN_SYSTEM.md` so it looks like an official extension of Delos International's website:
+1. **Main Demo Page (Luxury Brand Experience):**
+   - Minimalist luxury header matching Delos's aesthetic + a subtle switcher in the top nav to
+
+toggle between **"Customer Experience"** and **"Sales CRM View (Demo)"** + an **EN / AR (LTR/RTL)** layout toggle.
+   - A clean, architectural hero/showcase layout where the **Delos AI Design Concierge** is the centerpiece (e.g., an elegant split-screen or spacious embedded concierge interface—not a tiny cramped corner bubble).
+2. **Interactive Chatbot UI:**
+   - Quick-start prompt chips (e.g., "Explore LUBE Kitchens", "Estimate price for my kitchen", "Find nearest showroom").
+   - Support rendering rich inline cards returned by the API:
+     - **Catalog Card** (style, brand, price tier)
+     - **Price Estimate Card** (area m², selected tier, estimated range, disclaimer)
+     - **Showroom Card** (nearest branch details + WhatsApp CTA button)
+   - Smooth loading/typing indicator and clean message history.
+3. **Sales CRM View (Demo Tab):**
+   - A clean, minimal table/drawer showing the `Leads` table from `/api/leads` in real time—displaying each customer's extracted requirements, estimated budget, assigned nearest showroom, and summarized profile—so we can demonstrate the business value to Delos management.
+
+### STEP 5: Execution & Verification
+- Start by inspecting the website and creating `DESIGN_SYSTEM.md`.
+- Scaffold both `/backend` and `/frontend`, install dependencies, and verify that both servers start cleanly without TypeScript or Python errors.
+- Provide a concise `README.md` with the exact commands to run the backend and frontend locally.
+
+
+https://www.delos-international.net/en this is the delos site it must be in english arabic(iraqis arabic ) and kurdish

@@ -1,0 +1,14 @@
+# LUBE Plak — Dining Table
+
+**Brand:** LUBE · **Category:** Furniture — Tables · **Style:** Modern
+
+Plak is a modern extendable dining table by LUBE with a wood structure.
+
+**Material:** Wood structure.
+
+**Type:** Extendable.
+
+## Documents
+- [Technical sheet](https://www.cucinelube.it/public/tavoliesedie/assets/plak.pdf)
+
+Source: https://www.cucinelube.it/en/tables-and-chairs/tables/

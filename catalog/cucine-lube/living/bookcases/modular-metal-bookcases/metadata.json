@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/living-area/modular-metal-bookcases/",
+  "source_section": "living-area",
+  "scraped_at": "2026-12-19T12:05:51+00:00",
+  "status": "complete",
+  "slug": "modular-metal-bookcases",
+  "name": "Modular Metal Bookcases",
+  "brand": "LUBE",
+  "catalog_category": "living",
+  "catalog_subcategory": "bookcases",
+  "category_label": "Living area",
+  "subcategory_label": "Bookcases",
+  "delos_category": "Living",
+  "style": "Modern",
+  "source_heading": "Modular metal bookcases",
+  "index_label": "Modular metal bookcases",
+  "summary": "LUBE Modular Metal Bookcases: modern living solution from the Living LUBE collection. Small or large, bookcases are always useful for holding things.",
+  "description_file": "description.md",
+  "documents": [],
+  "model_dir": "cucine-lube/living/bookcases/modular-metal-bookcases",
+  "delos": {
+    "name": "Modular Metal Bookcases",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "LUBE Modular Metal Bookcases: modern living solution from the Living LUBE collection. Small or large, bookcases are always useful for holding things.",
+    "asset_filename": "lube-living-bookcases-modular-metal-bookcases.webp",
+    "image_url": "/images/catalog/lube-living-bookcases-modular-metal-bookcases.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Living area - Modular metal bookcases Unica",
+      "source_url": "https://www.cucinelube.it/public/images/i_23143_cucina-lube-unica-03-7.jpg",
+      "width": 1665,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modular metal bookcases Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27571_cucine-lube-immagina-09-06.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modular metal bookcases Flavour",
+      "source_url": "https://www.cucinelube.it/public/images/i_18761_flavour-comp10-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modular metal bookcases Clover",
+      "source_url": "https://www.cucinelube.it/public/images/i_14187_28-26.jpg",
+      "width": 776,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modular metal bookcases Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14376_luna-1.jpg",
+      "width": 911,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modular metal bookcases Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14377_luna-2.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modular metal bookcases Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14397_provenza-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modular metal bookcases Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14446_provenza-3.jpg",
+      "width": 1396,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Modular metal bookcases Provenza",
+      "source_url": "https://www.cucinelube.it/public/images/i_14447_provenza-5.jpg",
+      "width": 1365,
+      "height": 1080
+    }
+  ],
+  "image_count": 9,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

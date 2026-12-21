@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/borgo-antico-kitchens/elena/",
+  "source_section": "borgo-antico-kitchens",
+  "scraped_at": "2026-12-19T12:04:59+00:00",
+  "status": "complete",
+  "slug": "elena",
+  "name": "Elena",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "borgo-antico",
+  "category_label": "Kitchens",
+  "subcategory_label": "Borgo Antico Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": null,
+  "finish": "Solid wood and Masonry",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Elena Solid wood and Masonry",
+  "summary": "LUBE Elena is a classic kitchen model from the Borgo Antico collection, with a solid wood and masonry finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/514/cat-muratura.pdf?t=1797620921"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/515/st-muratura.pdf?t=1797620921"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/borgo-antico/elena",
+  "delos": {
+    "name": "Elena",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Elena is a classic kitchen model from the Borgo Antico collection, with a solid wood and masonry finish.",
+    "asset_filename": "lube-kitchens-borgo-antico-elena.webp",
+    "image_url": "/images/catalog/lube-kitchens-borgo-antico-elena.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Borgo Antico Kitchens Elena",
+      "source_url": "https://www.cucinelube.it/public/images/i_3737_05.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Sand composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3739_01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Sand composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3738_02.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Sand composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3740_03.jpg",
+      "width": 718,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Sand composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3741_04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Sand composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_16269_sabbia.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Shabby White composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3743_06.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Shabby White composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3744_07.jpg",
+      "width": 836,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Shabby White composition",
+      "source_url": "https://www.cucinelube.it/public/images/16085_cucine-lube-elena-comp-bianco-shabby.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3746_08.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3745_09.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3747_10.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Elena Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_16271_noce.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 13,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

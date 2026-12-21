@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/living-area/panelling/",
+  "source_section": "living-area",
+  "scraped_at": "2026-12-19T12:06:02+00:00",
+  "status": "complete",
+  "slug": "panelling",
+  "name": "Panelling",
+  "brand": "LUBE",
+  "catalog_category": "living",
+  "catalog_subcategory": "panelling",
+  "category_label": "Living area",
+  "subcategory_label": "Panelling",
+  "delos_category": "Living",
+  "style": "Modern",
+  "source_heading": "Panelling",
+  "index_label": "Panelling",
+  "summary": "LUBE Panelling: modern living solution from the Living LUBE collection. Panelling is a functional covering solution for walls.",
+  "description_file": "description.md",
+  "documents": [],
+  "model_dir": "cucine-lube/living/panelling/panelling",
+  "delos": {
+    "name": "Panelling",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "LUBE Panelling: modern living solution from the Living LUBE collection. Panelling is a functional covering solution for walls.",
+    "asset_filename": "lube-living-panelling-panelling.webp",
+    "image_url": "/images/catalog/lube-living-panelling-panelling.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Living area - Panelling Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27777_cucine-lube-immagina-04-06.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Panelling Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27775_cucine-lube-immagina-15-09.jpeg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Panelling Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27820_cucine-lube-immagina-comp-18-08.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Panelling Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27821_cucine-lube-immagina-comp-17-06.jpg",
+      "width": 1920,
+      "height": 1082
+    }
+  ],
+  "image_count": 4,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

@@ -1,0 +1,679 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/gallery/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:03:54+00:00",
+  "status": "complete",
+  "slug": "gallery",
+  "name": "Gallery",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Signum Collection",
+  "finish": "Lacquered and Solid wood",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Gallery Lacquered and Solid wood",
+  "summary": "Modern Gallery Kitchen by LUBE: customize the kitchen to your liking and make your LUBE Gallery Modern Kitchen unique.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/461/cat-gallery.pdf?t=1797618792"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/462/st-gallery.pdf?t=1797618792"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/gallery",
+  "delos": {
+    "name": "Gallery",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "Modern Gallery Kitchen by LUBE: customize the kitchen to your liking and make your LUBE Gallery Modern Kitchen unique.",
+    "asset_filename": "lube-kitchens-modern-gallery.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-gallery.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Gallery",
+      "source_url": "https://www.cucinelube.it/public/images/i_1334_composizione.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_1337_03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_1336_01.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_1338_04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_1340_05.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_1339_02.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_1341_06.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14257_gallery-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_1344_10.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_1347_13.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_1349_12.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_1350_15.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_1345_09.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_1346_11.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14258_gallery-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_1357_23.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_1359_24.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_1358_22.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_1360_25.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14259_gallery-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_1361_27.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_1362_26.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_1364_30.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_1363_28.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_1365_29.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14260_gallery-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_1366_31.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_1369_14g.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_1368_33.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_1367_32.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14261_gallery-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_1370_35.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_1372_37.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_1371_38.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_1373_39.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_1374_40.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14262_gallery-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_1380_41.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_1378_45.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_1377_46.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_1376_44.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_1379_43.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_1375_40.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/14263_gallery-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_1381_48.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_1384_49.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_1386_50.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_1382_47.jpg",
+      "width": 460,
+      "height": 460
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_1383_51.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_1385_52.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14264_gallery-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_20404_cucine-lube-gallery-comp10-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_20405_cucine-lube-gallery-comp10-02.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_20406_cucine-lube-gallery-comp10-03.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_20407_cucine-lube-gallery-comp10-04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_20408_cucine-lube-gallery-comp10-05.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_20409_cucine-lube-gallery-comp10-06.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_1393_59.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/14266_gallery-10.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_20411_cucine-lube-gallery-comp11-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_20412_cucine-lube-gallery-comp11-02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_20413_cucine-lube-gallery-comp11-03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_20414_cucine-lube-gallery-comp11-04.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_20415_cucine-lube-gallery-comp11-05.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/14265_gallery-11.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_1404_70.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_1405_71.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/14267_gallery-12.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_1417_80.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_1414_81.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_1415_83.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_1413_79.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_1416_82.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/14460_gallery-14.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Gallery",
+      "source_url": "https://www.cucinelube.it/public/images/i_25894_cucine-lube-gallery-2.jpg",
+      "width": 1683,
+      "height": 1080
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Gallery",
+      "source_url": "https://www.cucinelube.it/public/images/i_25893_cucine-lube-gallery-1.jpg",
+      "width": 1683,
+      "height": 1080
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Gallery",
+      "source_url": "https://www.cucinelube.it/public/images/i_25892_cucine-lube-gallery-3.jpg",
+      "width": 920,
+      "height": 1080
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Gallery Gallery",
+      "source_url": "https://www.cucinelube.it/public/images/14461_gallery-15.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 78,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

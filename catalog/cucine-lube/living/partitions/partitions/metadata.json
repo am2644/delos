@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/living-area/partitions/",
+  "source_section": "living-area",
+  "scraped_at": "2026-12-19T12:05:59+00:00",
+  "status": "complete",
+  "slug": "partitions",
+  "name": "Partitions",
+  "brand": "LUBE",
+  "catalog_category": "living",
+  "catalog_subcategory": "partitions",
+  "category_label": "Living area",
+  "subcategory_label": "Partitions",
+  "delos_category": "Living",
+  "style": "Modern",
+  "source_heading": "Partitions",
+  "index_label": "Partitions",
+  "summary": "LUBE Partitions: modern living solution from the Living LUBE collection. Bookcases can be used as partitions to visually and physically separate environments.",
+  "description_file": "description.md",
+  "documents": [],
+  "model_dir": "cucine-lube/living/partitions/partitions",
+  "delos": {
+    "name": "Partitions",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "LUBE Partitions: modern living solution from the Living LUBE collection. Bookcases can be used as partitions to visually and physically separate environments.",
+    "asset_filename": "lube-living-partitions-partitions.webp",
+    "image_url": "/images/catalog/lube-living-partitions-partitions.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Living area - Partitions Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27778_cucine-lube-immagina-05-07.jpeg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Partitions Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/i_27573_cucine-lube-immagina-01-07.jpg",
+      "width": 1920,
+      "height": 1088
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Partitions Unica",
+      "source_url": "https://www.cucinelube.it/public/images/i_23144_cucina-lube-unica-09-1.jpg",
+      "width": 1920,
+      "height": 999
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Partitions Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14293_luna-14.jpg",
+      "width": 1920,
+      "height": 993
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Partitions Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14390_luna-1.jpg",
+      "width": 911,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Partitions Luna",
+      "source_url": "https://www.cucinelube.it/public/images/i_14391_luna-2.jpg",
+      "width": 910,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Partitions Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14206_creativa-11.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Partitions Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14186_28-26.jpg",
+      "width": 776,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Partitions Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14209_creativa-12.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Partitions Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14214_creativa-14.jpg",
+      "width": 1920,
+      "height": 1095
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Living area - Partitions Creativa",
+      "source_url": "https://www.cucinelube.it/public/images/i_14216_creativa-15.jpg",
+      "width": 1000,
+      "height": 1080
+    }
+  ],
+  "image_count": 11,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

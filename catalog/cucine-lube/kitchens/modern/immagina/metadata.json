@@ -1,0 +1,907 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/modern-kitchens/immagina/",
+  "source_section": "modern-kitchens",
+  "scraped_at": "2026-12-19T12:03:43+00:00",
+  "status": "complete",
+  "slug": "immagina",
+  "name": "Immagina",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "modern",
+  "category_label": "Kitchens",
+  "subcategory_label": "Modern Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Modern",
+  "collection": "Plana Collection",
+  "finish": "Melamine",
+  "opening_systems": "with handle, handleless and integrated",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Immagina Melamine",
+  "summary": "Modern Immagina Kitchen by LUBE: customize the kitchen to your liking and make your LUBE Immagina Modern Kitchen unique.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/464/cat-immagina.pdf?t=1797619621"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/465/st-immagina.pdf?t=1797619621"
+    },
+    {
+      "title": "Greenguard certification",
+      "url": "https://www.cucinelube.it/public/upload/467/GREENGUARD-IMMAGINA-2026.pdf?t=1797619621"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/modern/immagina",
+  "delos": {
+    "name": "Immagina",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Modern",
+    "description": "Modern Immagina Kitchen by LUBE: customize the kitchen to your liking and make your LUBE Immagina Modern Kitchen unique.",
+    "asset_filename": "lube-kitchens-modern-immagina.webp",
+    "image_url": "/images/catalog/lube-kitchens-modern-immagina.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Modern Kitchens Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/16380_14953-dsc04412-mod-notte.jpg",
+      "width": 1920,
+      "height": 1365
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16384_14943-dsc04327-mod.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16385_14939-dsc04280-mod.jpg",
+      "width": 720,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16386_14948-dsc04357-mod.jpg",
+      "width": 676,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16387_14941-dsc04299-mod.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16388_14947-dsc04325-mod.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16389_14945-dsc04352-mod.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16390_14949-dsc04331-mod.jpg",
+      "width": 1679,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16391_14944-dsc04262-mod.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16392_14952-dsc04366-mod.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16393_14946-dsc04260-mod.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16394_14942-dsc04252-mod.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16395_14951-dsc04337-mod.jpg",
+      "width": 1787,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16382_14940-dsc04314-mod.jpg",
+      "width": 720,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/16383_14950-dsc04302-mod.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_27466_cucine-lube-immagina-03-01.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_27465_cucine-lube-immagina-03-02.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_27467_cucine-lube-immagina-03-03.jpg",
+      "width": 1920,
+      "height": 1286
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_27469_cucine-lube-immagina-03-04.jpg",
+      "width": 1585,
+      "height": 1920
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_27470_cucine-lube-immagina-03-06.jpg",
+      "width": 1585,
+      "height": 1920
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_27468_cucine-lube-immagina-03-07.jpg",
+      "width": 1585,
+      "height": 1920
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/16851_03-immagina.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_27473_cucine-lube-immagina-04-01.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_27472_cucine-lube-immagina-04-02.jpg",
+      "width": 1920,
+      "height": 1257
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_27474_cucine-lube-immagina-04-03.jpg",
+      "width": 1920,
+      "height": 1327
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_27476_cucine-lube-immagina-04-04.jpg",
+      "width": 1357,
+      "height": 1920
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_27475_cucine-lube-immagina-04-06.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16852_04-immagina.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog reference var. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_26358_cucine-lube-immagina-04b-6.jpg",
+      "width": 1823,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog reference var. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_26362_cucine-lube-immagina-04b-3.jpg",
+      "width": 1650,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog reference var. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_26361_cucine-lube-immagina-04b-4.jpg",
+      "width": 1563,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog reference var. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_26360_cucine-lube-immagina-04b-5.jpg",
+      "width": 764,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog reference var. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_26359_cucine-lube-immagina-04b-1.jpg",
+      "width": 1823,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog reference var. 4",
+      "source_url": "https://www.cucinelube.it/public/images/16853_04-immagina-var.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/662_04-immagina-compo-05.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/663_01-immagina-compo-05.jpg",
+      "width": 1920,
+      "height": 1287
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/664_03-immagina-compo-05.jpg",
+      "width": 1533,
+      "height": 1026
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/665_06-immagina-compo-05.jpg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/667_07-immagina-compo-05.jpg",
+      "width": 1139,
+      "height": 1381
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/668_02-immagina-compo-05.jpg",
+      "width": 1670,
+      "height": 941
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/669_05-immagina-compo-05.jpg",
+      "width": 1140,
+      "height": 1380
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14434_cucine-lube-immagina-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/678_01-immagina-compo-7.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/679_04-immagina-compo-7.jpg",
+      "width": 1533,
+      "height": 1026
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/680_02-immagina-compo-7.jpg",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/681_07-immagina-compo-7.jpg",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/683_03-immagina-compo-7.jpg",
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/684_05-immagina-compo-7.jpg",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/685_06-immagina-compo-7.jpg",
+      "width": 1453,
+      "height": 1082
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14436_cucine-lube-immagina-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_27507_cucine-lube-immagina-09-01.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_27508_cucine-lube-immagina-09-02.jpg",
+      "width": 1920,
+      "height": 1239
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_27509_cucine-lube-immagina-09-03.jpg",
+      "width": 1619,
+      "height": 1920
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_27511_cucine-lube-immagina-09-04.jpg",
+      "width": 1619,
+      "height": 1920
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_27510_cucine-lube-immagina-09-06.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14438_cucine-lube-immagina-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_27512_cucine-lube-immagina-10-01.jpg",
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_27514_cucine-lube-immagina-10-02.jpg",
+      "width": 1920,
+      "height": 1286
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_27516_cucine-lube-immagina-10-03.jpg",
+      "width": 1920,
+      "height": 1284
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16031_immagina-12-5.jpg",
+      "width": 892,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_27517_cucine-lube-immagina-10-06.jpg",
+      "width": 1920,
+      "height": 1286
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/16854_10-immagina.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_27520_cucine-lube-immagina-11-01.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_27522_cucine-lube-immagina-11-03.jpg",
+      "width": 1920,
+      "height": 1286
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_27524_cucine-lube-immagina-11-06.jpg",
+      "width": 1585,
+      "height": 1920
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_27523_cucine-lube-immagina-11-07.jpg",
+      "width": 1586,
+      "height": 1920
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_27518_cucine-lube-immagina-11-08.jpg",
+      "width": 1920,
+      "height": 1513
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_27521_cucine-lube-immagina-11-09.jpg",
+      "width": 1920,
+      "height": 1920
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_27667_cucine-lube-immagina-11-10.jpg",
+      "width": 1526,
+      "height": 1920
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_27666_cucine-lube-immagina-11-11.jpg",
+      "width": 1920,
+      "height": 1027
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/14440_cucine-lube-immagina-11.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/742_01-immagina-compo-15.jpg",
+      "width": 1920,
+      "height": 1081
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/743_02-immagina-compo-15.jpg",
+      "width": 1190,
+      "height": 1322
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/744_03-immagina-compo-15.jpg",
+      "width": 1498,
+      "height": 1050
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/745_07-immagina-compo-15.jpg",
+      "width": 1498,
+      "height": 1050
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/747_05-immagina-compo-15.jpg",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/748_06-immagina-compo-15.jpg",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/i_27550_cucine-lube-immagina-15-08.jpg",
+      "width": 1920,
+      "height": 1288
+    },
+    {
+      "file": "images/79_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/750_04-immagina-compo-15.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "images/80_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/751_08-immagina-compo-15.jpg",
+      "width": 1498,
+      "height": 1050
+    },
+    {
+      "file": "images/81_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/16855_15-immagina.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/82_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/i_27755_cucine-lube-immagina-comp-17-01.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/83_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/i_27756_cucine-lube-immagina-comp-17-02.jpg",
+      "width": 1080,
+      "height": 1308
+    },
+    {
+      "file": "images/84_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/i_27757_cucine-lube-immagina-comp-17-03.jpg",
+      "width": 1920,
+      "height": 1286
+    },
+    {
+      "file": "images/85_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/i_27758_cucine-lube-immagina-comp-17-04.jpg",
+      "width": 1080,
+      "height": 1308
+    },
+    {
+      "file": "images/86_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/i_27759_cucine-lube-immagina-comp-17-05.jpg",
+      "width": 1080,
+      "height": 1308
+    },
+    {
+      "file": "images/87_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/i_27760_cucine-lube-immagina-comp-17-06.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/88_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 17",
+      "source_url": "https://www.cucinelube.it/public/images/14446_cucine-lube-immagina-17.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/89_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/778_01-immagina-compo-18.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "images/90_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/779_05-immagina-compo-18.jpg",
+      "width": 1178,
+      "height": 1335
+    },
+    {
+      "file": "images/91_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/780_02-immagina-compo-18.jpg",
+      "width": 1174,
+      "height": 1340
+    },
+    {
+      "file": "images/92_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/781_03-immagina-compo-18.jpg",
+      "width": 1140,
+      "height": 1380
+    },
+    {
+      "file": "images/93_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/783_06-immagina-compo-18.jpg",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "file": "images/94_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/784_07-immagina-compo-18.jpg",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "images/95_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/785_04-immagina-compo-18.jpg",
+      "width": 1670,
+      "height": 941
+    },
+    {
+      "file": "images/96_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/786_08-immagina-compo-18.jpg",
+      "width": 1065,
+      "height": 1477
+    },
+    {
+      "file": "images/97_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 18",
+      "source_url": "https://www.cucinelube.it/public/images/14447_cucine-lube-immagina-18.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/98_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/14107_cucine-lube-immagina-00-04.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/99_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/14105_cucine-lube-immagina-00-03.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/100_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/14106_cucine-lube-immagina-00-01.jpg",
+      "width": 1182,
+      "height": 1080
+    },
+    {
+      "file": "images/101_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Immagina",
+      "source_url": "https://www.cucinelube.it/public/images/14104_cucine-lube-immagina-00-02.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/102_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 0",
+      "source_url": "https://www.cucinelube.it/public/images/i_27855_01-immagina-comp-00.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/103_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 0",
+      "source_url": "https://www.cucinelube.it/public/images/i_27856_03-immagina-comp-00.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/104_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 0",
+      "source_url": "https://www.cucinelube.it/public/images/i_27857_02-immagina-comp-00.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/105_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 0",
+      "source_url": "https://www.cucinelube.it/public/images/i_27858_04-immagina-comp-00.jpg",
+      "width": 1920,
+      "height": 1082
+    },
+    {
+      "file": "images/106_gallery.webp",
+      "role": "gallery",
+      "caption": "Modern Kitchens - Immagina Composition Catalog Ref. 0",
+      "source_url": "https://www.cucinelube.it/public/images/14427_cucine-lube-immagina-00.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 106,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

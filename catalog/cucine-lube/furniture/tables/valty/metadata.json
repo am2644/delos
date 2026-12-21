@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/tables/",
+  "source_section": "tables-and-chairs/tables",
+  "scraped_at": "2026-12-19T12:06:40+00:00",
+  "status": "complete",
+  "slug": "valty",
+  "name": "Valty",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "tables",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Tables",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Valty is a modern extendable dining table by LUBE with metal.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/valty.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "table",
+    "style": "Modern",
+    "materials": [
+      "Metal"
+    ],
+    "elements": [
+      "Allungabili"
+    ],
+    "materials_en": [
+      "Metal"
+    ],
+    "elements_en": [
+      "Extendable"
+    ],
+    "filter_ids": [
+      "2",
+      "11",
+      "5",
+      "7",
+      "39"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/tables/valty",
+  "delos": {
+    "name": "Valty Table",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Valty is a modern extendable dining table by LUBE with metal.",
+    "asset_filename": "lube-furniture-tables-valty.webp",
+    "image_url": "/images/catalog/lube-furniture-tables-valty.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Valty - Tavolo - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/valty.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

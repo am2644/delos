@@ -1,0 +1,1051 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/classic-kitchens/flavour/",
+  "source_section": "classic-kitchens",
+  "scraped_at": "2026-12-19T12:04:33+00:00",
+  "status": "complete",
+  "slug": "flavour",
+  "name": "Flavour",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "classic",
+  "category_label": "Kitchens",
+  "subcategory_label": "Classic Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": "Signum Collection",
+  "finish": "Solid wood, Lacquered and Veneered",
+  "opening_systems": null,
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Flavour Solid wood, Lacquered and Veneered",
+  "summary": "LUBE Flavour is a classic kitchen model from the Signum Collection, with a solid wood, lacquered and veneered finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/492/cat-flavour.pdf?t=1797626421"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/493/st-flavour.pdf?t=1797626421"
+    },
+    {
+      "title": "Greenguard certification",
+      "url": "https://www.cucinelube.it/public/upload/495/GREENGUARD-FLAVOUR-2026.pdf?t=1797626421"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/classic/flavour",
+  "delos": {
+    "name": "Flavour",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Flavour is a classic kitchen model from the Signum Collection, with a solid wood, lacquered and veneered finish.",
+    "asset_filename": "lube-kitchens-classic-flavour.webp",
+    "image_url": "/images/catalog/lube-kitchens-classic-flavour.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Classic Kitchens Flavour",
+      "source_url": "https://www.cucinelube.it/public/images/2381_flavour-natale-orizzontale.jpg",
+      "width": 1920,
+      "height": 1108
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14894_flavour-01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14888_flavour-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14889_flavour-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14890_flavour-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14891_flavour-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14892_flavour-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 2",
+      "source_url": "https://www.cucinelube.it/public/images/14893_flavour-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14882_flavour-generale-2.jpg",
+      "width": 1920,
+      "height": 1016
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14880_flavour-dettaglio-6.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14881_flavour-dettaglio-4.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14883_flavour-dettaglio-2.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14884_flavour-dettaglio-5.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14885_flavour-dettaglio-3.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Christmas 1",
+      "source_url": "https://www.cucinelube.it/public/images/14886_flavour-dettaglio-1.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_18715_flavour-comp01-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_18714_flavour-comp01-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_18711_flavour-comp01-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_18712_flavour-comp01-4.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_18716_flavour-comp01-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_18713_flavour-comp01-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14422_flavour-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_18708_flavour-comp02-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_18705_flavour-comp02-4.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_18709_flavour-comp02-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14347_flavour-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_18699_flavour-comp03-7.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_18701_flavour-comp03-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_18702_flavour-comp03-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_18698_flavour-comp03-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_18697_flavour-comp03-4.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_18703_flavour-comp03-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_18700_flavour-comp03-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_18704_flavour-comp03-8.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14348_flavour-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_18694_flavour-comp04-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_18696_flavour-comp04-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_18691_flavour-comp04-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_18692_flavour-comp04-4.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_18693_flavour-comp04-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_18695_flavour-comp04-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14423_flavour-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_18690_flavour-comp05-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_18687_flavour-comp05-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_18685_flavour-comp05-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_18686_flavour-comp05-4.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_18689_flavour-comp05-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_18688_flavour-comp05-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14361_flavour-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_18682_flavour-comp06-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_18684_flavour-comp06-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_18679_flavour-comp06-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_18680_flavour-comp06-4.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_18683_flavour-comp06-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_18681_flavour-comp06-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14362_flavour-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_18678_flavour-comp07-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_18677_flavour-comp07-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_18671_flavour-comp07-3.jpg",
+      "width": 1016,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_18673_flavour-comp07-4.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_18674_flavour-comp07-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14363_flavour-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_19436_flavour-comp08-2.jpg",
+      "width": 1879,
+      "height": 1080
+    },
+    {
+      "file": "images/64_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_19435_flavour-comp08-1.jpg",
+      "width": 1823,
+      "height": 1080
+    },
+    {
+      "file": "images/65_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_19433_flavour-comp08-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/66_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_19434_flavour-comp08-4.jpg",
+      "width": 888,
+      "height": 1080
+    },
+    {
+      "file": "images/67_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_19438_flavour-comp08-5.jpg",
+      "width": 1876,
+      "height": 1080
+    },
+    {
+      "file": "images/68_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_19437_flavour-comp08-6.jpg",
+      "width": 1862,
+      "height": 1080
+    },
+    {
+      "file": "images/69_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/14364_flavour-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/70_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_19444_flavour-comp09-2.jpg",
+      "width": 1876,
+      "height": 1080
+    },
+    {
+      "file": "images/71_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_19440_flavour-comp09-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/72_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_19441_flavour-comp09-4.jpg",
+      "width": 888,
+      "height": 1080
+    },
+    {
+      "file": "images/73_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_19442_flavour-comp09-1.jpg",
+      "width": 1770,
+      "height": 1080
+    },
+    {
+      "file": "images/74_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_19443_flavour-comp09-5.jpg",
+      "width": 1701,
+      "height": 1080
+    },
+    {
+      "file": "images/75_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_19445_flavour-comp09-6.jpg",
+      "width": 1878,
+      "height": 1080
+    },
+    {
+      "file": "images/76_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14424_flavour-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/77_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_18657_flavour-comp10-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/78_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_18658_flavour-comp10-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/79_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_18654_flavour-comp10-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/80_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_18653_flavour-comp10-4.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/81_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_18655_flavour-comp10-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/82_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_18656_flavour-comp10-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/83_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/14366_flavour-10.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/84_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_18651_flavour-comp11-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/85_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_18652_flavour-comp11-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/86_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_18649_flavour-comp11-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/87_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_18647_flavour-comp11-4.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/88_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_18648_flavour-comp11-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/89_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_18650_flavour-comp11-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/90_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/14367_flavour-11.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/91_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_18645_flavour-comp12-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/92_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_18646_flavour-comp12-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/93_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_18641_flavour-comp12-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/94_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_18640_flavour-comp12-4.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/95_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_18644_flavour-comp12-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/96_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_18643_flavour-comp12-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/97_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/i_18642_flavour-comp12-7.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/98_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 12",
+      "source_url": "https://www.cucinelube.it/public/images/14425_flavour-12.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/99_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_18638_flavour-comp13-2.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/100_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_18637_flavour-comp13-1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/101_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_18634_flavour-comp13-3.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/102_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_18636_flavour-comp13-4.jpg",
+      "width": 885,
+      "height": 1080
+    },
+    {
+      "file": "images/103_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_18639_flavour-comp13-5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/104_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/i_18635_flavour-comp13-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/105_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 13",
+      "source_url": "https://www.cucinelube.it/public/images/14426_flavour-13.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/106_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_19211_flavour-comp07-6.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/107_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_19209_flavour-comp07-8.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/108_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/i_19210_flavour-comp07-7.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/109_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 14",
+      "source_url": "https://www.cucinelube.it/public/images/14371_flavour-14.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/110_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 15",
+      "source_url": "https://www.cucinelube.it/public/images/14372_flavour-15.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/111_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_20158_cucine-lube-modello-flavour-1.jpg",
+      "width": 1648,
+      "height": 1080
+    },
+    {
+      "file": "images/112_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_20157_cucine-lube-modello-flavour-3.jpg",
+      "width": 1624,
+      "height": 1080
+    },
+    {
+      "file": "images/113_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_20155_cucine-lube-modello-flavour-2.jpg",
+      "width": 1618,
+      "height": 1080
+    },
+    {
+      "file": "images/114_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_20150_cucine-lube-modello-flavour-8.jpg",
+      "width": 1575,
+      "height": 1080
+    },
+    {
+      "file": "images/115_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_20156_cucine-lube-modello-flavour-7.jpg",
+      "width": 1650,
+      "height": 1080
+    },
+    {
+      "file": "images/116_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_20153_cucine-lube-modello-flavour-6.jpg",
+      "width": 1516,
+      "height": 1080
+    },
+    {
+      "file": "images/117_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_20151_cucine-lube-modello-flavour-5.jpg",
+      "width": 1515,
+      "height": 1080
+    },
+    {
+      "file": "images/118_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_20154_cucine-lube-modello-flavour-4.jpg",
+      "width": 1513,
+      "height": 1080
+    },
+    {
+      "file": "images/119_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_20152_cucine-lube-modello-flavour-10.jpg",
+      "width": 1623,
+      "height": 1080
+    },
+    {
+      "file": "images/120_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/i_20159_cucine-lube-modello-flavour-9.jpg",
+      "width": 1626,
+      "height": 1080
+    },
+    {
+      "file": "images/121_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Composition Catalog Ref. 16",
+      "source_url": "https://www.cucinelube.it/public/images/14484_cucine-lube-flavour-16.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/122_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Flavour",
+      "source_url": "https://www.cucinelube.it/public/images/14111_cucine-lube-flavour-00-03.jpg",
+      "width": 1510,
+      "height": 1080
+    },
+    {
+      "file": "images/123_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Flavour",
+      "source_url": "https://www.cucinelube.it/public/images/14109_cucine-lube-flavour-00-01.jpg",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "file": "images/124_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Flavour Flavour",
+      "source_url": "https://www.cucinelube.it/public/images/14110_cucine-lube-flavour-00-02.jpg",
+      "width": 1219,
+      "height": 1080
+    }
+  ],
+  "image_count": 124,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

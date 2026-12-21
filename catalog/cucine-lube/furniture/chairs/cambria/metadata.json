@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/chairs/",
+  "source_section": "tables-and-chairs/chairs",
+  "scraped_at": "2026-12-19T12:06:49+00:00",
+  "status": "complete",
+  "slug": "cambria",
+  "name": "Cambria",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "chairs",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Chairs",
+  "delos_category": "Living",
+  "style": "Classic",
+  "collection": null,
+  "summary": "Cambria is a classic bench by LUBE with a wood structure.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/cambria.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "bench",
+    "style": "Classic",
+    "materials": [
+      "Wood structure"
+    ],
+    "elements": [
+      "Benchs",
+      "Chairs / Stools"
+    ],
+    "materials_en": [
+      "Wood structure"
+    ],
+    "elements_en": [
+      "Bench",
+      "Chair / Stool"
+    ],
+    "filter_ids": [
+      "1",
+      "21",
+      "15",
+      "8",
+      "7",
+      "9"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/chairs/cambria",
+  "delos": {
+    "name": "Cambria Bench",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Classic",
+    "description": "Cambria is a classic bench by LUBE with a wood structure.",
+    "asset_filename": "lube-furniture-chairs-cambria.webp",
+    "image_url": "/images/catalog/lube-furniture-chairs-cambria.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Cambria - Benchs - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/cambria.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

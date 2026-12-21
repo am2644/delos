@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/tables/",
+  "source_section": "tables-and-chairs/tables",
+  "scraped_at": "2026-12-19T12:06:21+00:00",
+  "status": "complete",
+  "slug": "lim",
+  "name": "Lim",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "tables",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Tables",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Lim is a modern extendable dining table by LUBE with a metal structure.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/lim.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "table",
+    "style": "Modern",
+    "materials": [
+      "Metal structure"
+    ],
+    "elements": [
+      "Fissi",
+      "Allungabili"
+    ],
+    "materials_en": [
+      "Metal structure"
+    ],
+    "elements_en": [
+      "Fixed",
+      "Extendable"
+    ],
+    "filter_ids": [
+      "2",
+      "22",
+      "5",
+      "8",
+      "7",
+      "38",
+      "39"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/tables/lim",
+  "delos": {
+    "name": "Lim Table",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Lim is a modern extendable dining table by LUBE with a metal structure.",
+    "asset_filename": "lube-furniture-tables-lim.webp",
+    "image_url": "/images/catalog/lube-furniture-tables-lim.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Lim - Tavolo - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/lim.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

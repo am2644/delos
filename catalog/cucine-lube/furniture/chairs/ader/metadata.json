@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/chairs/",
+  "source_section": "tables-and-chairs/chairs",
+  "scraped_at": "2026-12-19T12:06:44+00:00",
+  "status": "complete",
+  "slug": "ader",
+  "name": "Ader",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "chairs",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Chairs",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Ader is a modern chair by LUBE with metal.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/ader.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "chair",
+    "style": "Modern",
+    "materials": [
+      "Metal"
+    ],
+    "elements": [
+      "Chairs / Stools"
+    ],
+    "materials_en": [
+      "Metal"
+    ],
+    "elements_en": [
+      "Chair / Stool"
+    ],
+    "filter_ids": [
+      "2",
+      "11",
+      "14",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/chairs/ader",
+  "delos": {
+    "name": "Ader Chair",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Ader is a modern chair by LUBE with metal.",
+    "asset_filename": "lube-furniture-chairs-ader.webp",
+    "image_url": "/images/catalog/lube-furniture-chairs-ader.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Ader - Chairs / Stools - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/ader.jpg",
+      "width": 893,
+      "height": 1080
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

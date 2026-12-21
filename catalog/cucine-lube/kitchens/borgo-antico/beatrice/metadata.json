@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/borgo-antico-kitchens/beatrice/",
+  "source_section": "borgo-antico-kitchens",
+  "scraped_at": "2026-12-19T12:04:58+00:00",
+  "status": "complete",
+  "slug": "beatrice",
+  "name": "Beatrice",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "borgo-antico",
+  "category_label": "Kitchens",
+  "subcategory_label": "Borgo Antico Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": null,
+  "finish": "Solid wood and Masonry",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Beatrice Solid wood and Masonry",
+  "summary": "LUBE Beatrice is a classic kitchen model from the Borgo Antico collection, with a solid wood and masonry finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/511/cat-muratura.pdf?t=1797628762"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/512/st-muratura.pdf?t=1797628762"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/borgo-antico/beatrice",
+  "delos": {
+    "name": "Beatrice",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Beatrice is a classic kitchen model from the Borgo Antico collection, with a solid wood and masonry finish.",
+    "asset_filename": "lube-kitchens-borgo-antico-beatrice.webp",
+    "image_url": "/images/catalog/lube-kitchens-borgo-antico-beatrice.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Borgo Antico Kitchens Beatrice",
+      "source_url": "https://www.cucinelube.it/public/images/i_3723_01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Lacquered Sage Green with Brown Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3725_02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Lacquered Sage Green with Brown Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3726_03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Lacquered Sage Green with Brown Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/16115_salvia-sfumatura-marrone.jpg",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Antiqued Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3727_04.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Antiqued Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3728_05.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Antiqued Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3729_06.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Antiqued Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3730_07.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Antiqued Walnut composition",
+      "source_url": "https://www.cucinelube.it/public/images/16083_cucine-lube-beatrice-comp-noce-antico.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Lacquered Clay with Ivory Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3731_08.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Lacquered Clay with Ivory Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3732_09.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Lacquered Clay with Ivory Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3733_10.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Lacquered Clay with Ivory Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/16116_argilla-sfumatura-avorio.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Lacquered White with Gold Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3734_11.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Lacquered White with Gold Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/i_3735_12.jpg",
+      "width": 719,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Beatrice Lacquered White with Gold Streaks composition",
+      "source_url": "https://www.cucinelube.it/public/images/16117_bianco-sfumatura-oro.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 16,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

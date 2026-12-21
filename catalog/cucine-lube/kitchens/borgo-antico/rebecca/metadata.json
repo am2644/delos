@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/borgo-antico-kitchens/rebecca/",
+  "source_section": "borgo-antico-kitchens",
+  "scraped_at": "2026-12-19T12:05:06+00:00",
+  "status": "complete",
+  "slug": "rebecca",
+  "name": "Rebecca",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "borgo-antico",
+  "category_label": "Kitchens",
+  "subcategory_label": "Borgo Antico Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": null,
+  "finish": "Solid wood and Masonry",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Rebecca Solid wood and Masonry",
+  "summary": "LUBE Rebecca is a classic kitchen model from the Borgo Antico collection, with a solid wood and masonry finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/523/cat-muratura.pdf?t=1797624798"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/524/st-muratura.pdf?t=1797624798"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/borgo-antico/rebecca",
+  "delos": {
+    "name": "Rebecca",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Rebecca is a classic kitchen model from the Borgo Antico collection, with a solid wood and masonry finish.",
+    "asset_filename": "lube-kitchens-borgo-antico-rebecca.webp",
+    "image_url": "/images/catalog/lube-kitchens-borgo-antico-rebecca.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Borgo Antico Kitchens Rebecca",
+      "source_url": "https://www.cucinelube.it/public/images/i_3828_29.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3829_1.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3830_2.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3831_3.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3832_4.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3833_5.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_16279_rebecca-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3842_6.jpg",
+      "width": 1920,
+      "height": 1164
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3841_7.jpg",
+      "width": 1013,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3843_8.jpg",
+      "width": 1920,
+      "height": 1412
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3844_9.jpg",
+      "width": 1920,
+      "height": 1102
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_16280_rebecca-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3847_10.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3845_11.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3848_12.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3846_13.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3849_14.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_16281_rebecca-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3851_15.jpg",
+      "width": 1920,
+      "height": 1164
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3850_16.jpg",
+      "width": 847,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3853_17.jpg",
+      "width": 1920,
+      "height": 1209
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3852_18.jpg",
+      "width": 1920,
+      "height": 1104
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_16282_rebecca-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3854_19.jpg",
+      "width": 1920,
+      "height": 1164
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3855_20.jpg",
+      "width": 1749,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3856_21.jpg",
+      "width": 1920,
+      "height": 1229
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3857_22.jpg",
+      "width": 848,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3858_23.jpg",
+      "width": 1920,
+      "height": 1106
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_16283_rebecca-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3860_24.jpg",
+      "width": 1528,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3859_25.jpg",
+      "width": 1920,
+      "height": 1445
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3862_26.jpg",
+      "width": 813,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3861_27.jpg",
+      "width": 813,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3863_28.jpg",
+      "width": 1447,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_16284_rebecca-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3864_30.jpg",
+      "width": 903,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3865_31.jpg",
+      "width": 1771,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3868_32.jpg",
+      "width": 886,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3866_33.jpg",
+      "width": 1920,
+      "height": 1164
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Borgo Antico Kitchens - Rebecca Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_16285_rebecca-07.jpg",
+      "width": 1500,
+      "height": 1500
+    }
+  ],
+  "image_count": 40,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

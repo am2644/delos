@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.0",
+  "scrape_date": "2026-12-19T12:07:12+00:00",
+  "generated_at": "2026-12-19T13:16:35+00:00",
+  "source": {
+    "site": "https://www.cucinelube.it/en/",
+    "brand": "LUBE",
+    "sitemap": "https://www.cucinelube.it/sitemap-en.xml",
+    "sitemap_en_url_count": 2442
+  },
+  "scraper": {
+    "name": "scrape_cucine_lube.py",
+    "version": "1.0.0",
+    "image_format": "webp",
+    "max_image_dimension": 1920,
+    "webp_quality": 82,
+    "max_gallery": null
+  },
+  "category_tree": {
+    "kitchens": {
+      "label": "Kitchens",
+      "delos_category": "Kitchen",
+      "model_count": 25,
+      "image_count": 1818,
+      "subcategories": {
+        "modern": {
+          "label": "Modern Kitchens",
+          "model_count": 12,
+          "image_count": 1161,
+          "models": [
+            "materia",
+            "nexa",
+            "brera",
+            "shade-lab",
+            "clover",
+            "immagina",
+            "ready",
+            "creativa",
+            "gallery",
+            "luna",
+            "round",
+            "unica"
+          ]
+        },
+        "classic": {
+          "label": "Classic Kitchens",
+          "model_count": 7,
+          "image_count": 540,
+          "models": [
+            "agnese-style",
+            "claudia",
+            "flavour",
+            "laura",
+            "pantheon",
+            "provenza",
+            "veronica"
+          ]
+        },
+        "borgo-antico": {
+          "label": "Borgo Antico Kitchens",
+          "model_count": 6,
+          "image_count": 117,
+          "models": [
+            "anita",
+            "beatrice",
+            "elena",
+            "luisa",
+            "onelia",
+            "rebecca"
+          ]
+        }
+      }
+    },
+    "living": {
+      "label": "Living area",
+      "delos_category": "Living",
+      "model_count": 8,
+      "image_count": 202,
+      "subcategories": {
+        "modern": {
+          "label": "Modern",
+          "model_count": 1,
+          "image_count": 68,
+          "models": [
+            "modern-style"
+          ]
+        },
+        "classic": {
+          "label": "Classic",
+          "model_count": 1,
+          "image_count": 52,
+          "models": [
+            "classic-style"
+          ]
+        },
+        "bookcases": {
+          "label": "Bookcases",
+          "model_count": 2,
+          "image_count": 33,
+          "models": [
+            "bookcases-with-finishing-sides",
+            "modular-metal-bookcases"
+          ]
+        },
+        "integrated-living": {
+          "label": "Integrated Living",
+          "model_count": 1,
+          "image_count": 15,
+          "models": [
+            "integrated-living-space"
+          ]
+        },
+        "partitions": {
+          "label": "Partitions",
+          "model_count": 1,
+          "image_count": 11,
+          "models": [
+            "partitions"
+          ]
+        },
+        "panelling": {
+          "label": "Panelling",
+          "model_count": 1,
+          "image_count": 4,
+          "models": [
+            "panelling"
+          ]
+        },
+        "sideboards": {
+          "label": "Sideboards",
+          "model_count": 1,
+          "image_count": 19,
+          "models": [
+            "sideboards"
+          ]
+        }
+      }
+    },
+    "furniture": {
+      "label": "Tables & Chairs",
+      "delos_category": "Living",
+      "model_count": 168,
+      "image_count": 168,
+      "subcategories": {
+        "tables": {
+          "label": "Tables",
+          "model_count": 91,
+          "image_count": 91,
+          "models": [
+            "agata",
+            "aged",
+            "ambra",
+            "ametista",
+            "azzurrite",
+            "begen",
+            "blans",
+            "bled",
+            "bliki",
+            "bolt",
+            "caber",
+            "clend",
+            "corallo",
+            "corniola",
+            "covil",
+            "croton",
+            "cuar",
+            "daver",
+            "deg",
+            "delta",
+            "diaspro",
+            "dik",
+            "duab-t",
+            "duble",
+            "echi",
+            "elise",
+            "ellie",
+            "folk-t",
+            "giada",
+            "gips",
+            "hill",
+            "kib",
+            "kuater",
+            "kuset",
+            "lend",
+            "lim",
+            "loto",
+            "luvj",
+            "madreperla",
+            "madreperla-rotondo",
+            "mallen",
+            "mangano",
+            "maqui",
+            "mein",
+            "mek",
+            "minox",
+            "mix",
+            "nak",
+            "nippel",
+            "odib",
+            "okey",
+            "opale-libro",
+            "pech",
+            "pin",
+            "plak",
+            "pok",
+            "quarzo",
+            "quill",
+            "rapido",
+            "ray",
+            "rebac",
+            "rubino",
+            "sab",
+            "salgemma",
+            "samin",
+            "samir",
+            "saxsi",
+            "sedum",
+            "semp",
+            "shez",
+            "silene",
+            "simple",
+            "skandi",
+            "slide-consolle",
+            "smeraldo-libro",
+            "sodalite",
+            "sol",
+            "spirit",
+            "topazio",
+            "tris",
+            "turchese",
+            "upper",
+            "valty",
+            "vulen",
+            "xilo",
+            "zaffiro",
+            "zaffiro-rotondo",
+            "zeins",
+            "zemix",
+            "zenar",
+            "zircone-libro"
+          ]
+        },
+        "chairs": {
+          "label": "Chairs",
+          "model_count": 77,
+          "image_count": 77,
+          "models": [
+            "abra",
+            "ader",
+            "alsobia",
+            "alve",
+            "anja",
+            "anthea",
+            "apelle",
+            "azalea",
+            "begonia",
+            "bessera",
+            "birg",
+            "blez",
+            "callisia",
+            "cambria",
+            "chir",
+            "cicas",
+            "cleome",
+            "clethra",
+            "clipp",
+            "dalia",
+            "deutzia",
+            "duab-s",
+            "duse",
+            "edera",
+            "emory",
+            "epis",
+            "fied",
+            "folk-s",
+            "freed",
+            "fresia",
+            "gael",
+            "gazania",
+            "gernis",
+            "ghim",
+            "givre",
+            "guapa-s",
+            "hal",
+            "hot",
+            "ilid",
+            "iris",
+            "joe",
+            "kim",
+            "krono",
+            "labjn",
+            "linaria",
+            "loto-s",
+            "magnolia",
+            "manoa",
+            "master-s",
+            "mien",
+            "mois",
+            "myden",
+            "myden-l",
+            "nene",
+            "nigella",
+            "ola",
+            "pit",
+            "primula",
+            "prix",
+            "quilt",
+            "ribes",
+            "self",
+            "siet",
+            "slanj",
+            "slim",
+            "strike",
+            "suite",
+            "suren",
+            "tea",
+            "tiare",
+            "trampoliere",
+            "vaden",
+            "vanity",
+            "viola",
+            "zamia",
+            "zedy",
+            "zent"
+          ]
+        }
+      }
+    }
+  },
+  "total_models": 201,
+  "complete_models": 201,
+  "partial_models": 0,
+  "failed_models": 0,
+  "total_images": 2188,
+  "total_documents": 223,
+  "total_errors": 0,
+  "skipped_duplicates": 18,
+  "errors_log_entries": 18,
+  "errors_log": "errors.log",
+  "catalog_items_file": "catalog_items.jsonl",
+  "site_directory": "cucine-lube",
+  "notes": [
+    "No list prices are stored or shown; every piece is quoted individually after a site survey and 3D design session.",
+    "Images are the highest-resolution originals offered by cucinelube.it, stored as WebP (max side 1920px). Byte-identical duplicate images within a model are skipped.",
+    "Store locator and news pages from the sitemap are intentionally excluded; this catalogue covers kitchens, living-area collections, tables and chairs."
+  ]
+}

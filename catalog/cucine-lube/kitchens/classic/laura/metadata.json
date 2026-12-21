@@ -1,0 +1,559 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/classic-kitchens/laura/",
+  "source_section": "classic-kitchens",
+  "scraped_at": "2026-12-19T12:04:38+00:00",
+  "status": "complete",
+  "slug": "laura",
+  "name": "Laura",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "classic",
+  "category_label": "Kitchens",
+  "subcategory_label": "Classic Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": "Signum Collection",
+  "finish": "Solid wood",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Laura Solid wood",
+  "summary": "LUBE Laura is a classic kitchen model from the Signum Collection, with a solid wood finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/496/cat-laura.pdf?t=1797672610"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/497/st-laura.pdf?t=1797672610"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/classic/laura",
+  "delos": {
+    "name": "Laura",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Laura is a classic kitchen model from the Signum Collection, with a solid wood finish.",
+    "asset_filename": "lube-kitchens-classic-laura.webp",
+    "image_url": "/images/catalog/lube-kitchens-classic-laura.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Classic Kitchens Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_18334_laura-05.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3520_01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3521_02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3523_03.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3522_04.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14373_laura-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3528_09.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3529_10.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3531_11.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3533_12.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3532_13.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3530_14.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3534_15.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3535_16.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14374_laura-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3536_17.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3540_18.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3538_19.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3541_20.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3537_21.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3539_22.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3542_23.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14375_laura-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3545_25.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3543_26.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3544_27.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3548_28.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3547_29.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3549_30.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14376_laura-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3555_31.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3553_32.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3551_33.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3552_34.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3550_35.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3554_36.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3556_37.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3557_38.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14377_laura-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3558_39.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3561_40.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3560_41.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3559_42.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14378_laura-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3572_52.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3571_53.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3573_54.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/i_3574_55.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 9",
+      "source_url": "https://www.cucinelube.it/public/images/14379_laura-09.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3575_56.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3576_57.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3578_58.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/i_3577_59.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 10",
+      "source_url": "https://www.cucinelube.it/public/images/14380_laura-10.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3581_60.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3580_61.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/i_3579_62.jpg",
+      "width": 849,
+      "height": 1080
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Composition Catalog Ref. 11",
+      "source_url": "https://www.cucinelube.it/public/images/14381_laura-11.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_25887_cucine-lube-laura-2.jpg",
+      "width": 1920,
+      "height": 1137
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_25884_cucine-lube-laura-1.jpg",
+      "width": 912,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_25886_cucine-lube-laura-4.jpg",
+      "width": 1551,
+      "height": 1080
+    },
+    {
+      "file": "images/62_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Laura",
+      "source_url": "https://www.cucinelube.it/public/images/i_25885_cucine-lube-laura-3.jpg",
+      "width": 1407,
+      "height": 1080
+    },
+    {
+      "file": "images/63_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Laura Laura",
+      "source_url": "https://www.cucinelube.it/public/images/14382_laura-12.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 63,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

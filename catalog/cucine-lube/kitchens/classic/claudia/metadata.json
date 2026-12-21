@@ -1,0 +1,543 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/classic-kitchens/claudia/",
+  "source_section": "classic-kitchens",
+  "scraped_at": "2026-12-19T12:04:25+00:00",
+  "status": "complete",
+  "slug": "claudia",
+  "name": "Claudia",
+  "brand": "LUBE",
+  "catalog_category": "kitchens",
+  "catalog_subcategory": "classic",
+  "category_label": "Kitchens",
+  "subcategory_label": "Classic Kitchens",
+  "delos_category": "Kitchen",
+  "style": "Classic",
+  "collection": "Signum Collection",
+  "finish": "Veneered and Solid wood",
+  "opening_systems": "handle solutions",
+  "hero_video": null,
+  "hero_source": "hero_anchor",
+  "index_label": "Claudia Veneered and Solid wood",
+  "summary": "LUBE Claudia is a classic kitchen model from the Signum Collection, with a veneered and solid wood finish.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Model catalogue",
+      "url": "https://www.cucinelube.it/public/upload/489/cat-claudia.pdf?t=1797625289"
+    },
+    {
+      "title": "Data sheet",
+      "url": "https://www.cucinelube.it/public/upload/491/st-claudia.pdf?t=1797625289"
+    }
+  ],
+  "model_dir": "cucine-lube/kitchens/classic/claudia",
+  "delos": {
+    "name": "Claudia",
+    "brand": "LUBE",
+    "category": "Kitchen",
+    "style": "Classic",
+    "description": "LUBE Claudia is a classic kitchen model from the Signum Collection, with a veneered and solid wood finish.",
+    "asset_filename": "lube-kitchens-classic-claudia.webp",
+    "image_url": "/images/catalog/lube-kitchens-classic-claudia.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Classic Kitchens Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_3470_18.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/02_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3475_01.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/03_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3473_02.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/04_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3471_03.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/05_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3472_04.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/06_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/i_3474_05.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/07_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 1",
+      "source_url": "https://www.cucinelube.it/public/images/14329_claudia-01.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/08_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3476_06.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/09_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3477_07.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/10_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3478_08.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/11_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/i_3479_09.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/12_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 2",
+      "source_url": "https://www.cucinelube.it/public/images/14330_claudia-02.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/13_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3481_10.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/14_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3480_11.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/15_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3482_12.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/16_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3483_13.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/17_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3484_14.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/18_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3485_15.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/19_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3486_16.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/20_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/i_3487_17.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/21_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 3",
+      "source_url": "https://www.cucinelube.it/public/images/14331_claudia-03.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/22_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3488_19.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/23_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3491_20.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/24_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3490_21.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/25_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3492_22.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/26_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/i_3493_23.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/27_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 4",
+      "source_url": "https://www.cucinelube.it/public/images/14332_claudia-04.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/28_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3495_24.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/29_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3494_25.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/30_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3496_26.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/31_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3498_27.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/32_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3497_29.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/33_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3499_30.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/34_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3500_31.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/35_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3501_32.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/36_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/i_3502_33.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/37_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 5",
+      "source_url": "https://www.cucinelube.it/public/images/14333_claudia-05.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/38_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3504_34.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/39_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3503_35.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/40_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3505_36.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/41_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/i_3506_37.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/42_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 6",
+      "source_url": "https://www.cucinelube.it/public/images/14334_claudia-06.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/43_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3509_38.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/44_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3507_39.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/45_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3508_40.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/46_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/i_3510_41.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/47_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 7",
+      "source_url": "https://www.cucinelube.it/public/images/14335_claudia-07.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/48_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3511_42.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/49_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3512_43.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/50_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3514_44.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/51_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3513_45.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/52_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3516_46.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/53_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3515_47.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/54_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3517_48.jpg",
+      "width": 1000,
+      "height": 1080
+    },
+    {
+      "file": "images/55_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/i_3518_49.jpg",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "images/56_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Composition Catalog Ref. 8",
+      "source_url": "https://www.cucinelube.it/public/images/14336_claudia-08.jpg",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "file": "images/57_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_25898_cucine-lube-claudia-1.jpg",
+      "width": 1920,
+      "height": 1135
+    },
+    {
+      "file": "images/58_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_25895_cucine-lube-claudia-3.jpg",
+      "width": 864,
+      "height": 1080
+    },
+    {
+      "file": "images/59_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_25896_cucine-lube-claudia-2.jpg",
+      "width": 1800,
+      "height": 1080
+    },
+    {
+      "file": "images/60_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/i_25897_cucine-lube-claudia-4.jpg",
+      "width": 982,
+      "height": 1080
+    },
+    {
+      "file": "images/61_gallery.webp",
+      "role": "gallery",
+      "caption": "Classic Kitchens - Claudia Claudia",
+      "source_url": "https://www.cucinelube.it/public/images/14337_claudia-9.jpg",
+      "width": 1080,
+      "height": 1080
+    }
+  ],
+  "image_count": 61,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}

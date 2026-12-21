@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "source": "cucinelube",
+  "source_url": "https://www.cucinelube.it/en/tables-and-chairs/chairs/",
+  "source_section": "tables-and-chairs/chairs",
+  "scraped_at": "2026-12-19T12:06:56+00:00",
+  "status": "complete",
+  "slug": "ghim",
+  "name": "Ghim",
+  "brand": "LUBE",
+  "catalog_category": "furniture",
+  "catalog_subcategory": "chairs",
+  "category_label": "Tables & Chairs",
+  "subcategory_label": "Chairs",
+  "delos_category": "Living",
+  "style": "Modern",
+  "collection": null,
+  "summary": "Ghim is a modern chair by LUBE with covered and padded upholstery.",
+  "description_file": "description.md",
+  "documents": [
+    {
+      "title": "Technical sheet",
+      "url": "https://www.cucinelube.it/public/tavoliesedie/assets/ghim.pdf"
+    }
+  ],
+  "attributes": {
+    "item_kind": "chair",
+    "style": "Modern",
+    "materials": [
+      "Covered/Padded"
+    ],
+    "elements": [
+      "Chairs / Stools"
+    ],
+    "materials_en": [
+      "Covered/Padded"
+    ],
+    "elements_en": [
+      "Chair / Stool"
+    ],
+    "filter_ids": [
+      "2",
+      "12",
+      "9",
+      "14",
+      "7",
+      "8"
+    ]
+  },
+  "model_dir": "cucine-lube/furniture/chairs/ghim",
+  "delos": {
+    "name": "Ghim Chair",
+    "brand": "LUBE",
+    "category": "Living",
+    "style": "Modern",
+    "description": "Ghim is a modern chair by LUBE with covered and padded upholstery.",
+    "asset_filename": "lube-furniture-chairs-ghim.webp",
+    "image_url": "/images/catalog/lube-furniture-chairs-ghim.webp"
+  },
+  "images": [
+    {
+      "file": "images/01_hero.webp",
+      "role": "hero",
+      "caption": "Ghim - Chairs / Stools - Cucine LUBE",
+      "source_url": "https://www.cucinelube.it/public/tavoliesedie/assets/ghim.jpg",
+      "width": 1000,
+      "height": 1000
+    }
+  ],
+  "image_count": 1,
+  "hero_image": "images/01_hero.webp",
+  "image_errors": 0,
+  "scrape_settings": {
+    "max_gallery": null,
+    "max_image_dim": 1920,
+    "webp_quality": 82
+  }
+}
