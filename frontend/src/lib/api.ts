@@ -1,6 +1,7 @@
 import type {
   AdminNotification,
   AdminSession,
+  AppSettings,
   CatalogItem,
   ChatHistory,
   ChatResponse,
@@ -107,6 +108,15 @@ export const api = {
   adminLogout: () => request<AdminSession>('/api/admin/logout', { method: 'POST' }),
 
   adminMe: () => request<AdminSession>('/api/admin/me'),
+
+  // ---- Admin settings ----
+  getSettings: () => request<AppSettings>('/api/admin/settings'),
+
+  updateSettings: (payload: AppSettings) =>
+    request<AppSettings>('/api/admin/settings', {
+      method: 'PUT',
+      body: JSON.stringify(payload),
+    }),
 
   // ---- Admin CRM ----
   leads: (filters?: LeadQuery) =>

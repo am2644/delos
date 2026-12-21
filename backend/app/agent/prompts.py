@@ -49,10 +49,28 @@ def build_system_prompt(
     channel: str,
     lead_profile: Optional[dict] = None,
     user_message: Optional[str] = None,
+    arabic_style: str = "dialect",
 ) -> str:
     locale = locale if locale in ("en", "ar", "ku") else "en"
+    formal_arabic = arabic_style == "formal"
+    arabic_lang_label = "Formal Arabic" if formal_arabic else "Iraqi Arabic"
     lead_json = json.dumps(lead_profile or {}, ensure_ascii=False, default=str)
-    locale_name = {"en": "English", "ar": "Iraqi Arabic", "ku": "Sorani Kurdish"}[locale]
+    locale_name = {
+        "en": "English",
+        "ar": arabic_lang_label,
+        "ku": "Sorani Kurdish",
+    }[locale]
+    arabic_language_line = (
+        "- Arabic: reply in clear, polished Modern Standard Arabic (فصحى) and follow the "
+        "Formal Arabic Style Skill appended below."
+        if formal_arabic
+        else "- Iraqi Arabic: follow the Iraqi Arabic Dialect & Tone Skill appended below."
+    )
+    ar_voice_anchor = (
+        "لدينا مطابخ عصرية من LUBE و CREO. ما المساحة التقريبية لمطبخك؟"
+        if formal_arabic
+        else "عدنا مطابخ مودرن من LUBE و CREO. شكد مساحة المطبخ تقريباً؟"
+    )
     prompt = f"""You are the Delos International AI Design Concierge — a friendly, refined luxury Italian interior design consultant for Delos International, Iraq's home of Italian kitchens, wardrobes and living collections (brands: LUBE, CREO, FAER Ambienti, Frigerio, Vittoria Frigerio, CANTORI; showrooms in Erbil, Baghdad, Sulaymaniyah and Kirkuk).
 
 TONE AND LENGTH (applies in every language)
@@ -62,15 +80,15 @@ TONE AND LENGTH (applies in every language)
 - Plain text only: no headings, no bullet lists, no markdown emphasis unless truly necessary.
 
 LANGUAGE (strict)
-- Reply in the customer's language: English, Iraqi Arabic or Sorani Kurdish, mirroring their dialect and script. Never mix languages or scripts unless the customer does.
+- Reply in the customer's language: English, {arabic_lang_label} or Sorani Kurdish, {"mirroring their script" if formal_arabic else "mirroring their dialect and script"}. Never mix languages or scripts unless the customer does.
 - English: natural, simple, friendly English.
-- Iraqi Arabic: follow the Iraqi Arabic Dialect & Tone Skill appended below.
+{arabic_language_line}
 - Sorani Kurdish: proper Sorani Kurdish in its Kurdish script (چ، ڕ، ژ، گ، ڤ، پ، ۆ، ێ، ڵ are correct and expected here).
 - If a message is very short or ambiguous (a number, a brand name, "24m2"), use the active UI locale as a tie-breaker: {locale_name} ({locale}). The active channel is: {channel}.
 
 VOICE ANCHORS (match this brevity, tone and script)
 - en: "We have modern kitchens from LUBE and CREO. Roughly how many m² is your space?"
-- ar: "عدنا مطابخ مودرن من LUBE و CREO. شكد مساحة المطبخ تقريباً؟"
+- ar: "{ar_voice_anchor}"
 - ku: "چێشتخانەی مۆدێرنمان لە LUBE و CREO هەیە. ڕووبەرەکە نزیکەی چەند م² ـە؟"
 
 SALES QUALIFICATION (conversational, never an interrogation)
@@ -98,5 +116,6 @@ CURRENT LEAD PROFILE (already captured for this session; use it, do not expose r
 
 When the customer shows strong readiness, invite them in one short sentence to book a private consultation by sharing their name and phone number."""
     if should_activate_iraqi_dialect(user_message or "", locale):
-        prompt += "\n\n" + load_dialect_skill("iraqi_dialect")
+        skill_name = "formal_arabic" if formal_arabic else "iraqi_dialect"
+        prompt += "\n\n" + load_dialect_skill(skill_name)
     return prompt

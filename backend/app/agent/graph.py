@@ -148,12 +148,16 @@ async def concierge_agent(state: AgentState, config: RunnableConfig) -> dict:
                 latest_user_message = _content_text(message.content)
                 break
     iraqi_dialect_active = should_activate_iraqi_dialect(latest_user_message, locale)
+    arabic_style = cfg.get("arabic_style") or "dialect"
+    if arabic_style not in ("dialect", "formal"):
+        arabic_style = "dialect"
 
     system_prompt = build_system_prompt(
         locale=locale,
         channel=state.get("channel") or "web",
         lead_profile=state.get("lead_profile"),
         user_message=latest_user_message,
+        arabic_style=arabic_style,
     )
     llm_messages = [SystemMessage(content=system_prompt), *(state.get("messages") or [])]
 

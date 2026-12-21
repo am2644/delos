@@ -15,6 +15,7 @@ from .routers import (
     estimate,
     leads,
     notifications,
+    settings as settings_router,
     showrooms,
 )
 from .seed import seed_database
@@ -78,6 +79,7 @@ app.include_router(estimate.router, prefix="/api")
 app.include_router(admin_auth.router, prefix="/api")
 app.include_router(leads.router, prefix="/api")
 app.include_router(notifications.router, prefix="/api")
+app.include_router(settings_router.router, prefix="/api")
 
 
 @app.get("/api/health")

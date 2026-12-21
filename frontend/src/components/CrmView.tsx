@@ -20,6 +20,7 @@ import { formatArea, formatDateTime } from '../lib/format'
 import { cityLabel, interestLabel, pipelineStatusLabel, spaceLabel, styleLabel } from '../lib/labels'
 import { assetUrl } from '../lib/url'
 import type {
+  ArabicReplyStyle,
   Lead,
   LeadQuery,
   LeadStats,
@@ -251,7 +252,43 @@ export default function CrmView({ username, onLogout, onSessionExpired }: CrmVie
   const [spinning, setSpinning] = useState(false)
   const [exporting, setExporting] = useState(false)
   const [updatingId, setUpdatingId] = useState<number | null>(null)
+  const [arabicStyle, setArabicStyle] = useState<ArabicReplyStyle | null>(null)
+  const [savingStyle, setSavingStyle] = useState(false)
+  const [styleError, setStyleError] = useState(false)
   const requestSeq = useRef(0)
+
+  useEffect(() => {
+    let cancelled = false
+    api
+      .getSettings()
+      .then((settings) => {
+        if (!cancelled) setArabicStyle(settings.arabic_reply_style)
+      })
+      .catch((error) => {
+        if (error instanceof ApiError && error.status === 401) onSessionExpired()
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [onSessionExpired])
+
+  const changeArabicStyle = async (next: ArabicReplyStyle) => {
+    if (savingStyle || next === arabicStyle) return
+    setSavingStyle(true)
+    setStyleError(false)
+    try {
+      const updated = await api.updateSettings({ arabic_reply_style: next })
+      setArabicStyle(updated.arabic_reply_style)
+    } catch (error) {
+      if (error instanceof ApiError && error.status === 401) {
+        onSessionExpired()
+        return
+      }
+      setStyleError(true)
+    } finally {
+      setSavingStyle(false)
+    }
+  }
 
   useEffect(() => {
     const timer = window.setTimeout(() => setDebouncedQuery(filters.q), 300)
@@ -451,12 +488,51 @@ export default function CrmView({ username, onLogout, onSessionExpired }: CrmVie
               {t('crmBrandSubtitle')}
             </p>
           </div>
-          {username && (
-            <span className="inline-flex items-center gap-2 rounded-full border border-delos-gold/30 bg-delos-ivory/70 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-delos-muted">
-              <span className="h-1.5 w-1.5 rounded-full bg-delos-gold" />
-              {username}
-            </span>
-          )}
+          <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-delos-muted">
+                {t('crmArabicStyle')}
+              </span>
+              <div
+                className="inline-flex rounded-full border border-delos-gold/30 bg-delos-ivory/70 p-1"
+                role="group"
+                aria-label={t('crmArabicStyle')}
+              >
+                {(['dialect', 'formal'] as const).map((option) => {
+                  const active = arabicStyle === option
+                  return (
+                    <button
+                      key={option}
+                      type="button"
+                      disabled={savingStyle || arabicStyle === null}
+                      onClick={() => void changeArabicStyle(option)}
+                      aria-pressed={active}
+                      className={`rounded-full px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] transition-colors duration-300 disabled:opacity-60 ${
+                        active
+                          ? 'bg-delos-dark-2 text-delos-cream'
+                          : 'text-delos-muted hover:text-delos-dark'
+                      }`}
+                    >
+                      {option === 'dialect'
+                        ? t('crmArabicStyleDialect')
+                        : t('crmArabicStyleFormal')}
+                    </button>
+                  )
+                })}
+              </div>
+              {styleError && (
+                <span className="text-[10px] font-medium text-delos-copper">
+                  {t('crmArabicStyleError')}
+                </span>
+              )}
+            </div>
+            {username && (
+              <span className="inline-flex items-center gap-2 rounded-full border border-delos-gold/30 bg-delos-ivory/70 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-delos-muted">
+                <span className="h-1.5 w-1.5 rounded-full bg-delos-gold" />
+                {username}
+              </span>
+            )}
+          </div>
         </div>
 
         <div className="mt-7 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">

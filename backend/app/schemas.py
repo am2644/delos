@@ -65,6 +65,19 @@ class AdminSessionOut(BaseModel):
     username: Optional[str] = None
 
 
+# ---------- Admin settings ----------
+
+ArabicReplyStyle = Literal["dialect", "formal"]
+
+
+class SettingsOut(BaseModel):
+    arabic_reply_style: ArabicReplyStyle = "dialect"
+
+
+class SettingsUpdateRequest(BaseModel):
+    arabic_reply_style: ArabicReplyStyle
+
+
 # ---------- Leads ----------
 
 PIPELINE_STATUSES = ("new", "contacted", "booked", "won", "lost")

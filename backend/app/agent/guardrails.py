@@ -40,6 +40,11 @@ _DEFLECTION_REPLIES = {
     ),
 }
 
+_DEFLECTION_REPLIES_FORMAL_AR = (
+    "أنا مساعد ديلوس للتصميم — يسعدني مساعدتك في كل ما يتعلق بالمطابخ والخزائن "
+    "والأثاث والمعارض. أخبرني عن مساحتك أو عمّا تبحث عنه."
+)
+
 _SESSION_LIMIT_REPLIES = {
     "en": (
         "We've covered a lot together — to keep things tailored, please call or visit "
@@ -55,6 +60,11 @@ _SESSION_LIMIT_REPLIES = {
     ),
 }
 
+_SESSION_LIMIT_REPLIES_FORMAL_AR = (
+    "لقد غطينا تفاصيل كثيرة معاً — للحفاظ على خدمة مخصصة، يمكنك الاتصال أو زيارة أقرب "
+    "معرض لديلوس، أو بدء محادثة جديدة وسيكمل فريقنا معك."
+)
+
 _MESSAGE_TOO_LONG_TEMPLATES = {
     "en": (
         "Your message is a bit too long — please keep it under {limit} characters "
@@ -68,29 +78,54 @@ _MESSAGE_TOO_LONG_TEMPLATES = {
     ),
 }
 
+_MESSAGE_TOO_LONG_FORMAL_AR = (
+    "رسالتك طويلة بعض الشيء — يُرجى إبقاؤها ضمن {limit} حرف حتى أتمكن من مساعدتك بسرعة."
+)
+
 
 def _resolve_locale(locale: str | None) -> str:
     return locale if locale in ("en", "ar", "ku") else "en"
 
 
-def _localized_reply(messages: dict[str, str], locale: str | None) -> str:
+def _localized_reply(
+    messages: dict[str, str],
+    locale: str | None,
+    arabic_style: str = "dialect",
+    formal_ar: str | None = None,
+) -> str:
     loc = _resolve_locale(locale)
+    if loc == "ar" and arabic_style == "formal" and formal_ar is not None:
+        return sanitize_iraqi_arabic_output(formal_ar)
     text = messages[loc]
     if loc == "ar":
         return sanitize_iraqi_arabic_output(text)
     return text
 
 
-def guardrail_deflection_message(locale: str | None = "en") -> str:
-    return _localized_reply(_DEFLECTION_REPLIES, locale)
+def guardrail_deflection_message(
+    locale: str | None = "en", arabic_style: str = "dialect"
+) -> str:
+    return _localized_reply(
+        _DEFLECTION_REPLIES, locale, arabic_style, _DEFLECTION_REPLIES_FORMAL_AR
+    )
 
 
-def session_limit_reached_message(locale: str | None = "en") -> str:
-    return _localized_reply(_SESSION_LIMIT_REPLIES, locale)
+def session_limit_reached_message(
+    locale: str | None = "en", arabic_style: str = "dialect"
+) -> str:
+    return _localized_reply(
+        _SESSION_LIMIT_REPLIES, locale, arabic_style, _SESSION_LIMIT_REPLIES_FORMAL_AR
+    )
 
 
-def message_too_long_message(limit: int, locale: str | None = "en") -> str:
+def message_too_long_message(
+    limit: int, locale: str | None = "en", arabic_style: str = "dialect"
+) -> str:
     loc = _resolve_locale(locale)
+    if loc == "ar" and arabic_style == "formal":
+        return sanitize_iraqi_arabic_output(
+            _MESSAGE_TOO_LONG_FORMAL_AR.format(limit=int(limit))
+        )
     text = _MESSAGE_TOO_LONG_TEMPLATES[loc].format(limit=int(limit))
     if loc == "ar":
         return sanitize_iraqi_arabic_output(text)
@@ -313,7 +348,9 @@ def _looks_off_topic(normalized: str) -> bool:
 # ---------------------------------------------------------------------------
 
 
-def check_message_guardrail(message: str, locale: str = "en") -> GuardrailResult:
+def check_message_guardrail(
+    message: str, locale: str = "en", arabic_style: str = "dialect"
+) -> GuardrailResult:
     """Fast deterministic pre-LLM guardrail (Layer 1).
 
     Prompt-injection attempts are always blocked (even when domain words are
@@ -327,7 +364,7 @@ def check_message_guardrail(message: str, locale: str = "en") -> GuardrailResult
     if _looks_like_injection(normalized):
         return GuardrailResult(
             blocked=True,
-            reply=guardrail_deflection_message(locale),
+            reply=guardrail_deflection_message(locale, arabic_style),
             reason="prompt_injection",
         )
     if _has_domain_signal(normalized):
@@ -335,7 +372,7 @@ def check_message_guardrail(message: str, locale: str = "en") -> GuardrailResult
     if _looks_off_topic(normalized):
         return GuardrailResult(
             blocked=True,
-            reply=guardrail_deflection_message(locale),
+            reply=guardrail_deflection_message(locale, arabic_style),
             reason="off_topic",
         )
     return GuardrailResult(blocked=False)

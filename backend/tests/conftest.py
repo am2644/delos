@@ -38,7 +38,14 @@ get_settings.cache_clear()
 
 from app.database import Base, SessionLocal, engine  # noqa: E402
 from app.main import app  # noqa: E402
-from app.models import AdminNotification, CatalogItem, ChatMessage, Lead, SessionUsage  # noqa: E402
+from app.models import (  # noqa: E402
+    AdminNotification,
+    AppSetting,
+    CatalogItem,
+    ChatMessage,
+    Lead,
+    SessionUsage,
+)
 from app.security import reset_rate_limiters  # noqa: E402
 from app.seed import seed_database  # noqa: E402
 
@@ -55,7 +62,7 @@ def _init_database():
 @pytest.fixture(autouse=True)
 def _clean_dynamic_tables():
     with SessionLocal() as session:
-        for model in (AdminNotification, ChatMessage, Lead, SessionUsage):
+        for model in (AdminNotification, AppSetting, ChatMessage, Lead, SessionUsage):
             session.execute(delete(model))
         session.commit()
     reset_rate_limiters()

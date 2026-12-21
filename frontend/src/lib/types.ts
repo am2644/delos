@@ -96,6 +96,12 @@ export interface AdminSession {
   username: string | null
 }
 
+export type ArabicReplyStyle = 'dialect' | 'formal'
+
+export interface AppSettings {
+  arabic_reply_style: ArabicReplyStyle
+}
+
 export interface AdminNotification {
   id: number
   lead_id: number | null

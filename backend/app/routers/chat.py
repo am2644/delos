@@ -11,6 +11,7 @@ from ..models import ChatMessage
 from ..schemas import ChatHistoryOut, ChatMessageOut, ChatRequest, ChatResponse
 from ..security import chat_rate_limit
 from ..services.agent_service import get_agent_service
+from ..services.reply_style import get_arabic_reply_style
 from ..validation import validate_session_id
 
 router = APIRouter(prefix="/chat", tags=["chat"])
@@ -40,7 +41,9 @@ async def send_message(payload: ChatRequest, db: Session = Depends(get_db)):
     if max_chars > 0 and len(payload.message) > max_chars:
         raise HTTPException(
             status_code=400,
-            detail=message_too_long_message(max_chars, payload.language),
+            detail=message_too_long_message(
+                max_chars, payload.language, get_arabic_reply_style(db)
+            ),
         )
 
     user_msg = ChatMessage(session_id=session_id, role="user", content=payload.message)

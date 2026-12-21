@@ -42,6 +42,7 @@ from ..schemas import (
 )
 from ..agent.guardrails import check_message_guardrail, session_limit_reached_message
 from .estimate_service import is_per_unit
+from .reply_style import get_arabic_reply_style
 
 logger = logging.getLogger(__name__)
 
@@ -571,19 +572,20 @@ class MockAgentService(BaseAgentService):
 
         tokens_used, turn_count = session_repo.get_usage()
         settings = get_settings()
+        arabic_style = get_arabic_reply_style(self.db)
         if (
             tokens_used >= int(settings.max_tokens_per_session)
             or turn_count >= int(settings.max_turns_per_session)
         ):
             existing = lead_repo.get_current_lead()
             return AgentResponse(
-                reply=session_limit_reached_message(self.lang),
+                reply=session_limit_reached_message(self.lang, arabic_style),
                 cards=[],
                 lead=LeadOut.model_validate(existing) if existing is not None else None,
                 session_limit_reached=True,
             )
 
-        guardrail = check_message_guardrail(raw, self.lang)
+        guardrail = check_message_guardrail(raw, self.lang, arabic_style)
         if guardrail.blocked:
             session_repo.increment_turn()
             existing = lead_repo.get_current_lead()

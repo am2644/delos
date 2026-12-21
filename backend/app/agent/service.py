@@ -20,6 +20,7 @@ from ..repositories import (
 from ..schemas import AgentCard, AgentResponse, LeadOut
 from ..services.agent_service import BaseAgentService, Lang
 from ..services.notification_service import NotificationService, create_notification_service
+from ..services.reply_style import get_arabic_reply_style
 from .graph import get_agent_graph, make_analyzer_model
 from .guardrails import check_message_guardrail, session_limit_reached_message
 from .llm import build_chat_model
@@ -70,6 +71,7 @@ class LangGraphAgentService(BaseAgentService):
         channel: str = "web",
     ) -> AgentResponse:
         effective_locale = locale if locale in ("en", "ar", "ku") else self.language
+        arabic_style = get_arabic_reply_style(self.db)
         lead_repo = ScopedLeadRepo(self.db, session_id)
         conversation_repo = ScopedConversationRepo(self.db, session_id)
         session_repo = ScopedSessionRepo(self.db, session_id)
@@ -81,13 +83,13 @@ class LangGraphAgentService(BaseAgentService):
         ):
             existing_lead = lead_repo.get_current_lead()
             return AgentResponse(
-                reply=session_limit_reached_message(effective_locale),
+                reply=session_limit_reached_message(effective_locale, arabic_style),
                 cards=[],
                 lead=LeadOut.model_validate(existing_lead) if existing_lead else None,
                 session_limit_reached=True,
             )
 
-        guardrail = check_message_guardrail(message or "", effective_locale)
+        guardrail = check_message_guardrail(message or "", effective_locale, arabic_style)
         if guardrail.blocked:
             session_repo.increment_turn()
             existing_lead = lead_repo.get_current_lead()
@@ -104,6 +106,7 @@ class LangGraphAgentService(BaseAgentService):
                 "settings": self.settings,
                 "db": self.db,
                 "session_id": session_id,
+                "arabic_style": arabic_style,
                 "lead_repo": lead_repo,
                 "conversation_repo": conversation_repo,
                 "session_repo": session_repo,
