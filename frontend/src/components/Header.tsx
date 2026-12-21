@@ -45,7 +45,9 @@ export default function Header() {
               href={`https://www.delos-international.net/${lang}/${item.path}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative text-[11px] font-medium uppercase tracking-[0.18em] text-delos-cream/80 transition-colors duration-300 hover:text-delos-gold"
+              className={`group relative font-medium uppercase tracking-[0.18em] text-delos-cream/80 transition-colors duration-300 hover:text-delos-gold ${
+                lang === 'en' ? 'text-[11px]' : 'text-[14px]'
+              }`}
             >
               {t(item.key)}
               <span className="absolute -bottom-1 start-0 h-px w-0 bg-delos-gold transition-all duration-300 group-hover:w-full" />

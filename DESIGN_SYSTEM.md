@@ -66,8 +66,9 @@
 |---|---|---|
 | Display / headings | **Cormorant Garamond** (serif) | 300, 400, 500, 600 + italic 300–400 |
 | Body / UI | **Inter** (sans) | 300, 400, 500, 600 |
-| Arabic & Kurdish headings | **Amiri** (Arabic serif) | 400, 700 |
-| Arabic & Kurdish UI | **Noto Kufi Arabic** | 300–600 |
+| Arabic headings & UI | **Cairo** | 300–700 (Amiri serif fallback) |
+| Kurdish headings | **Noto Naskh Arabic** | 400–700 |
+| Kurdish UI | **Noto Sans Arabic** | 300–700 |
 
 ### Type patterns (mirrored from live classes)
 
@@ -87,7 +88,9 @@
 - Set `dir="rtl"` and `lang="ar"` / `lang="ku"` on `<html>`.
 - **Letter-spacing must be reset to `0`** for Arabic-script text — tracking breaks
   joined Arabic letterforms. Keep uppercase-logic only where it's harmless.
-- Swap `Cormorant Garamond → Amiri` for display and `Inter → Noto Kufi Arabic` for UI.
+- Swap `Cormorant Garamond → Cairo` for display and `Inter → Cairo` for UI on Arabic
+  (`html[lang="ar"]`); Kurdish (`html[lang="ku"]`) uses Noto Naskh Arabic for display and
+  Noto Sans Arabic for UI — matching the live site's stacks.
 - Keep **Western (Latin) numerals** for prices/areas — standard for Iraqi luxury retail.
 - Mirror layout with logical properties (`ps/pe`, `ms/me`, `start/end`, flex/grid auto-flip).
   WhatsApp/phone numbers and brand names (LUBE, CREO…) stay LTR (wrap with `dir="ltr"`).
@@ -156,4 +159,4 @@ Latin script (LUBE, CREO Maxima, Cantori George) in all languages.
 - Projects: https://www.delos-international.net/en/projects
 - Contact: https://www.delos-international.net/en/contact
 - Theme CSS: https://www.delos-international.net/build/assets/app-CGDP9iYR.css
-- Google Fonts: Cormorant Garamond + Inter (and Amiri / Noto Kufi Arabic for AR/KU)
+- Google Fonts: Cormorant Garamond + Inter (and Cairo / Amiri for AR, Noto Sans Arabic / Noto Naskh Arabic for KU)

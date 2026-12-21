@@ -8,6 +8,7 @@ interface EditorialPanelProps {
 
 export default function EditorialPanel({ onOpenChat }: EditorialPanelProps) {
   const { t, lang } = useI18n()
+  const rtl = lang !== 'en'
 
   const stats = [
     { value: '900+', label: t('statProjects') },
@@ -23,17 +24,22 @@ export default function EditorialPanel({ onOpenChat }: EditorialPanelProps) {
         alt={t('heroImageAlt')}
         className="absolute inset-0 h-full w-full object-cover object-[50%_42%]"
       />
-      <div className="absolute inset-0 bg-linear-to-t from-delos-dark-2 via-delos-dark-2/80 to-delos-dark-2/45" />
+      <div className="absolute inset-0 bg-linear-to-t from-delos-dark-2 via-delos-dark-2/75 to-delos-dark-2/45" />
+      <div
+        className={`absolute inset-0 ${
+          rtl ? 'bg-linear-to-l' : 'bg-linear-to-r'
+        } from-delos-dark-2/95 via-delos-dark-2/55 to-transparent`}
+      />
 
       <div className="relative z-10 mx-auto flex w-full max-w-[1400px] flex-1 flex-col justify-between gap-12 px-5 py-12 sm:px-8 lg:px-12 lg:py-16">
         <div className="max-w-3xl">
-          <p className="text-overline text-delos-gold">{t('heroOverline')}</p>
+          <p className="text-overline text-delos-gold-light">{t('heroOverline')}</p>
           <h1 className="mt-6 font-serif text-[46px] font-light leading-[0.95] text-delos-cream sm:text-7xl xl:text-[92px]">
             {t('heroTitleA')}
             <br />
             <em className="italic text-delos-gold-light">{t('heroTitleB')}</em>
           </h1>
-          <p className="mt-7 max-w-xl text-sm font-light leading-relaxed text-delos-cream/70 sm:text-[15px]">
+          <p className="mt-7 max-w-xl text-sm font-normal leading-relaxed text-delos-cream/85 sm:text-base">
             {t('heroBody')}
           </p>
 
@@ -50,7 +56,7 @@ export default function EditorialPanel({ onOpenChat }: EditorialPanelProps) {
               href={`https://www.delos-international.net/${lang}/branches`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-[2px] border border-delos-cream/25 px-6 py-3.5 text-[11px] font-medium uppercase tracking-[0.18em] text-delos-cream/85 transition-colors duration-300 hover:border-delos-gold hover:text-delos-gold"
+              className="inline-flex items-center gap-2 rounded-[2px] border border-delos-cream/45 px-6 py-3.5 text-[11px] font-medium uppercase tracking-[0.18em] text-delos-cream transition-colors duration-300 hover:border-delos-gold hover:text-delos-gold"
             >
               {t('heroCtaSecondary')}
               <ArrowUpRight className="h-3.5 w-3.5" />

@@ -25,7 +25,7 @@ export const en = {
   heroTitleA: 'Your space,',
   heroTitleB: 'composed in Italian.',
   heroBody:
-    'From the first sketch to the final installation — tell our concierge about your kitchen, wardrobe or living room, and receive curated Italian designs, indicative pricing and your nearest showroom in seconds.',
+    'Italian designs, indicative pricing and your nearest showroom — in seconds.',
   statProjects: 'Projects Completed',
   statBrands: 'Italian Brands',
   statShowrooms: 'Showrooms in Iraq',
@@ -33,7 +33,7 @@ export const en = {
   trustLion: 'Trust The Lion',
   heroCities: 'Erbil · Kirkuk · Sulaymaniyah · Baghdad',
   heroImageAlt: 'Delos International showroom at dusk',
-  heroCta: 'Open the AI Design Concierge',
+  heroCta: 'Open the Concierge',
   heroCtaSecondary: 'Explore our showrooms',
   launcherTitle: 'AI Design Concierge',
 
@@ -220,11 +220,11 @@ export const ar: Record<TranslationKey, string> = {
   footerDemo: 'مساعد التصميم الذكي — نسخة تجريبية أولى',
   logoAlt: 'شعار ديلوس إنترناشونال',
 
-  heroOverline: 'مساعد ديلوس للتصميم بالذكاء الاصطناعي',
+  heroOverline: 'مساعد التصميم الذكي',
   heroTitleA: 'مساحتك،',
   heroTitleB: 'بتصميم إيطالي.',
   heroBody:
-    'من أول فكرة إلى آخر تركيب — احجي لمساعدنا عن مطبخك أو خزائنك أو صالتك، وخلال ثواني تحصل على تصاميم إيطالية مختارة، تسعير تقديري، وأقرب معرض إلك.',
+    'تصاميم إيطالية، تسعير تقديري وأقرب معرض إلك — خلال ثواني.',
   statProjects: 'مشروع منجز',
   statBrands: 'براندات إيطالية',
   statShowrooms: 'معارض في العراق',
@@ -232,7 +232,7 @@ export const ar: Record<TranslationKey, string> = {
   trustLion: 'ثق بالأسد',
   heroCities: 'أربيل · كركوك · السليمانية · بغداد',
   heroImageAlt: 'معرض ديلوس إنترناشونال',
-  heroCta: 'افتح مساعد التصميم الذكي',
+  heroCta: 'افتح المساعد',
   heroCtaSecondary: 'تعرف على معارضنا',
   launcherTitle: 'مساعد التصميم الذكي',
 
@@ -407,11 +407,11 @@ export const ku: Record<TranslationKey, string> = {
   footerDemo: 'ڕاوێژکاری دیزاینی AI — نمایشی قۆناغی یەکەم',
   logoAlt: 'لۆگۆی دیلۆس ئینتەرناشناڵ',
 
-  heroOverline: 'ڕاوێژکاری دیزاینی دیلۆس بە AI',
+  heroOverline: 'ڕاوێژکاری دیزاینی AI',
   heroTitleA: 'بۆشاییەکەت،',
   heroTitleB: 'بە دیزاینی ئیتاڵی.',
   heroBody:
-    'لە یەکەم بیرۆکەوە تا دوا دامەزراندن — باسی چێشتخانە، جلوبەرگ یان دیوانخانەکەت بۆ ڕاوێژکارەکەمان بکە، و لە چەند چرکەیەکدا دیزاینی ئیتاڵی هەڵبژێردراو، نرخی خەمڵێنراو و نزیکترین پێشانگا وەربگرە.',
+    'دیزاینی ئیتاڵی، نرخی خەمڵێنراو و نزیکترین پێشانگا — لە چەند چرکەیەکدا.',
   statProjects: 'پڕۆژەی تەواوکراو',
   statBrands: 'براندی ئیتاڵی',
   statShowrooms: 'پێشانگا لە عێراق',
@@ -419,7 +419,7 @@ export const ku: Record<TranslationKey, string> = {
   trustLion: 'متمانە بە شێرەکە بکە',
   heroCities: 'هەولێر · کەرکووک · سلێمانی · بەغدا',
   heroImageAlt: 'پێشانگای دیلۆس ئینتەرناشناڵ',
-  heroCta: 'ڕاوێژکاری دیزاینی AI بکەرەوە',
+  heroCta: 'ڕاوێژکار بکەرەوە',
   heroCtaSecondary: 'پێشانگاکانمان ببینە',
   launcherTitle: 'ڕاوێژکاری دیزاینی AI',
 

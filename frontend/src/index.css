@@ -28,12 +28,15 @@
     text-rendering: optimizeLegibility;
   }
 
-  html[dir="rtl"] body {
-    font-family: "Noto Kufi Arabic", "Inter", sans-serif;
+  /* Same stacks as the live site: override the theme variables per language. */
+  html[lang="ar"] {
+    --font-sans: "Cairo", "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-serif: "Cairo", "Amiri", "Cormorant Garamond", Georgia, serif;
   }
 
-  html[dir="rtl"] .font-serif {
-    font-family: "Amiri", "Cormorant Garamond", serif;
+  html[lang="ku"] {
+    --font-sans: "Noto Sans Arabic", "Cairo", "Inter", ui-sans-serif, system-ui, sans-serif;
+    --font-serif: "Noto Naskh Arabic", "Noto Sans Arabic", "Cairo", "Amiri", "Cormorant Garamond", Georgia, serif;
   }
 
   /* Tracking breaks joined Arabic letterforms — reset it for RTL layouts. */
@@ -54,6 +57,12 @@
     text-transform: uppercase;
     font-size: 0.6875rem;
     font-weight: 600;
+  }
+
+  /* Live site scales overline labels up for Arabic-script locales. */
+  html[lang="ar"] .text-overline,
+  html[lang="ku"] .text-overline {
+    font-size: 0.85rem;
   }
 }
 
