@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { ArrowLeft, Eye, EyeOff, LoaderCircle, Lock } from 'lucide-react'
 import { useI18n } from '../i18n/I18nContext'
 import { ApiError, api } from '../lib/api'
+import { APP_HOME_URL, assetUrl } from '../lib/url'
 
 interface AdminLoginProps {
   onAuthenticated: (username: string) => void
@@ -51,7 +52,7 @@ export default function AdminLogin({ onAuthenticated }: AdminLoginProps) {
       <div className="relative w-full max-w-[26.5rem]">
         <div className="mb-8 flex flex-col items-center gap-3.5">
           <img
-            src="/images/logo.jpg"
+            src={assetUrl('/images/logo.jpg')}
             alt={t('logoAlt')}
             className="h-16 w-16 rounded-full object-cover shadow-[0_12px_34px_-10px_rgba(196,154,122,0.55)] ring-1 ring-delos-gold/60"
           />
@@ -167,7 +168,7 @@ export default function AdminLogin({ onAuthenticated }: AdminLoginProps) {
 
         <div className="mt-6 flex justify-center">
           <a
-            href="/"
+            href={APP_HOME_URL}
             className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[10px] font-medium uppercase tracking-[0.2em] text-delos-cream/55 transition-colors duration-300 hover:bg-delos-cream/5 hover:text-delos-gold"
           >
             <ArrowLeft className="h-3.5 w-3.5" />

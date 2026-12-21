@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { useI18n } from '../i18n/I18nContext'
 import { api } from '../lib/api'
+import { assetUrl } from '../lib/url'
 import AdminLogin from './AdminLogin'
 import CrmView from './CrmView'
 
@@ -61,7 +62,7 @@ export default function AdminPortal() {
         />
         <div className="relative flex flex-col items-center gap-4 rounded-3xl border border-delos-gold/20 bg-delos-cream/[0.04] px-10 py-9">
           <img
-            src="/images/logo.jpg"
+            src={assetUrl('/images/logo.jpg')}
             alt={t('logoAlt')}
             className="h-14 w-14 rounded-full object-cover ring-1 ring-delos-gold/50"
           />

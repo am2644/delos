@@ -11,16 +11,18 @@ import type {
   LeadUpdate,
   Showroom,
 } from './types'
+import { APP_BASE_PATH } from './url'
 
 function defaultApiBase(): string {
   if (typeof window === 'undefined') return 'http://localhost:8000'
   // Vite dev server runs on 5173 while FastAPI runs on 8000; keep the hostname so
   // the admin session cookie stays same-site. In production the SPA is served by
-  // FastAPI itself, so same-origin (empty base) is used.
+  // FastAPI itself (optionally under VITE_BASE_PATH, e.g. /delos), so use the
+  // same origin plus the configured base path.
   if (window.location.port === '5173') {
     return `${window.location.protocol}//${window.location.hostname}:8000`
   }
-  return ''
+  return APP_BASE_PATH
 }
 
 const API_BASE = (

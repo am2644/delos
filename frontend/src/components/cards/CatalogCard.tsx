@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight, Images, X } from 'lucide-react'
 import { useI18n } from '../../i18n/I18nContext'
 import { spaceLabel, styleLabel } from '../../lib/labels'
 import type { CatalogItem } from '../../lib/types'
+import { assetUrl } from '../../lib/url'
 
 export default function CatalogCard({ item }: { item: CatalogItem }) {
   const { t, dir } = useI18n()
@@ -11,9 +12,9 @@ export default function CatalogCard({ item }: { item: CatalogItem }) {
   const [activeIndex, setActiveIndex] = useState(0)
 
   const images = useMemo(() => {
-    const list = (item.gallery_images ?? []).filter((src) => Boolean(src))
+    const list = (item.gallery_images ?? []).filter((src) => Boolean(src)).map(assetUrl)
     if (list.length > 0) return list
-    return item.image_url ? [item.image_url] : []
+    return item.image_url ? [assetUrl(item.image_url)] : []
   }, [item.gallery_images, item.image_url])
   const hasGallery = images.length > 1
 
@@ -63,7 +64,7 @@ export default function CatalogCard({ item }: { item: CatalogItem }) {
     setLightboxOpen(true)
   }
 
-  const activeImage = images[activeIndex] ?? item.image_url
+  const activeImage = images[activeIndex] ?? assetUrl(item.image_url)
 
   return (
     <>
@@ -77,7 +78,7 @@ export default function CatalogCard({ item }: { item: CatalogItem }) {
               className="group relative w-28 shrink-0 cursor-zoom-in overflow-hidden bg-delos-ivory text-start focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-delos-gold/60 focus-visible:outline-none sm:w-40"
             >
               <img
-                src={item.image_url}
+                src={assetUrl(item.image_url)}
                 alt={`${item.brand} ${item.name}`}
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
@@ -93,7 +94,7 @@ export default function CatalogCard({ item }: { item: CatalogItem }) {
           ) : (
             <div className="relative w-28 shrink-0 bg-delos-ivory sm:w-40">
               <img
-                src={item.image_url}
+                src={assetUrl(item.image_url)}
                 alt={`${item.brand} ${item.name}`}
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover"

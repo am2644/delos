@@ -1,5 +1,6 @@
 import { useI18n } from '../i18n/I18nContext'
 import { LANG_META, type Lang } from '../i18n/translations'
+import { APP_HOME_URL, assetUrl } from '../lib/url'
 
 const NAV_ITEMS = [
   { key: 'navBrands', path: 'brands' },
@@ -15,7 +16,7 @@ export default function Header() {
     <header className="bg-delos-dark-2 text-delos-cream">
       <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-x-6 gap-y-3 px-5 py-3.5 lg:px-12">
         <a
-          href="/"
+          href={APP_HOME_URL}
           onClick={(event) => {
             event.preventDefault()
             window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -23,7 +24,7 @@ export default function Header() {
           className="flex items-center gap-3"
         >
           <img
-            src="/images/logo.jpg"
+            src={assetUrl('/images/logo.jpg')}
             alt={t('logoAlt')}
             className="h-10 w-10 rounded-full object-cover ring-1 ring-delos-gold/50"
           />

@@ -6,6 +6,7 @@ import EditorialPanel from './components/EditorialPanel'
 import Footer from './components/Footer'
 import Header from './components/Header'
 import { useI18n } from './i18n/I18nContext'
+import { APP_BASE_PATH } from './lib/url'
 
 function AnnouncementStrip() {
   const { t } = useI18n()
@@ -19,7 +20,11 @@ function AnnouncementStrip() {
 }
 
 function isAdminPath(pathname: string): boolean {
-  return pathname === '/admin' || pathname.startsWith('/admin/')
+  const relative =
+    APP_BASE_PATH && (pathname === APP_BASE_PATH || pathname.startsWith(`${APP_BASE_PATH}/`))
+      ? pathname.slice(APP_BASE_PATH.length) || '/'
+      : pathname
+  return relative === '/admin' || relative.startsWith('/admin/')
 }
 
 function useIsAdminRoute(): boolean {

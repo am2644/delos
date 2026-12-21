@@ -1,5 +1,6 @@
 import { ArrowUpRight, Diamond, Sparkles } from 'lucide-react'
 import { useI18n } from '../i18n/I18nContext'
+import { assetUrl } from '../lib/url'
 
 interface EditorialPanelProps {
   onOpenChat: () => void
@@ -18,7 +19,7 @@ export default function EditorialPanel({ onOpenChat }: EditorialPanelProps) {
   return (
     <section className="relative flex flex-col overflow-hidden bg-delos-dark-2 text-delos-cream lg:min-h-[calc(100vh-6.5rem)]">
       <img
-        src="/images/hero.webp"
+        src={assetUrl('/images/hero.webp')}
         alt={t('heroImageAlt')}
         className="absolute inset-0 h-full w-full object-cover object-[50%_42%]"
       />

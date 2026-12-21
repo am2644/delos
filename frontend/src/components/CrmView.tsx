@@ -18,6 +18,7 @@ import { useI18n } from '../i18n/I18nContext'
 import { ApiError, api } from '../lib/api'
 import { formatArea, formatDateTime } from '../lib/format'
 import { cityLabel, interestLabel, pipelineStatusLabel, spaceLabel, styleLabel } from '../lib/labels'
+import { assetUrl } from '../lib/url'
 import type {
   Lead,
   LeadQuery,
@@ -381,7 +382,7 @@ export default function CrmView({ username, onLogout, onSessionExpired }: CrmVie
         <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-4 px-5 py-4 lg:px-12">
           <div className="flex items-center gap-3">
             <img
-              src="/images/logo.jpg"
+              src={assetUrl('/images/logo.jpg')}
               alt={t('logoAlt')}
               className="h-10 w-10 rounded-full object-cover ring-1 ring-delos-gold/50"
             />
