@@ -21,3 +21,6 @@ frontend/.env.local
 # Keep locally added catalog content and product images out of Git.
 catalog/
 frontend/public/images/catalog/
+
+# Local frontend environment configuration
+frontend/.env.*.local
