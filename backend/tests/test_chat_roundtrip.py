@@ -21,9 +21,18 @@ def test_mock_chat_roundtrip_returns_cards_and_clean_history(client):
     assert resp.status_code == 200
     parsed = AgentResponse.model_validate(resp.json())
     assert parsed.reply
-    assert any(card.type == "catalog_card" for card in parsed.cards)
+    # The bot asks for the preferred style first instead of assuming Modern.
+    assert parsed.cards == []
     assert parsed.lead is not None
     assert parsed.lead.space_type == "Kitchen"
+
+    resp_style = client.post(
+        "/api/chat",
+        json={"session_id": sid, "message": "Modern", "language": "en"},
+    )
+    assert resp_style.status_code == 200
+    parsed_style = AgentResponse.model_validate(resp_style.json())
+    assert any(card.type == "catalog_card" for card in parsed_style.cards)
 
     resp2 = client.post(
         "/api/chat",
@@ -38,7 +47,7 @@ def test_mock_chat_roundtrip_returns_cards_and_clean_history(client):
     history = client.get(f"/api/chat/{sid}")
     assert history.status_code == 200
     payload = history.json()
-    assert len(payload["messages"]) == 4
+    assert len(payload["messages"]) == 6
     assistant_cards = [m["cards"] for m in payload["messages"] if m["role"] == "assistant"]
     assert any(assistant_cards)
     # Internal state (awaiting / metadata_json) must never leak through history.

@@ -7,12 +7,13 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
   type ReactNode,
 } from 'react'
-import { ArrowUp, RotateCcw, X } from 'lucide-react'
+import { ArrowRight, ArrowUp, BookOpen, Loader2, Mic, RotateCcw, X } from 'lucide-react'
 import { useI18n } from '../i18n/I18nContext'
 import type { TranslationKey } from '../i18n/translations'
 import { ApiError, api } from '../lib/api'
 import { formatDateTime } from '../lib/format'
-import type { Card } from '../lib/types'
+import type { Card, CatalogFilters, CatalogItem } from '../lib/types'
+import { catalogUrl } from '../lib/url'
 import CardRenderer from './cards/CardRenderer'
 
 interface UiMessage {
@@ -25,7 +26,36 @@ interface UiMessage {
 }
 
 const SESSION_KEY = 'delos_session_id'
-const CHIP_KEYS: TranslationKey[] = ['chipLube', 'chipEstimate', 'chipShowroom', 'chipBook']
+const CHIP_KEYS: TranslationKey[] = ['chipLube', 'chipCloset', 'chipShowroom', 'chipBook']
+
+type VoiceState = 'idle' | 'recording' | 'transcribing'
+
+function pickRecorderMimeType(): string | undefined {
+  if (typeof MediaRecorder === 'undefined') return undefined
+  const candidates = [
+    'audio/webm;codecs=opus',
+    'audio/webm',
+    'audio/ogg;codecs=opus',
+    'audio/mp4',
+  ]
+  return candidates.find((type) => MediaRecorder.isTypeSupported?.(type))
+}
+
+function deriveCatalogFilters(cards: Card[]): CatalogFilters {
+  const items = cards
+    .filter((card): card is Extract<Card, { type: 'catalog_card' }> => card.type === 'catalog_card')
+    .map((card) => card.item)
+  const common = (pick: (item: CatalogItem) => string | undefined): string | undefined => {
+    const values = new Set(items.map((item) => (pick(item) ?? '').trim()).filter(Boolean))
+    return values.size === 1 ? Array.from(values)[0] : undefined
+  }
+  return {
+    brand: common((item) => item.brand),
+    category: common((item) => item.category),
+    style: common((item) => item.style),
+    subcategory: common((item) => item.subcategory),
+  }
+}
 
 function getOrCreateSessionId(): string {
   let id = localStorage.getItem(SESSION_KEY)
@@ -66,15 +96,43 @@ function Bubble({ children, error = false }: { children: ReactNode; error?: bool
   )
 }
 
-export default function ConciergeChat({ onClose }: { onClose?: () => void }) {
+interface ConciergeChatProps {
+  onClose?: () => void
+  onOpenCatalog?: (filters?: CatalogFilters) => void
+  catalogOpen?: boolean
+}
+
+export default function ConciergeChat({
+  onClose,
+  onOpenCatalog,
+  catalogOpen = false,
+}: ConciergeChatProps) {
   const { t, lang } = useI18n()
   const [sessionId, setSessionId] = useState(getOrCreateSessionId)
   const [messages, setMessages] = useState<UiMessage[]>([])
   const [sending, setSending] = useState(false)
   const [limitReached, setLimitReached] = useState(false)
   const [input, setInput] = useState('')
+  const [voiceState, setVoiceState] = useState<VoiceState>('idle')
+  const [voiceError, setVoiceError] = useState<string | null>(null)
   const scrollRef = useRef<HTMLDivElement | null>(null)
   const textareaRef = useRef<HTMLTextAreaElement | null>(null)
+  const recorderRef = useRef<MediaRecorder | null>(null)
+  const streamRef = useRef<MediaStream | null>(null)
+  const chunksRef = useRef<Blob[]>([])
+  const pressedRef = useRef(false)
+  const voiceStateRef = useRef<VoiceState>('idle')
+  const inputRef = useRef('')
+
+  const updateVoiceState = useCallback((next: VoiceState) => {
+    voiceStateRef.current = next
+    setVoiceState(next)
+  }, [])
+
+  const releaseStream = useCallback(() => {
+    streamRef.current?.getTracks().forEach((track) => track.stop())
+    streamRef.current = null
+  }, [])
 
   useEffect(() => {
     let cancelled = false
@@ -108,17 +166,18 @@ export default function ConciergeChat({ onClose }: { onClose?: () => void }) {
   useEffect(() => {
     if (!onClose) return
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose()
+      if (event.key === 'Escape' && !catalogOpen) onClose()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [onClose])
+  }, [onClose, catalogOpen])
 
   const send = useCallback(
     async (raw: string) => {
       const text = raw.trim()
-      if (!text || sending) return
+      if (!text || sending || voiceStateRef.current !== 'idle') return
       setInput('')
+      inputRef.current = ''
       if (textareaRef.current) textareaRef.current.style.height = 'auto'
       setSending(true)
       setMessages((prev) => [
@@ -167,8 +226,125 @@ export default function ConciergeChat({ onClose }: { onClose?: () => void }) {
     [sending, sessionId, lang, t],
   )
 
-  const startNew = () => {
+  const transcribeBlob = useCallback(
+    async (blob: Blob) => {
+      if (blob.size === 0) {
+        updateVoiceState('idle')
+        setVoiceError(t('chatVoiceEmpty'))
+        return
+      }
+      updateVoiceState('transcribing')
+      try {
+        const { text } = await api.transcribe(blob)
+        const cleaned = text.trim()
+        updateVoiceState('idle')
+        if (!cleaned) {
+          setVoiceError(t('chatVoiceEmpty'))
+          return
+        }
+        setVoiceError(null)
+        const draft = inputRef.current.trim()
+        const message = draft ? `${draft}\n${cleaned}` : cleaned
+        void send(message)
+      } catch {
+        updateVoiceState('idle')
+        setVoiceError(t('chatVoiceError'))
+      }
+    },
+    [send, t, updateVoiceState],
+  )
+
+  const beginRecording = useCallback(async () => {
+    if (pressedRef.current || recorderRef.current || voiceStateRef.current !== 'idle') return
     if (sending) return
+    if (
+      typeof navigator === 'undefined' ||
+      typeof navigator.mediaDevices?.getUserMedia !== 'function' ||
+      typeof MediaRecorder === 'undefined'
+    ) {
+      setVoiceError(t('chatVoiceUnsupported'))
+      return
+    }
+    pressedRef.current = true
+    setVoiceError(null)
+
+    let stream: MediaStream
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({
+        audio: { echoCancellation: true, noiseSuppression: true },
+      })
+    } catch {
+      pressedRef.current = false
+      setVoiceError(t('chatVoiceDenied'))
+      return
+    }
+
+    if (!pressedRef.current) {
+      stream.getTracks().forEach((track) => track.stop())
+      return
+    }
+
+    let recorder: MediaRecorder
+    try {
+      const mimeType = pickRecorderMimeType()
+      recorder = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream)
+    } catch {
+      stream.getTracks().forEach((track) => track.stop())
+      pressedRef.current = false
+      setVoiceError(t('chatVoiceError'))
+      return
+    }
+
+    streamRef.current = stream
+    chunksRef.current = []
+    recorder.ondataavailable = (event) => {
+      if (event.data && event.data.size > 0) chunksRef.current.push(event.data)
+    }
+    recorder.onerror = () => {
+      recorder.onstop = null
+      chunksRef.current = []
+      if (recorderRef.current === recorder) recorderRef.current = null
+      releaseStream()
+      pressedRef.current = false
+      updateVoiceState('idle')
+      setVoiceError(t('chatVoiceError'))
+    }
+    recorder.onstop = () => {
+      const type = recorder.mimeType || 'audio/webm'
+      const blob = new Blob(chunksRef.current, { type })
+      chunksRef.current = []
+      if (recorderRef.current === recorder) recorderRef.current = null
+      releaseStream()
+      void transcribeBlob(blob)
+    }
+    recorderRef.current = recorder
+    recorder.start(250)
+    updateVoiceState('recording')
+  }, [releaseStream, sending, t, transcribeBlob, updateVoiceState])
+
+  const endRecording = useCallback(() => {
+    pressedRef.current = false
+    const recorder = recorderRef.current
+    if (recorder && recorder.state !== 'inactive') recorder.stop()
+  }, [])
+
+  useEffect(
+    () => () => {
+      pressedRef.current = false
+      const recorder = recorderRef.current
+      if (recorder) {
+        recorder.onstop = null
+        recorder.ondataavailable = null
+        recorder.onerror = null
+        if (recorder.state !== 'inactive') recorder.stop()
+      }
+      streamRef.current?.getTracks().forEach((track) => track.stop())
+    },
+    [],
+  )
+
+  const startNew = () => {
+    if (sending || voiceState !== 'idle') return
     const id = crypto.randomUUID()
     localStorage.setItem(SESSION_KEY, id)
     setSessionId(id)
@@ -178,6 +354,7 @@ export default function ConciergeChat({ onClose }: { onClose?: () => void }) {
 
   const onInputChange = (event: ChangeEvent<HTMLTextAreaElement>) => {
     setInput(event.target.value)
+    inputRef.current = event.target.value
     const el = event.target
     el.style.height = 'auto'
     el.style.height = `${Math.min(el.scrollHeight, 130)}px`
@@ -213,10 +390,33 @@ export default function ConciergeChat({ onClose }: { onClose?: () => void }) {
         </div>
 
         <div className="flex items-center gap-2">
+          <a
+            href={catalogUrl()}
+            onClick={(event) => {
+              if (
+                event.button !== 0 ||
+                event.metaKey ||
+                event.ctrlKey ||
+                event.shiftKey ||
+                event.altKey
+              ) {
+                return
+              }
+              event.preventDefault()
+              if (onOpenCatalog) onOpenCatalog()
+              else window.location.assign(catalogUrl())
+            }}
+            aria-label={t('catalogLink')}
+            title={t('catalogLink')}
+            className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-delos-dark/12 px-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-delos-muted transition-colors duration-300 hover:border-delos-gold hover:bg-delos-gold/10 hover:text-delos-dark focus-visible:ring-2 focus-visible:ring-delos-gold/60 focus-visible:outline-none"
+          >
+            <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+            <span className="hidden sm:inline">{t('navCatalog')}</span>
+          </a>
           <button
             type="button"
             onClick={startNew}
-            disabled={sending}
+            disabled={sending || voiceState !== 'idle'}
             aria-label={t('chatNew')}
             title={t('chatNew')}
             className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-delos-dark/12 text-delos-muted transition-colors duration-300 hover:border-delos-gold hover:bg-delos-gold/10 hover:text-delos-dark focus-visible:ring-2 focus-visible:ring-delos-gold/60 focus-visible:outline-none disabled:opacity-40"
@@ -272,6 +472,32 @@ export default function ConciergeChat({ onClose }: { onClose?: () => void }) {
                     ))}
                   </div>
                 )}
+                {msg.cards.some((card) => card.type === 'catalog_card') && (
+                  <div className="mt-2.5">
+                    <a
+                      href={catalogUrl(deriveCatalogFilters(msg.cards))}
+                      onClick={(event) => {
+                        if (
+                          event.button !== 0 ||
+                          event.metaKey ||
+                          event.ctrlKey ||
+                          event.shiftKey ||
+                          event.altKey
+                        ) {
+                          return
+                        }
+                        event.preventDefault()
+                        const filters = deriveCatalogFilters(msg.cards)
+                        if (onOpenCatalog) onOpenCatalog(filters)
+                        else window.location.assign(catalogUrl(filters))
+                      }}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-delos-gold/45 bg-delos-gold/10 px-3.5 py-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-delos-dark transition-colors duration-300 hover:border-delos-gold hover:bg-delos-gold focus-visible:ring-2 focus-visible:ring-delos-gold/60 focus-visible:outline-none"
+                    >
+                      {t('catalogLink')}
+                      <ArrowRight className="h-3 w-3 rtl:rotate-180" aria-hidden="true" />
+                    </a>
+                  </div>
+                )}
               </AssistantShell>
             )}
           </div>
@@ -303,10 +529,44 @@ export default function ConciergeChat({ onClose }: { onClose?: () => void }) {
             <button
               type="button"
               onClick={startNew}
-              disabled={sending}
+              disabled={sending || voiceState !== 'idle'}
               className="shrink-0 rounded-full bg-delos-dark px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-delos-gold-light transition-all duration-300 hover:bg-delos-gold hover:text-delos-dark focus-visible:ring-2 focus-visible:ring-delos-gold/60 focus-visible:outline-none disabled:opacity-40"
             >
               {t('chatStartNew')}
+            </button>
+          </div>
+        )}
+        {voiceState !== 'idle' && (
+          <div
+            role="status"
+            className="mb-3 flex items-center gap-2.5 rounded-2xl border border-delos-gold/45 bg-delos-gold/10 px-4 py-2.5 text-[11.5px] text-delos-text"
+          >
+            <span className="relative flex h-2 w-2 shrink-0">
+              {voiceState === 'recording' && (
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-delos-copper opacity-60" />
+              )}
+              <span
+                className={`relative inline-flex h-2 w-2 rounded-full ${
+                  voiceState === 'recording' ? 'bg-delos-copper' : 'bg-delos-gold'
+                }`}
+              />
+            </span>
+            {voiceState === 'recording' ? t('chatVoiceListening') : t('chatVoiceTranscribing')}
+          </div>
+        )}
+        {voiceError && (
+          <div
+            role="alert"
+            className="mb-3 flex items-start justify-between gap-3 rounded-2xl border border-delos-copper/40 bg-delos-copper/5 px-4 py-2.5 text-[11.5px] leading-relaxed text-delos-copper"
+          >
+            <span>{voiceError}</span>
+            <button
+              type="button"
+              onClick={() => setVoiceError(null)}
+              aria-label={t('chatVoiceDismiss')}
+              className="mt-0.5 shrink-0 rounded-full p-0.5 transition-colors hover:bg-delos-copper/10 focus-visible:ring-2 focus-visible:ring-delos-gold/60 focus-visible:outline-none"
+            >
+              <X className="h-3 w-3" aria-hidden="true" />
             </button>
           </div>
         )}
@@ -316,7 +576,7 @@ export default function ConciergeChat({ onClose }: { onClose?: () => void }) {
               key={key}
               type="button"
               onClick={() => void send(t(key))}
-              disabled={sending}
+              disabled={sending || voiceState !== 'idle'}
               className="shrink-0 rounded-full border border-delos-gold/45 bg-delos-cream px-3.5 py-2 text-[10px] font-medium uppercase tracking-[0.12em] text-delos-dark/80 transition-all duration-300 hover:border-delos-gold hover:bg-delos-gold hover:text-delos-dark focus-visible:ring-2 focus-visible:ring-delos-gold/60 focus-visible:outline-none disabled:opacity-40"
             >
               {t(key)}
@@ -343,8 +603,52 @@ export default function ConciergeChat({ onClose }: { onClose?: () => void }) {
               className="chat-scroll max-h-[130px] min-h-[32px] flex-1 resize-none self-center bg-transparent py-1.5 text-sm leading-relaxed text-delos-text outline-none placeholder:text-delos-muted/60"
             />
             <button
+              type="button"
+              disabled={sending || voiceState === 'transcribing'}
+              onPointerDown={(event) => {
+                if (event.button !== 0) return
+                event.preventDefault()
+                event.currentTarget.setPointerCapture?.(event.pointerId)
+                void beginRecording()
+              }}
+              onPointerUp={(event) => {
+                event.preventDefault()
+                endRecording()
+              }}
+              onPointerCancel={endRecording}
+              onLostPointerCapture={endRecording}
+              onBlur={endRecording}
+              onContextMenu={(event) => event.preventDefault()}
+              onKeyDown={(event) => {
+                if ((event.key === ' ' || event.key === 'Enter') && !event.repeat) {
+                  event.preventDefault()
+                  void beginRecording()
+                }
+              }}
+              onKeyUp={(event) => {
+                if (event.key === ' ' || event.key === 'Enter') {
+                  event.preventDefault()
+                  endRecording()
+                }
+              }}
+              aria-label={t('chatVoice')}
+              aria-pressed={voiceState === 'recording'}
+              title={t('chatVoice')}
+              className={`flex h-10 w-10 shrink-0 touch-none items-center justify-center rounded-full border transition-all duration-300 select-none focus-visible:ring-2 focus-visible:ring-delos-gold/60 focus-visible:outline-none disabled:opacity-40 ${
+                voiceState === 'recording'
+                  ? 'border-delos-copper bg-delos-copper text-delos-cream shadow-[0_0_0_5px_rgba(196,154,122,0.2)]'
+                  : 'border-delos-dark/12 text-delos-muted hover:border-delos-gold hover:bg-delos-gold/10 hover:text-delos-dark'
+              }`}
+            >
+              {voiceState === 'transcribing' ? (
+                <Loader2 className="h-[18px] w-[18px] animate-spin" aria-hidden="true" />
+              ) : (
+                <Mic className="h-[18px] w-[18px]" aria-hidden="true" />
+              )}
+            </button>
+            <button
               type="submit"
-              disabled={sending || !input.trim()}
+              disabled={sending || !input.trim() || voiceState !== 'idle'}
               aria-label={t('chatSend')}
               className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-delos-dark text-delos-gold-light transition-all duration-300 hover:bg-delos-gold hover:text-delos-dark focus-visible:ring-2 focus-visible:ring-delos-gold/60 focus-visible:outline-none disabled:opacity-40 disabled:hover:bg-delos-dark disabled:hover:text-delos-gold-light"
             >

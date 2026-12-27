@@ -1,12 +1,13 @@
-import { ArrowUpRight, Diamond, Sparkles } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Diamond, Sparkles } from 'lucide-react'
 import { useI18n } from '../i18n/I18nContext'
-import { assetUrl } from '../lib/url'
+import { APP_CATALOG_URL, assetUrl } from '../lib/url'
 
 interface EditorialPanelProps {
   onOpenChat: () => void
+  onOpenCatalog?: () => void
 }
 
-export default function EditorialPanel({ onOpenChat }: EditorialPanelProps) {
+export default function EditorialPanel({ onOpenChat, onOpenCatalog }: EditorialPanelProps) {
   const { t, lang } = useI18n()
   const rtl = lang !== 'en'
 
@@ -60,6 +61,27 @@ export default function EditorialPanel({ onOpenChat }: EditorialPanelProps) {
             >
               {t('heroCtaSecondary')}
               <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
+            <a
+              href={APP_CATALOG_URL}
+              onClick={(event) => {
+                if (
+                  event.button !== 0 ||
+                  event.metaKey ||
+                  event.ctrlKey ||
+                  event.shiftKey ||
+                  event.altKey
+                ) {
+                  return
+                }
+                event.preventDefault()
+                if (onOpenCatalog) onOpenCatalog()
+                else window.location.assign(APP_CATALOG_URL)
+              }}
+              className="inline-flex items-center gap-2 rounded-[2px] border border-delos-cream/45 px-6 py-3.5 text-[11px] font-medium uppercase tracking-[0.18em] text-delos-cream transition-colors duration-300 hover:border-delos-gold hover:text-delos-gold"
+            >
+              {t('heroCtaCatalog')}
+              <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" />
             </a>
           </div>
         </div>

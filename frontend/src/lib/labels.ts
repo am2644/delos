@@ -10,6 +10,12 @@ export function spaceLabel(t: T, value: string | null | undefined): string {
       return t('spaceWardrobe')
     case 'Living':
       return t('spaceLiving')
+    case 'Bedroom':
+      return t('spaceBedroom')
+    case 'Flooring':
+      return t('spaceFlooring')
+    case 'Outdoor':
+      return t('spaceOutdoor')
     default:
       return value ?? '—'
   }

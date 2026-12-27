@@ -133,13 +133,13 @@ def test_formal_prompt_uses_formal_skill_not_iraqi():
     )
     assert formal_skill in formal_prompt
     assert iraqi_skill not in formal_prompt
-    assert "لدينا مطابخ عصرية" in formal_prompt
-    assert "عدنا مطابخ مودرن" not in formal_prompt
+    assert "لدينا مطابخ من LUBE وCREO بطراز مودرن وكلاسيك" in formal_prompt
+    assert "عدنا مطابخ من LUBE و CREO بستايلات" not in formal_prompt
 
     dialect_prompt = build_system_prompt("ar", "web", None, "ما أسعار المطابخ؟")
     assert iraqi_skill in dialect_prompt
     assert formal_skill not in dialect_prompt
-    assert "عدنا مطابخ مودرن" in dialect_prompt
+    assert "عدنا مطابخ من LUBE و CREO بستايلات" in dialect_prompt
 
 
 def test_formal_style_never_applies_to_non_arabic_turns():

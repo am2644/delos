@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Ingest the scraped Cucine LUBE catalogue into the Delos backend.
+"""Ingest the scraped Delos brand catalogues into the Delos backend.
 
-Reads ``catalog/catalog_items.jsonl`` (produced by ``scripts/scrape_cucine_lube.py``)
-and:
+Reads ``catalog/catalog_items.jsonl`` (produced by ``scripts/scrape_cucine_lube.py``
+and ``scripts/scrape_brands.py``) and:
 
 1. copies each model's hero WebP plus up to 4 gallery WebPs (max 5 total) into
    ``frontend/public/images/catalog/``;
@@ -38,6 +38,7 @@ from sqlalchemy import func, select  # noqa: E402
 
 from app.agent.rag.indexer import rebuild_catalog_fts  # noqa: E402
 from app.catalog_utils import (  # noqa: E402
+    DEFAULT_SUBCATEGORY_BY_CATEGORY,
     VALID_PRICING_MODES,
     backfill_catalog_items,
     compose_search_text,
@@ -48,7 +49,7 @@ from app.seed import seed_database  # noqa: E402
 
 DEFAULT_CATALOG_DIR = PROJECT_ROOT / "catalog"
 DEFAULT_FRONTEND_IMAGES_DIR = PROJECT_ROOT / "frontend" / "public" / "images" / "catalog"
-VALID_CATEGORIES = {"Kitchen", "Wardrobe", "Living"}
+VALID_CATEGORIES = {"Kitchen", "Wardrobe", "Living", "Bedroom", "Flooring", "Outdoor"}
 VALID_STYLES = {"Modern", "Classic", "Minimal"}
 MAX_GALLERY_IMAGES = 5  # hero + up to 4 additional gallery images
 
@@ -81,7 +82,10 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 def load_catalog_items(catalog_dir: Path) -> list[dict]:
     path = catalog_dir / "catalog_items.jsonl"
     if not path.exists():
-        raise SystemExit(f"Missing {path}; run scripts/scrape_cucine_lube.py first")
+        raise SystemExit(
+            f"Missing {path}; run scripts/scrape_cucine_lube.py and "
+            "scripts/scrape_brands.py first"
+        )
     items: list[dict] = []
     for line_number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if not line.strip():
@@ -136,6 +140,8 @@ def validate_item(item: dict) -> list[str]:
         problems.append("category/style exceeds 40 chars")
     if len(str(item["image_url"])) > 300:
         problems.append("image_url exceeds 300 chars")
+    if item.get("source_url") and len(str(item["source_url"])) > 300:
+        problems.append("source_url exceeds 300 chars")
     if not str(item["image_url"]).startswith("/images/catalog/"):
         problems.append("image_url must be under /images/catalog/")
     asset_name = str(item["asset_filename"])
@@ -209,12 +215,34 @@ def assembled_gallery(
 
 
 def find_existing(db, item: dict) -> CatalogItem | None:
-    stmt = select(CatalogItem).where(
-        func.lower(CatalogItem.brand) == str(item["brand"]).strip().lower(),
-        func.lower(CatalogItem.name) == str(item["name"]).strip().lower(),
-        func.lower(CatalogItem.category) == str(item["category"]).strip().lower(),
+    brand = str(item["brand"]).strip()
+    name = str(item["name"]).strip()
+    category = str(item["category"]).strip()
+    subcategory = str(item["subcategory"]).strip()
+    base = (
+        func.lower(CatalogItem.brand) == brand.lower(),
+        func.lower(CatalogItem.name) == name.lower(),
+        func.lower(CatalogItem.category) == category.lower(),
     )
-    return db.scalars(stmt).first()
+    exact = db.scalars(
+        select(CatalogItem).where(
+            *base, func.lower(CatalogItem.subcategory) == subcategory.lower()
+        )
+    ).first()
+    if exact is not None:
+        return exact
+    # Products can share a name across subcategories (e.g. CANTORI "Circe" chair /
+    # lamp / mirror), so only adopt a legacy row that still carries the default
+    # placeholder subcategory for its category.
+    candidates = db.scalars(select(CatalogItem).where(*base)).all()
+    if not candidates:
+        return None
+    placeholder = (DEFAULT_SUBCATEGORY_BY_CATEGORY.get(category) or "").strip().lower()
+    for row in candidates:
+        existing_sub = (row.subcategory or "").strip().lower()
+        if existing_sub in ("", placeholder):
+            return row
+    return None
 
 
 def apply_item_updates(
@@ -231,6 +259,7 @@ def apply_item_updates(
         "pricing_mode": item["pricing_mode"],
         "description": item["description"],
         "search_text": search_text,
+        "source_url": str(item.get("source_url") or ""),
         "image_url": item["image_url"],
         "gallery_images_json": gallery_urls,
     }
@@ -263,7 +292,7 @@ def main(argv: list[str] | None = None) -> int:
         "gallery_assets_unchanged": 0,
     }
     errors: list[str] = []
-    seen_keys: set[tuple[str, str, str]] = set()
+    seen_keys: set[tuple[str, str, str, str]] = set()
 
     if not args.dry_run:
         Base.metadata.create_all(bind=engine)
@@ -285,10 +314,13 @@ def main(argv: list[str] | None = None) -> int:
                 str(item["brand"]).strip().lower(),
                 str(item["name"]).strip().lower(),
                 str(item["category"]).strip().lower(),
+                str(item["subcategory"]).strip().lower(),
             )
             if key in seen_keys:
                 counts["skipped_duplicate"] += 1
-                errors.append(f"{label}: duplicate (brand, name, category) in catalog file")
+                errors.append(
+                    f"{label}: duplicate (brand, name, category, subcategory) in catalog file"
+                )
                 continue
             seen_keys.add(key)
 
@@ -351,6 +383,7 @@ def main(argv: list[str] | None = None) -> int:
                         pricing_mode=item["pricing_mode"],
                         description=item["description"],
                         search_text=search_text,
+                        source_url=str(item.get("source_url") or ""),
                         image_url=item["image_url"],
                         gallery_images_json=gallery_urls,
                     )

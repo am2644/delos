@@ -78,6 +78,15 @@ async function request<T>(path: string, options?: RequestInit): Promise<T> {
   return (await response.json()) as T
 }
 
+function audioFileExtension(mime: string): string {
+  const type = mime.toLowerCase()
+  if (type.includes('ogg')) return 'ogg'
+  if (type.includes('m4a') || type.includes('mp4')) return 'm4a'
+  if (type.includes('wav')) return 'wav'
+  if (type.includes('mpeg') || type.includes('mp3')) return 'mp3'
+  return 'webm'
+}
+
 export const api = {
   chat: (payload: { session_id: string; message: string; language: Lang }) =>
     request<ChatResponse>('/api/chat', {
@@ -87,6 +96,20 @@ export const api = {
 
   history: (sessionId: string) =>
     request<ChatHistory>(`/api/chat/${encodeURIComponent(sessionId)}`),
+
+  transcribe: async (audio: Blob): Promise<{ text: string }> => {
+    const form = new FormData()
+    form.append('file', audio, `voice.${audioFileExtension(audio.type)}`)
+    const response = await fetch(`${API_BASE}/api/voice/transcribe`, {
+      method: 'POST',
+      credentials: 'include',
+      body: form,
+    })
+    if (!response.ok) {
+      throw new ApiError(await errorMessage(response), response.status)
+    }
+    return (await response.json()) as { text: string }
+  },
 
   catalog: (filters?: { style?: string; category?: string }) => {
     const params = new URLSearchParams()

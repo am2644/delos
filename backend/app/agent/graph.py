@@ -33,6 +33,7 @@ from ..repositories import (
 )
 from ..schemas import LeadOut
 from ..services.notification_service import NotificationEvent, NotificationService
+from .lead_capture import build_contact_capture_directive
 from .llm import build_chat_model
 from .prompts import ANALYZER_SYSTEM_PROMPT, build_system_prompt
 from .skills import sanitize_iraqi_arabic_output, should_activate_iraqi_dialect
@@ -152,12 +153,25 @@ async def concierge_agent(state: AgentState, config: RunnableConfig) -> dict:
     if arabic_style not in ("dialect", "formal"):
         arabic_style = "dialect"
 
+    recent_assistant_messages = [
+        _content_text(message.content).strip()
+        for message in (state.get("messages") or [])
+        if isinstance(message, AIMessage)
+        and not getattr(message, "tool_calls", None)
+        and _content_text(message.content).strip()
+    ][-3:]
+    contact_directive = build_contact_capture_directive(
+        state.get("lead_profile"),
+        latest_user_message,
+        recent_assistant_messages,
+    )
     system_prompt = build_system_prompt(
         locale=locale,
         channel=state.get("channel") or "web",
         lead_profile=state.get("lead_profile"),
         user_message=latest_user_message,
         arabic_style=arabic_style,
+        contact_directive=contact_directive,
     )
     llm_messages = [SystemMessage(content=system_prompt), *(state.get("messages") or [])]
 

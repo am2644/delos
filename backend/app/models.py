@@ -16,12 +16,13 @@ class CatalogItem(Base):
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
     name: Mapped[str] = mapped_column(String(120))
     brand: Mapped[str] = mapped_column(String(60), index=True)
-    category: Mapped[str] = mapped_column(String(40), index=True)  # Kitchen | Wardrobe | Living
+    category: Mapped[str] = mapped_column(String(40), index=True)  # Kitchen | Wardrobe | Living | Bedroom | Flooring | Outdoor
     style: Mapped[str] = mapped_column(String(40), index=True)  # Modern | Classic | Minimal
     subcategory: Mapped[str] = mapped_column(String(80), default="", index=True)
     pricing_mode: Mapped[str] = mapped_column(String(20), default="per_sqm", index=True)
     description: Mapped[str] = mapped_column(Text)
     search_text: Mapped[str] = mapped_column(Text, default="")
+    source_url: Mapped[str] = mapped_column(String(300), default="")
     image_url: Mapped[str] = mapped_column(String(300))
     gallery_images_json: Mapped[list[str] | None] = mapped_column(JSON, nullable=True, default=list)
 
@@ -55,7 +56,7 @@ class Lead(Base):
     customer_name: Mapped[str | None] = mapped_column(String(120), nullable=True)
     phone: Mapped[str | None] = mapped_column(String(40), nullable=True)
     city: Mapped[str | None] = mapped_column(String(60), nullable=True)
-    space_type: Mapped[str | None] = mapped_column(String(40), nullable=True)  # Kitchen | Wardrobe | Living
+    space_type: Mapped[str | None] = mapped_column(String(40), nullable=True)  # Kitchen | Wardrobe | Living | Bedroom | Flooring | Outdoor
     area_sqm: Mapped[float | None] = mapped_column(Float, nullable=True)
     preferred_style: Mapped[str | None] = mapped_column(String(40), nullable=True)  # Modern | Classic | Minimal
     estimated_budget: Mapped[int | None] = mapped_column(Integer, nullable=True)  # USD midpoint

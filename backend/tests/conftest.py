@@ -19,6 +19,8 @@ os.environ["LLM_PROVIDER"] = "openai"
 os.environ["LLM_API_KEY"] = ""
 os.environ["LLM_BASE_URL"] = ""
 os.environ["LLM_ANALYZER_MODEL"] = ""
+os.environ["STT_API_KEY"] = ""
+os.environ["STT_BASE_URL"] = ""
 os.environ["ADMIN_API_KEY"] = ""
 os.environ["ADMIN_WEBHOOK_URL"] = ""
 # Pin known test-only admin credentials so offline tests stay isolated from

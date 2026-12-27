@@ -7,12 +7,55 @@ from sqlalchemy.orm import Session
 
 from .models import CatalogItem
 
-PER_UNIT_SUBCATEGORIES = frozenset({"tables", "chairs", "benches", "sideboards"})
+PER_UNIT_SUBCATEGORIES = frozenset(
+    {
+        "tables",
+        "chairs",
+        "benches",
+        "sideboards",
+        "sofas",
+        "armchairs",
+        "armchairs, pouffes & benches",
+        "poufs",
+        "stools",
+        "coffee tables",
+        "coffee tables & consoles",
+        "consoles",
+        "complements",
+        "decorative cushions",
+        "lighting",
+        "mirrors",
+        "home decoration",
+        "vases",
+        "decorative pictures",
+        "rugs",
+        "furnishings",
+        "living furniture",
+        "home fragrances",
+        "beds",
+        "night sets",
+        "night tables",
+        "bedroom furniture",
+        "bed accessories",
+        "outdoor sofas",
+        "outdoor tables",
+        "outdoor chairs",
+        "outdoor armchairs",
+        "outdoor coffee tables",
+        "sun loungers",
+        "outdoor furniture",
+        "veranda & b&b furniture",
+        "parure",
+    }
+)
 VALID_PRICING_MODES = frozenset({"per_sqm", "per_unit"})
 DEFAULT_SUBCATEGORY_BY_CATEGORY = {
     "Kitchen": "Kitchens",
     "Wardrobe": "Wardrobes",
     "Living": "Living",
+    "Bedroom": "Bedroom",
+    "Flooring": "Flooring",
+    "Outdoor": "Outdoor",
 }
 
 

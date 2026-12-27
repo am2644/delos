@@ -81,6 +81,7 @@ def rate_limit_dependency(scope: str):
 
 chat_rate_limit = rate_limit_dependency("chat")
 estimate_rate_limit = rate_limit_dependency("estimate")
+voice_rate_limit = rate_limit_dependency("voice")
 
 
 # ---------------------------------------------------------------------------

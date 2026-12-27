@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { ChevronLeft, ChevronRight, Images, X } from 'lucide-react'
+import { ArrowUpRight, ChevronLeft, ChevronRight, Images, X } from 'lucide-react'
 import { useI18n } from '../../i18n/I18nContext'
 import { spaceLabel, styleLabel } from '../../lib/labels'
 import type { CatalogItem } from '../../lib/types'
-import { assetUrl } from '../../lib/url'
+import { assetUrl, officialSiteUrl } from '../../lib/url'
 
 export default function CatalogCard({ item }: { item: CatalogItem }) {
   const { t, dir } = useI18n()
@@ -65,6 +65,8 @@ export default function CatalogCard({ item }: { item: CatalogItem }) {
   }
 
   const activeImage = images[activeIndex] ?? assetUrl(item.image_url)
+  const officialUrl = officialSiteUrl(item)
+  const officialLabel = t('viewOnOfficialSite').replace('{brand}', item.brand)
 
   return (
     <>
@@ -122,6 +124,17 @@ export default function CatalogCard({ item }: { item: CatalogItem }) {
               <span className="font-medium">{t('priceOnRequest')}</span>
               <span className="text-delos-muted">{t('tailoredQuote')}</span>
             </div>
+            {officialUrl && (
+              <a
+                href={officialUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-2 inline-flex items-center gap-1 text-[9.5px] font-semibold uppercase tracking-[0.14em] text-delos-gold transition-colors duration-300 hover:text-delos-dark focus-visible:ring-2 focus-visible:ring-delos-gold/60 focus-visible:outline-none"
+              >
+                {officialLabel}
+                <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+              </a>
+            )}
           </div>
         </div>
       </article>

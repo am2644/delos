@@ -69,9 +69,11 @@ POST /api/chat
   online, so `CatalogItem` stores no price columns. `calculate_price_estimate` and
   `POST /api/estimate` return structured `quote_required` guidance (every piece is
   quoted individually after a site survey and 3D design session); no `estimate_card` is
-  ever emitted. Standalone furniture (`per_unit`: tables, chairs, benches, sideboards)
-  is quoted by dimensions, finish and quantity — never m²; for architectural spaces
-  (`per_sqm`) approximate area is helpful context for the showroom team.
+  ever emitted. Standalone furniture (`per_unit`: tables, chairs, benches, sideboards,
+  sofas, armchairs, beds, night sets, mirrors, lighting, decorations) is quoted by
+  dimensions, finish and quantity — never m²; for architectural spaces (`per_sqm`:
+  kitchens, wardrobes, flooring, walk-in closets, compositions) approximate area is
+  helpful context for the showroom team.
 - **Multi-image gallery lightbox:** `CatalogCard` shows an image-count pill (`1 / 5`) and
   opens an RTL-safe espresso/gold lightbox with prev/next controls, thumbnails, keyboard
   arrows, Escape/backdrop close and up to 5 WebP images per model.
@@ -89,13 +91,20 @@ POST /api/chat
 .
 ├── DESIGN_SYSTEM.md                 # Brand tokens & design rules (from the live Delos site)
 ├── README.md
-├── catalog/                         # Scraped Cucine LUBE catalogue (201 models, 2,188 WebP)
-│   ├── manifest.json                # Scrape category tree + counts
-│   ├── catalog_items.jsonl          # Enriched DB-ready rows (subcategory, pricing_mode, search_text, gallery_images)
+├── catalog/                         # Scraped brand catalogues → catalog_items.jsonl (all brands)
+│   ├── manifest.json                # LUBE scrape category tree + counts
+│   ├── catalog_items.jsonl          # Merged DB-ready rows (subcategory, pricing_mode, search_text, gallery_images)
 │   ├── errors.log
-│   └── cucine-lube/<category>/<subcategory>/<model>/{metadata.json, description.md, images/*.webp}
+│   ├── cucine-lube/<category>/<subcategory>/<model>/{metadata.json, description.md, images/*.webp}
+│   ├── frigerio/                    # Frigerio (frigerio.com)
+│   ├── vittoria-frigerio/           # Vittoria Frigerio (vittoriafrigerio.it)
+│   ├── cantori/                     # CANTORI (cantori.it)
+│   ├── skema/                       # SKEMA (skema.eu)
+│   ├── creo/                        # CREO Kitchens (creokitchens.it)
+│   └── faer/                        # FAER Ambienti (faer.it)
 ├── scripts/
 │   ├── scrape_cucine_lube.py        # Polite, resumable Cucine LUBE scraper → catalog/
+│   ├── scrape_brands.py             # Polite, resumable partner-brand scraper → catalog/<brand>/
 │   └── ingest_catalog.py            # DB upsert + frontend WebP assets + catalog_fts rebuild
 ├── backend/                         # FastAPI + SQLAlchemy (SQLite) + Pydantic v2
 │   ├── requirements.txt
@@ -181,11 +190,15 @@ uvicorn app.main:app --reload --port 8000
   catalog pieces, and the SQLite FTS5 `catalog_fts` index is ensured/auto-synced from
   `CatalogItem` (no external vector store).
 
-- **Load the full scraped Cucine LUBE catalogue** (201 scraped models → 213 catalog rows).
+- **Load the full scraped brand catalogues** (857 scraped models → 866 catalog rows:
+  LUBE 203 · CANTORI 284 · Vittoria Frigerio 144 · Frigerio 132 · FAER Ambienti 52 ·
+  SKEMA 35 · CREO 16; categories: Kitchen, Wardrobe, Living, Bedroom, Flooring, Outdoor).
   Run from the project root (using the backend virtualenv):
 
   ```bash
-  backend/.venv/bin/python scripts/scrape_cucine_lube.py   # optional refresh (resumable; --force)
+  backend/.venv/bin/python scripts/scrape_cucine_lube.py   # LUBE catalogue (201 models; resumable)
+  backend/.venv/bin/python scripts/scrape_brands.py        # Frigerio · Vittoria Frigerio · CANTORI · SKEMA · CREO · FAER
+  backend/.venv/bin/python scripts/scrape_brands.py --merge-only  # re-merge catalog/<brand>/catalog_items.jsonl
   backend/.venv/bin/python scripts/ingest_catalog.py       # gallery assets + DB upsert + catalog_fts rebuild
   ```
 
@@ -236,6 +249,11 @@ variables override `backend/.env` / project-root `.env`.
 | `LLM_ANALYZER_MODEL` | – | Optional faster/cheaper lead-analysis model |
 | `LLM_API_KEY` | – | Provider API key |
 | `LLM_TEMPERATURE` | `0.4` | Sampling temperature |
+| `STT_BASE_URL` | `https://api.openai.com/v1` | OpenAI-compatible gateway for voice transcription (`/audio/transcriptions`) |
+| `STT_API_KEY` | – | Speech-to-text API key; blank disables voice input |
+| `STT_MODEL` | `gpt-4o-mini-transcribe` | Speech-to-text model |
+| `STT_TIMEOUT_SECONDS` | `60` | Upstream transcription timeout |
+| `STT_MAX_AUDIO_BYTES` | `10485760` | Maximum voice upload size (10 MB) |
 | `RAG_TOP_K` | `3` | Default number of FTS5 retrieval results |
 | `ADMIN_API_KEY` | – | When set, all admin/CRM endpoints require matching `X-Admin-Key` |
 | `ADMIN_WEBHOOK_URL` | – | Optional webhook: Telegram Bot API, Slack, Discord, or n8n |
@@ -243,7 +261,7 @@ variables override `backend/.env` / project-root `.env`.
 | `WEBHOOK_TIMEOUT_SECONDS` | `3.0` | Webhook timeout (failures never break chat) |
 | `MAX_TOOL_ITERATIONS` | `4` | Tool-call loop cap per turn |
 | `HISTORY_MESSAGES_LIMIT` | `12` | Recent messages loaded as conversation context |
-| `RATE_LIMIT_PER_MINUTE` | `60` | Per-IP in-memory rate limit for `/api/chat` & `/api/estimate` |
+| `RATE_LIMIT_PER_MINUTE` | `60` | Per-IP in-memory rate limit for `/api/chat`, `/api/estimate` & voice transcription |
 
 ---
 
@@ -403,12 +421,16 @@ npm run build       # tsc --noEmit && vite build
 ## Notes
 
 - All brand facts, showroom data, model names and imagery were sourced from the
-  official Delos International website (`delos-international.net`) for this demo.
-- No prices are stored, scraped or fabricated: Cucine LUBE does not publish list prices.
+  official Delos International website (`delos-international.net`) and the official
+  brand sites (`cucinelube.it`, `frigerio.com`, `vittoriafrigerio.it`, `cantori.it`,
+  `skema.eu`, `creokitchens.it`, `faer.it`) for this demo.
+- No prices are stored, scraped or fabricated: the brands do not publish list prices.
   Every piece is quoted individually after a site survey and 3D design session;
   standalone furniture (`per_unit`) quotes depend on dimensions, finish and quantity.
-- The scraped Cucine LUBE catalogue (`catalog/`) is ingested via `scripts/ingest_catalog.py`;
-  `CatalogItem` is the single source of truth and `catalog_fts` mirrors it 1:1 (213 rows,
+- The scraped catalogues (`catalog/`) are ingested via `scripts/ingest_catalog.py`;
+  `CatalogItem` is the single source of truth and `catalog_fts` mirrors it 1:1 (866 rows,
   zero duplicates).
+- Product categories now cover Kitchen, Wardrobe, Living, Bedroom, Flooring and Outdoor
+  (styles: Modern, Classic, Minimal).
 - The backend `MockAgentService` also computes heuristic intent/score/labels so the CRM
   has meaningful data even when running completely offline.

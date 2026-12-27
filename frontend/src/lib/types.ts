@@ -11,8 +11,17 @@ export interface CatalogItem {
   subcategory?: string
   pricing_mode?: 'per_sqm' | 'per_unit' | string
   description: string
+  source_url?: string
   image_url: string
   gallery_images?: string[]
+}
+
+export interface CatalogFilters {
+  brand?: string
+  category?: string
+  style?: string
+  subcategory?: string
+  q?: string
 }
 
 export interface Showroom {

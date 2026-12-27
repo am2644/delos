@@ -24,6 +24,7 @@ class CatalogItemOut(BaseModel):
     subcategory: str = ""
     pricing_mode: str = "per_sqm"
     description: str
+    source_url: str = ""
     image_url: str
     gallery_images: list[str] = Field(default_factory=list)
 
@@ -243,6 +244,12 @@ class ChatMessageOut(BaseModel):
 class ChatHistoryOut(BaseModel):
     session_id: str
     messages: list[ChatMessageOut]
+
+
+# ---------- Voice / speech-to-text API ----------
+
+class TranscribeResponse(BaseModel):
+    text: str
 
 
 # ---------- Estimate / quote API ----------

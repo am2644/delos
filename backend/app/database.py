@@ -20,6 +20,7 @@ _CATALOG_ITEM_COLUMN_MIGRATIONS = {
     "subcategory": "VARCHAR(80) NOT NULL DEFAULT ''",
     "pricing_mode": "VARCHAR(20) NOT NULL DEFAULT 'per_sqm'",
     "search_text": "TEXT NOT NULL DEFAULT ''",
+    "source_url": "VARCHAR(300) NOT NULL DEFAULT ''",
     "gallery_images_json": "JSON",
 }
 

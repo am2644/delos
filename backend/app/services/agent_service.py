@@ -41,6 +41,7 @@ from ..schemas import (
     ShowroomOut,
 )
 from ..agent.guardrails import check_message_guardrail, session_limit_reached_message
+from ..agent.lead_capture import detect_buying_signals, has_contact_decline
 from .estimate_service import is_per_unit
 from .reply_style import get_arabic_reply_style
 
@@ -99,6 +100,9 @@ SPACE_LABELS: dict[str, dict[str, str]] = {
     "Kitchen": {"en": "kitchen", "ar": "مطبخ", "ku": "چێشتخانە"},
     "Wardrobe": {"en": "wardrobe", "ar": "خزائن", "ku": "جلوبەرگ"},
     "Living": {"en": "living room", "ar": "صالة", "ku": "دیوانخانە"},
+    "Bedroom": {"en": "bedroom", "ar": "غرفة نوم", "ku": "ژووری نووستن"},
+    "Flooring": {"en": "flooring", "ar": "أرضيات", "ku": "زەوی"},
+    "Outdoor": {"en": "outdoor", "ar": "خارجي", "ku": "دەرەوە"},
 }
 
 STYLE_LABELS: dict[str, dict[str, str]] = {
@@ -121,6 +125,7 @@ HERITAGE_KEYS = {
     "Frigerio": "heritage_frigerio",
     "Vittoria Frigerio": "heritage_vittoria",
     "CANTORI": "heritage_cantori",
+    "SKEMA": "heritage_skema",
 }
 
 FEATURED_BONUS = {"Brera": 0.5, "Maxima": 0.45, "Dao Soft": 0.4, "George": 0.35}
@@ -166,6 +171,16 @@ STRINGS: dict[str, dict[str, str]] = {
         "ar": "{heritage} هذي {n} قطع ترشحها مصممينا إلك:",
         "ku": "{heritage} ئەمە {n} پارچە کە بۆت هەڵدەبژێرن:",
     },
+    "catalog_ask_style": {
+        "en": "Which style do you prefer: Modern, Classic, or Minimal?",
+        "ar": "أي ستايل تفضل: مودرن، كلاسيك لو مينيمال؟",
+        "ku": "کام شێواز پێت خۆشە: مۆدێرن، کلاسیک یان مینیمال؟",
+    },
+    "catalog_ask_style_kitchen": {
+        "en": "Our kitchens come in Modern, Classic, and Borgo Antico styles. Which style do you prefer?",
+        "ar": "عدنا مطابخ بستايلات مودرن، كلاسيك وبورغو أنتيكو. أي ستايل تفضل؟",
+        "ku": "چێشتخانەکانمان بە شێوازی مۆدێرن، کلاسیک و بورگۆ ئانتیکۆ هەیە. کام شێواز پێت خۆشە؟",
+    },
     "heritage_lube": {
         "en": "LUBE has crafted kitchens in Treia, Italy since 1967.",
         "ar": "لوبي تصنع المطابخ في تريا الإيطالية منذ 1967.",
@@ -195,6 +210,11 @@ STRINGS: dict[str, dict[str, str]] = {
         "en": "CANTORI pieces are handcrafted as works of art in Camerano since 1976.",
         "ar": "قطع كانتوري تُصنع كأعمال فنية في كاميرانو منذ 1976.",
         "ku": "پارچەکانی CANTORI وەک کاری هونەری لە کامێرانۆ لە ساڵی 1976ـەوە دروست دەکرێن.",
+    },
+    "heritage_skema": {
+        "en": "SKEMA has crafted premium Italian flooring and surfaces since 1992.",
+        "ar": "سكيما تصنع أرضيات وأسطح إيطالية فاخرة منذ 1992.",
+        "ku": "SKEMA لە ساڵی 1992ـەوە زەوی و ڕووی ئیتاڵی پریمیۆم دروست دەکات.",
     },
     "quote_required": {
         "en": "Delos does not publish list prices online — {brand} {name} ({category}, {style}) is quoted individually after a site survey and 3D design session. Our showroom team can prepare a tailored, no-obligation quote for you.",
@@ -235,6 +255,16 @@ STRINGS: dict[str, dict[str, str]] = {
         "en": " One more thing — which city are you in, so we direct you to the nearest showroom?",
         "ar": " وبس سؤال — بأي مدينة انت حتى نوجهك لأقرب معرض؟",
         "ku": " تەنها پرسیارێک — لە کام شار بیت تا ڕێنماییت بۆ نزیکترین پێشانگا بکەین؟",
+    },
+    "contact_ask": {
+        "en": "If you'd like a tailored quote and 3D design for your project, share your name and WhatsApp number and our showroom team will follow up with you.",
+        "ar": "إذا تحب نجهزلك عرض سعر وتصميم 3D لمشروعك، اكتب اسمك ورقم الواتساب وفريق المعرض يتواصل وياك.",
+        "ku": "ئەگەر دەتەوێت نرخێکی تایبەت و دیزاینی 3D بۆ پڕۆژەکەت ئامادە بکەین، ناوت و ژمارەی واتساپ بنووسە تا تیمی پێشانگامان پەیوەندیت پێوە بکات.",
+    },
+    "contact_ask_name": {
+        "en": "What name should our showroom team use when they follow up with you?",
+        "ar": "شنو الاسم اللي نستخدمه لما يتواصل وياك فريق المعرض؟",
+        "ku": "چ ناوێک بەکاربێنین کاتێک تیمی پێشانگا پەیوەندیت پێوە دەکات؟",
     },
 }
 
@@ -286,6 +316,9 @@ CATEGORY_KEYWORDS: dict[str, list[str]] = {
     "Kitchen": ["kitchen", "kitchens", "مطبخ", "المطبخ", "مطابخ", "چێشتخانە", "چێشتخانەکان", "چێشتخانەکانی"],
     "Wardrobe": ["wardrobe", "wardrobes", "closet", "closets", "dressing room", "dressing rooms", "walk-in", "خزانة", "الخزانة", "خزائن", "ملابس", "جلوبەرگ", "جلوبەرگەکان"],
     "Living": ["living room", "living rooms", "living", "lounge", "sofa", "sofas", "صالة", "الصالة", "معيشة", "صالات", "مجلس", "ديوانخانة", "دیوانخانە", "دانیشتن", "قەنەفە"],
+    "Bedroom": ["bedroom", "bedrooms", "bed", "beds", "night set", "night sets", "غرفة نوم", "غرف نوم", "سرير", "ژووری نووستن", "ژووری خەو"],
+    "Flooring": ["flooring", "floor", "floors", "parquet", "أرضيات", "ارضيات", "پارکت", "زەوی"],
+    "Outdoor": ["outdoor", "outdoors", "veranda", "terrace", "خارجي", "خارجية", "دەرەوە"],
 }
 
 BRAND_KEYWORDS: dict[str, list[str]] = {
@@ -311,7 +344,8 @@ ESTIMATE_KEYWORDS = [
 ]
 CATALOG_KEYWORDS = [
     "explore", "show", "browse", "catalog", "catalogue", "collection", "collections",
-    "models", "model", "furniture", "kitchens", "wardrobes",
+    "models", "model", "furniture", "kitchens", "wardrobes", "sofas", "beds", "flooring",
+    "lighting", "mirrors", "tables", "chairs",
     "استكشف", "شوف", "كتالوج", "تشكيلة", "تشكيلات", "موديل", "موديلات", "أثاث", "اثاث",
     "ببینە", "نیشان بدە", "کۆلێکشن", "کۆلێکشنەکان", "مۆدێل", "کەلوپەل",
 ]
@@ -361,7 +395,7 @@ CITY_MENTION_KEYWORDS: dict[str, list[str]] = {
 
 INTEREST_KEYWORDS: dict[str, list[str]] = {
     "kitchen": ["kitchen", "kitchens", "مطبخ", "المطبخ", "مطابخ", "چێشتخانە", "چێشتخانەکان"],
-    "wardrobe": ["wardrobe", "wardrobes", "closet", "خزائن", "خزانة", "جلوبەرگ"],
+    "wardrobe": ["wardrobe", "wardrobes", "closet", "closets", "walk-in", "dressing room", "خزائن", "خزانة", "غرف الملابس", "الملابس", "ملابس", "جلوبەرگ", "جلوبەرگەکان"],
     "bookcase": ["bookcase", "bookcases", "bookshelf", "مكتبة", "المكتبة", "کتێبخانە", "کتابخانە"],
     "living_room": ["living room", "living", "lounge", "sofa", "صالة", "الصالة", "دیوانخانە"],
     "dining_table": ["dining table", "dining tables", "table", "tables", "طاولة", "طاولات"],
@@ -400,12 +434,20 @@ _KU_NAME_RE = re.compile(r"(?:ناومم|ناوم)\s+([؀-ۿ]+(?:\s+[؀-ۿ]+){0,
 _EN_NAME_STOP = {
     "looking", "interested", "searching", "planning", "trying", "here", "from", "a", "an", "the",
     "not", "just", "ready", "wondering", "want", "need", "would", "have", "can", "will", "am",
-    "is", "are", "my", "your", "sorry", "still",
+    "is", "are", "my", "your", "sorry", "still", "at", "on", "to", "by", "via", "please",
+    "number", "phone", "mobile", "whatsapp",
 }
 _NAME_STOP_ANY = {
     "from", "in", "and", "at", "with", "who", "for", "looking", "interested", "ready", "here",
     "من", "في", "و", "اريد", "أريد", "ابي", "أبي", "محتاج", "ابحث", "أبحث", "عن", "هنا", "اللي",
     "لە", "بۆ", "دەمەوێت", "دەمەوێ", "ئێمە", "لای",
+}
+# Short acknowledgements that must never be mistaken for a customer name.
+_NAME_REPLY_STOP = {
+    "ok", "okay", "yes", "no", "sure", "fine", "later", "maybe", "skip", "cancel",
+    "nothing", "none", "nah", "yep", "nope", "dont", "don't",
+    "نعم", "لا", "حسنا", "حسناً", "طيب", "اوكي", "أوكي", "لاحقا", "لاحقاً", "بعدين", "مو",
+    "بەڵێ", "نەخێر", "باشە", "دوایی", "باسی",
 }
 
 
@@ -524,7 +566,10 @@ def _looks_like_name(raw: str) -> bool:
     text = raw.strip()
     if not text or len(text) > 40 or re.search(r"\d", text):
         return False
-    if not (1 <= len(text.split()) <= 4):
+    words = text.split()
+    if not (1 <= len(words) <= 4):
+        return False
+    if len(words) == 1 and words[0].strip(".,!?؟،").lower() in _NAME_REPLY_STOP:
         return False
     if len(re.findall(r"[^\W\d_]", text)) < 2:
         return False
@@ -624,8 +669,10 @@ class MockAgentService(BaseAgentService):
             area = _extract_area(text_wo_phone, allow_bare=True)
 
         name = _extract_name(raw)
-        if name is None and awaiting == "name" and _looks_like_name(raw):
-            name = _clean_name(raw)
+        if name is None and awaiting == "name":
+            candidate = text_wo_phone.strip()
+            if candidate and _looks_like_name(candidate):
+                name = _clean_name(candidate)
 
         # ---- persist extracted entities onto the session lead ----
         cities_mentioned = _detect_all(text, CITY_MENTION_KEYWORDS)
@@ -669,8 +716,7 @@ class MockAgentService(BaseAgentService):
         elif lead_intent:
             reply, cards, awaiting_next = self._handle_lead(lead)
         elif catalog_intent:
-            reply, cards = self._handle_catalog(lead, brand, category, style)
-            awaiting_next = None
+            reply, cards, awaiting_next = self._handle_catalog(lead, brand, category, style)
         elif showroom_intent:
             reply, cards, awaiting_next = self._handle_showroom(lead, city)
         elif intents["thanks"]:
@@ -683,6 +729,42 @@ class MockAgentService(BaseAgentService):
             reply = _tr(self.lang, "help")
         else:
             reply = _tr(self.lang, "fallback")
+
+        # ---- serious buyer detection: proactively ask for contact info ----
+        if has_contact_decline(raw) or awaiting == "contact_declined":
+            if not awaiting_next:
+                awaiting_next = "contact_declined"
+        else:
+            effective_name = (lead.customer_name if lead else None) or name
+            effective_phone = (lead.phone if lead else None) or phone
+            eff_category = category or (lead.space_type if lead else None)
+            eff_style = style or (lead.preferred_style if lead else None)
+            configured_project = (
+                eff_category in ("Kitchen", "Wardrobe", "Flooring") and bool(eff_style)
+            )
+            serious = (
+                bool(detect_buying_signals(raw))
+                or estimate_intent
+                or area is not None
+                or bool(lead and lead.area_sqm)
+                or configured_project
+                or (bool(brand) and bool(eff_category) and bool(eff_style))
+            )
+            if (
+                serious
+                and not lead_intent
+                and not awaiting_next
+                and awaiting != "name"
+                and (not effective_name or not effective_phone)
+            ):
+                if not effective_name and not effective_phone:
+                    reply = f"{reply} {_tr(self.lang, 'contact_ask')}"
+                    awaiting_next = "name"
+                elif not effective_phone:
+                    reply = f"{reply} {_tr(self.lang, 'lead_ask_phone', name=effective_name)}"
+                else:
+                    reply = f"{reply} {_tr(self.lang, 'contact_ask_name')}"
+                    awaiting_next = "name"
 
         # A city mentioned alongside a catalog reply also deserves its showroom card.
         if city is not None and not showroom_intent and not any(
@@ -756,6 +838,14 @@ class MockAgentService(BaseAgentService):
         eff_category = category or (lead.space_type if lead else None)
         eff_style = style or (lead.preferred_style if lead else None)
 
+        if not eff_style:
+            key = (
+                "catalog_ask_style_kitchen"
+                if eff_category == "Kitchen"
+                else "catalog_ask_style"
+            )
+            return _tr(lang, key), [], "style"
+
         items = self.catalog_repo.get_all()
 
         def filt(b, c, s):
@@ -775,7 +865,7 @@ class MockAgentService(BaseAgentService):
             or list(items)
         )
         if not candidates:
-            return _tr(lang, "fallback"), []
+            return _tr(lang, "fallback"), [], None
 
         def score(item: CatalogItem) -> float:
             value = FEATURED_BONUS.get(item.name, 0.0)
@@ -798,7 +888,7 @@ class MockAgentService(BaseAgentService):
             )
         else:
             reply = _tr(lang, "catalog_general", n=len(picks))
-        return reply, cards
+        return reply, cards, None
 
     def _handle_showroom(self, lead: Optional[Lead], city: Optional[str]):
         lang = self.lang

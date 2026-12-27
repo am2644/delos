@@ -41,8 +41,12 @@ FEATURED_ORDER = {"Brera": 0.5, "Maxima": 0.45, "Dao Soft": 0.4, "George": 0.35}
 
 SUBCATEGORY_HELP = (
     "Optional subcategory filter: Modern Kitchens, Classic Kitchens, Borgo Antico Kitchens, "
-    "Modern Living, Classic Living, Bookcases, Integrated Living, Partitions, Panelling, "
-    "Sideboards, Tables, Chairs, or Benches."
+    "Sofas, Armchairs, Chairs, Poufs, Stools, Benches, Coffee Tables, Consoles, Tables, "
+    "Sideboards, Bookcases, Complements, Decorative Cushions, Lighting, Mirrors, "
+    "Home Decoration, Rugs, Vases, Outdoor Furniture, Beds, Night Sets, Night Tables, "
+    "Bedroom Furniture, Wardrobes, Walk-in Closets, Compositions, Wooden Floors, "
+    "SPC Floors, Technical Flooring, Outdoor Floors, Raised Floors, "
+    "Wall and Ceiling Coverings, or Sound-Absorbing Coverings."
 )
 
 
@@ -102,15 +106,20 @@ class SearchCatalogArgs(BaseModel):
     )
     brand: Optional[str] = Field(
         default=None,
-        description="Optional brand filter: LUBE, CREO, FAER Ambienti, Frigerio, Vittoria Frigerio, CANTORI.",
+        description="Optional brand filter: LUBE, CREO, FAER Ambienti, Frigerio, Vittoria Frigerio, CANTORI, SKEMA.",
     )
     category: Optional[str] = Field(
         default=None,
-        description="Optional category filter: Kitchen, Wardrobe, or Living.",
+        description="Optional category filter: Kitchen, Wardrobe, Living, Bedroom, Flooring, or Outdoor.",
     )
     style: Optional[str] = Field(
         default=None,
-        description="Optional style filter: Modern, Classic, or Minimal.",
+        description=(
+            "Optional style filter: Modern, Classic, or Minimal. Only set it when the "
+            "customer stated a style (or the lead profile already has one); when the "
+            "customer has not chosen a style yet, ask them which style they prefer "
+            "instead of assuming Modern."
+        ),
     )
     subcategory: Optional[str] = Field(
         default=None,
@@ -125,8 +134,9 @@ class EstimateArgs(BaseModel):
         le=5000,
         description=(
             "Optional approximate space area in square meters (m²) — helpful context for "
-            "kitchens, wardrobes and architectural living systems; never ask for m² for "
-            "standalone furniture (tables, chairs, benches, sideboards)."
+            "kitchens, wardrobes, flooring and architectural systems; never ask for m² for "
+            "standalone furniture (tables, chairs, benches, sideboards, sofas, armchairs, "
+            "beds, night sets, mirrors, lighting, decorations)."
         ),
     )
     catalog_item_id: Optional[int] = Field(
@@ -186,14 +196,17 @@ async def search_catalog_rag(
     before calling this tool, regardless of whether the customer writes in
     English, Iraqi Arabic, or Sorani Kurdish. Keep brand and model names exactly
     as written (LUBE, CREO, FAER Ambienti, Frigerio, Vittoria Frigerio, CANTORI,
-    Brera, Maxima, Dao Soft, George) and translate the descriptive words
+    SKEMA, Brera, Maxima, Dao Soft, George) and translate the descriptive words
     (e.g. "مطبخ مودرن" -> "modern kitchen", "چێشتخانە" -> "kitchen").
     Use short English keyword queries like "modern handleless kitchen with oak".
 
     Optionally pass canonical English metadata filters (brand / category / style /
-    subcategory) to narrow the results. Returns concise item summaries; matching
-    catalog cards are automatically attached to the UI response for this turn
-    (strictly deduplicated by catalog item id).
+    subcategory) to narrow the results. If the customer only names a category or
+    brand without a style, ask which style they prefer (Modern, Classic, Minimal;
+    kitchens also Borgo Antico) before calling this tool — never default to
+    Modern. Returns concise item summaries; matching catalog cards are
+    automatically attached to the UI response for this turn (strictly
+    deduplicated by catalog item id).
     """
     cfg = _configurable(config)
     retriever: BaseCatalogRetriever = cfg["retriever"]
@@ -267,11 +280,13 @@ async def calculate_price_estimate(
     survey and 3D design session) plus the matching catalog_card — no
     estimate_card is emitted.
 
-    Standalone furniture (tables, chairs, benches, sideboards) is quoted per
-    unit: never ask the customer for m²; its quote depends on dimensions, finish
-    and quantity. For kitchens, wardrobes and architectural living systems
-    (bookcases, integrated living, partitions, panelling), sharing the
-    approximate area in m² helps the showroom team prepare the quote.
+    Standalone furniture (tables, chairs, benches, sideboards, sofas, armchairs,
+    beds, night sets, mirrors, lighting, decorations) is quoted per unit: never
+    ask the customer for m²; its quote depends on dimensions, finish and
+    quantity. For kitchens, wardrobes, flooring and architectural systems
+    (bookcases, integrated living, partitions, panelling, walk-in closets,
+    compositions), sharing the approximate area in m² helps the showroom team
+    prepare the quote.
     """
     cfg = _configurable(config)
     catalog_repo: ReadOnlyCatalogRepo = cfg["catalog_repo"]

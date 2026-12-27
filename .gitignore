@@ -17,3 +17,7 @@ frontend/.env.local
 *.log
 .pytest_cache/
 .claude/
+
+# Keep locally added catalog content and product images out of Git.
+catalog/
+frontend/public/images/catalog/

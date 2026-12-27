@@ -38,6 +38,23 @@ class Settings(BaseSettings):
     llm_api_key: Optional[str] = None
     llm_temperature: float = 0.4
 
+    # ---- Speech-to-text (voice input, OpenAI-compatible /audio/transcriptions) ----
+    stt_base_url: str = "https://api.openai.com/v1"
+    stt_api_key: Optional[str] = None
+    stt_model: str = "gpt-4o-mini-transcribe"
+    stt_timeout_seconds: float = 60.0
+    stt_max_audio_bytes: int = 10 * 1024 * 1024
+
+    # ---- Future phone channel (independent of web chat) ----
+    gemini_api_key: str = ""
+    gemini_live_model: str = "gemini-2.5-flash-native-audio-preview-12-2025"
+    sip_domain: str = "voice.navaphone.com"
+    sip_username: str = ""
+    sip_password: str = ""
+    sip_port: int = 5060
+    sip_transport: str = "udp"
+    voice_internal_api_key: str = ""
+
     # ---- Catalog retrieval (SQLite FTS5) ----
     rag_top_k: int = 3
 
@@ -72,6 +89,10 @@ class Settings(BaseSettings):
     @property
     def analyzer_model_name(self) -> str:
         return self.llm_analyzer_model or self.llm_model
+
+    @property
+    def stt_configured(self) -> bool:
+        return bool(self.stt_api_key and self.stt_base_url)
 
     @property
     def using_default_admin_credentials(self) -> bool:

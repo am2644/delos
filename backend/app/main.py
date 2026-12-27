@@ -14,9 +14,11 @@ from .routers import (
     chat,
     estimate,
     leads,
+    internal_catalog,
     notifications,
     settings as settings_router,
     showrooms,
+    voice,
 )
 from .seed import seed_database
 
@@ -73,6 +75,8 @@ app.add_middleware(
 )
 
 app.include_router(chat.router, prefix="/api")
+app.include_router(voice.router, prefix="/api")
+app.include_router(internal_catalog.router, prefix="/api")
 app.include_router(catalog.router, prefix="/api")
 app.include_router(showrooms.router, prefix="/api")
 app.include_router(estimate.router, prefix="/api")

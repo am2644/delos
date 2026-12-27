@@ -86,12 +86,12 @@ class LeadAnalysisSchema(BaseModel):
         description=(
             "Every product interest mentioned, normalized lowercase snake_case, e.g. "
             "['kitchen', 'bookcase', 'wardrobe', 'living_room', 'dining_table', "
-            "'chairs', 'flooring', 'full_home']."
+            "'chairs', 'flooring', 'bedroom', 'sofa', 'bed', 'outdoor', 'full_home']."
         ),
     )
     space_type: Optional[str] = Field(
         default=None,
-        description="One of: Kitchen, Wardrobe, Living.",
+        description="One of: Kitchen, Wardrobe, Living, Bedroom, Flooring, Outdoor.",
     )
     area_sqm: Optional[float] = Field(
         default=None,

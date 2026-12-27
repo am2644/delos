@@ -1,15 +1,24 @@
 import { useEffect } from 'react'
 import { Sparkles } from 'lucide-react'
 import { useI18n } from '../i18n/I18nContext'
+import type { CatalogFilters } from '../lib/types'
 import ConciergeChat from './ConciergeChat'
 
 interface ConciergeWidgetProps {
   open: boolean
   onOpen: () => void
   onClose: () => void
+  onOpenCatalog?: (filters?: CatalogFilters) => void
+  catalogOpen?: boolean
 }
 
-export default function ConciergeWidget({ open, onOpen, onClose }: ConciergeWidgetProps) {
+export default function ConciergeWidget({
+  open,
+  onOpen,
+  onClose,
+  onOpenCatalog,
+  catalogOpen,
+}: ConciergeWidgetProps) {
   const { t } = useI18n()
 
   useEffect(() => {
@@ -42,7 +51,11 @@ export default function ConciergeWidget({ open, onOpen, onClose }: ConciergeWidg
       {open && (
         <div className="fixed inset-0 z-50 sm:inset-auto sm:end-5 sm:bottom-5">
           <div className="concierge-panel flex h-full w-full flex-col overflow-hidden bg-delos-cream sm:h-[min(780px,calc(100vh-5rem))] sm:w-[500px] sm:rounded-3xl sm:border sm:border-delos-gold/30 sm:shadow-[0_36px_90px_-30px_rgba(44,34,32,0.6)] sm:ring-1 sm:ring-delos-dark/5">
-            <ConciergeChat onClose={onClose} />
+            <ConciergeChat
+              onClose={onClose}
+              onOpenCatalog={onOpenCatalog}
+              catalogOpen={catalogOpen}
+            />
           </div>
         </div>
       )}
