@@ -25,7 +25,9 @@ TOOLS = [{'functionDeclarations': [
      'parameters': {'type': 'OBJECT', 'properties': {'query': STRING, 'lang': LANG}, 'required': ['query']}},
     {'name': 'save_customer_lead_for_voice', 'description': 'Save details only after the caller agrees to follow-up.',
      'parameters': {'type': 'OBJECT', 'properties': {'name': STRING, 'phone': STRING, 'interest': STRING,
-       'preferred_style': STRING, 'city': STRING, 'lang': LANG}, 'required': ['name', 'phone']}}
+       'preferred_style': STRING, 'city': STRING, 'lang': LANG}, 'required': ['name', 'phone']}},
+    {'name': 'end_call', 'description': 'End the call after a short spoken farewell.',
+     'parameters': {'type': 'OBJECT', 'properties': {'reason': STRING}}}
 ]}]
 
 
@@ -87,6 +89,8 @@ class RtpEndpoint(asyncio.DatagramProtocol):
                 log.warning('RTP source does not match SDP address; packet ignored')
             return
         payload = parse_rtp(data, self.call.codec)
+        if payload:
+            self.call.last_rtp = time.monotonic()
         if payload and self.call.ws is not None:
             try:
                 self.call.incoming.put_nowait(self.call.converter.to_gemini(payload))
@@ -115,6 +119,11 @@ class Call:
         self.ended = False
         self.first_rtp_received = False
         self.first_rtp_sent = False
+        self.last_rtp = time.monotonic()
+        self.pending_hangup = False
+        self.farewell_complete = False
+        self.hangup_task = None
+        self.last_output = time.monotonic()
 
     def start(self):
         if not self.task and not self.ended:
@@ -128,6 +137,8 @@ class Call:
         self.ended = True
         if self.timeout_task:
             self.timeout_task.cancel()
+        if self.hangup_task and self.hangup_task is not asyncio.current_task():
+            self.hangup_task.cancel()
         self.transport.close()
         if self.task and self.task is not asyncio.current_task():
             self.task.cancel()
@@ -149,6 +160,7 @@ class Call:
                 continue
             payload = bytes(self.outgoing[:160]); del self.outgoing[:160]
             self.transport.sendto(make_rtp(payload, self.codec, self.sequence, self.timestamp, self.ssrc), self.remote_rtp)
+            self.last_output = time.monotonic()
             if not self.first_rtp_sent:
                 self.first_rtp_sent = True
                 log.info('First RTP sent call-id=%s destination=%s:%s payload-type=%s',
@@ -168,13 +180,46 @@ class Call:
                 args = call.get('args') or {}
                 if not isinstance(args, dict):
                     raise ValueError('Invalid tool arguments')
-                result = await invoke_tool(name, args, self.id)
+                if name == 'end_call':
+                    result = {'status': 'ending_call'}
+                    self.pending_hangup = True
+                else:
+                    result = await invoke_tool(name, args, self.id)
             except Exception:
                 log.exception('Voice tool failed')
                 result = {'error': 'Tool unavailable'}
             responses.append({'id': call.get('id', ''), 'name': name, 'response': result})
         if responses:
             await self.ws.send(json.dumps({'toolResponse': {'functionResponses': responses}}))
+        if self.pending_hangup and not self.hangup_task:
+            self.hangup_task = asyncio.create_task(self.drain_and_hangup())
+
+    async def drain_and_hangup(self):
+        deadline = time.monotonic() + 4
+        self.last_output = time.monotonic()
+        while time.monotonic() < deadline:
+            if self.outgoing and len(self.outgoing) < 160:
+                silence = 0xff if self.codec == 0 else 0xd5
+                self.outgoing.extend(bytes([silence]) * (160 - len(self.outgoing)))
+            if self.farewell_complete and not self.outgoing and time.monotonic() - self.last_output >= .5:
+                break
+            await asyncio.sleep(.02)
+        if not self.ended:
+            try:
+                self.bridge.end_dialog(self)
+            finally:
+                self.stop()
+
+    async def watch_inactivity(self):
+        while True:
+            await asyncio.sleep(1)
+            if time.monotonic() - self.last_rtp >= 20:
+                log.info('Call ended: RTP inactivity')
+                try:
+                    self.bridge.end_dialog(self)
+                finally:
+                    self.stop()
+                return
 
     async def receive(self):
         async for raw in self.ws:
@@ -190,6 +235,9 @@ class Call:
                     # Limit queued speech to 10 seconds rather than accumulating indefinitely.
                     if len(self.outgoing) + len(converted) <= 80000:
                         self.outgoing.extend(converted)
+                        self.last_output = time.monotonic()
+            if content.get('turnComplete') and getattr(self, 'pending_hangup', False):
+                self.farewell_complete = True
             if content.get('turnComplete') and len(self.outgoing) % 160:
                 silence = 0xff if self.codec == 0 else 0xd5
                 self.outgoing.extend(bytes([silence]) * (160 - len(self.outgoing) % 160))
@@ -213,7 +261,8 @@ class Call:
                 log.info('Gemini Live session ready')
                 await ws.send(json.dumps({'clientContent': {'turns': [{'role': 'user', 'parts': [
                     {'text': 'Greet the caller briefly in English and invite them to speak in English, Arabic, or Sorani Kurdish.'}]}], 'turnComplete': True}}))
-                workers = [asyncio.create_task(self.send_audio()), asyncio.create_task(self.play_audio())]
+                workers = [asyncio.create_task(self.send_audio()), asyncio.create_task(self.play_audio()),
+                           asyncio.create_task(self.watch_inactivity())]
                 await self.receive()
         except asyncio.CancelledError:
             raise
@@ -388,13 +437,30 @@ class SipBridge(asyncio.DatagramProtocol):
             call.stop()
 
     def end_dialog(self, call):
-        contact = call.invite.get('contact')
-        target = contact.split('<', 1)[1].split('>', 1)[0] if '<' in contact and '>' in contact else f'sip:{self.username}@{self.server}'
+        invite = call.invite
+        contact = invite.get('contact')
+        match = re.search(r'<\s*([^>]+)>', contact)
+        target = match.group(1).strip() if match else contact.split(',', 1)[0].strip().split(';', 1)[0]
+        if not target or target == '*':
+            target = invite.start.split()[1]
+        # For a UAS the route set retains the order of the INVITE's Record-Route.
+        routes = []
+        for value in invite.headers.get('record-route', []):
+            routes.extend(re.split(r',\s*(?=(?:[^"]*"[^"]*")*[^"]*$)', value))
+        if routes and not re.search(r'(?:^|[;?])lr(?:[;=>?]|$)', routes[0], re.I):
+            first = routes.pop(0).strip()
+            route_uri = re.search(r'<\s*([^>]+)>', first)
+            routes.append(f'<{target}>')
+            target = route_uri.group(1) if route_uri else first
         branch = 'z9hG4bK' + secrets.token_hex(8)
-        to = call.invite.get('to') + ';tag=' + call.tag
+        local = invite.get('to')
+        if not to_tag(local):
+            local += ';tag=' + call.tag
+        cseq = int(invite.get('cseq').split()[0]) + 1
+        route_headers = ''.join(f'Route: {route.strip()}\r\n' for route in routes)
         msg = (f'BYE {target} SIP/2.0\r\nVia: SIP/2.0/UDP {self.public_ip}:{self.port};branch={branch};rport\r\n'
-               f'Max-Forwards: 70\r\nFrom: {to}\r\nTo: {call.invite.get("from")}\r\nCall-ID: {call.invite.get("call-id")}\r\n'
-               f'CSeq: 1 BYE\r\nContent-Length: 0\r\n\r\n')
+               f'Max-Forwards: 70\r\n{route_headers}From: {local}\r\nTo: {invite.get("from")}\r\n'
+               f'Call-ID: {invite.get("call-id")}\r\nCSeq: {cseq} BYE\r\nContent-Length: 0\r\n\r\n')
         self.send_sip(msg.encode(), call.source)
 
     async def register_request(self, authorization=''):

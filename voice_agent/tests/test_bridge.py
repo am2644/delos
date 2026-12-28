@@ -74,7 +74,7 @@ async def test_lead_tool_reuses_call_id(monkeypatch):
 def test_live_setup_includes_expected_tools():
     setup = setup_message('gemini-live-1')['setup']
     assert setup['model'] == 'models/gemini-live-1'
-    assert {t['name'] for t in setup['tools'][0]['functionDeclarations']} == {'search_catalog_for_voice', 'save_customer_lead_for_voice'}
+    assert {t['name'] for t in setup['tools'][0]['functionDeclarations']} == {'search_catalog_for_voice', 'save_customer_lead_for_voice', 'end_call'}
 
 
 def test_caller_id_is_per_call_and_requires_confirmation():
@@ -168,3 +168,54 @@ def test_sip_logging_omits_authentication_and_uri_passwords(caplog):
         log_sip('sent', msg, ('127.0.0.1', 5060))
     assert 'secret' not in caplog.text
     assert 'call-1' in caplog.text
+
+
+def test_outbound_bye_dialog_and_routes(monkeypatch):
+    from types import SimpleNamespace
+    from voice_agent.bridge import SipBridge
+    bridge = object.__new__(SipBridge)
+    bridge.public_ip, bridge.port = '192.0.2.10', 5060
+    sent = []
+    bridge.send_sip = lambda packet, addr: sent.append((parse_sip(packet), addr))
+    invite = parse_sip(b'INVITE sip:service@example SIP/2.0\r\n'
+        b'From: <sip:caller@example>;tag=remote\r\nTo: <sip:service@example>\r\n'
+        b'Call-ID: abc\r\nCSeq: 42 INVITE\r\nContact: <sip:caller@192.0.2.20:5070>\r\n'
+        b'Record-Route: <sip:proxy1.example;lr>, <sip:proxy2.example;lr>\r\n\r\n')
+    call = SimpleNamespace(invite=invite, tag='local', source=('192.0.2.1', 5060))
+    bridge.end_dialog(call)
+    bye, destination = sent[0]
+    assert bye.start == 'BYE sip:caller@192.0.2.20:5070 SIP/2.0'
+    assert bye.get('from') == '<sip:service@example>;tag=local'
+    assert bye.get('to') == '<sip:caller@example>;tag=remote'
+    assert bye.get('call-id') == 'abc'
+    assert bye.get('cseq') == '43 BYE'
+    assert bye.headers['route'] == ['<sip:proxy1.example;lr>', '<sip:proxy2.example;lr>']
+    assert destination == call.source
+
+
+@pytest.mark.asyncio
+async def test_end_call_waits_for_audio_and_cleans_up():
+    from types import SimpleNamespace
+    from unittest.mock import Mock
+    invite = parse_sip(b'INVITE sip:b@example SIP/2.0\r\nFrom: <sip:a@example>;tag=a\r\n'
+                       b'To: <sip:b@example>\r\nCall-ID: test\r\nCSeq: 1 INVITE\r\n\r\n')
+    bridge = SimpleNamespace(calls={}, end_dialog=Mock())
+    transport = SimpleNamespace(close=Mock(), sendto=Mock())
+    call = Call(bridge, invite, ('127.0.0.1', 5060), ('127.0.0.1', 10000), 0, 10002,
+                transport, SimpleNamespace(call=None))
+    bridge.calls['test'] = call
+    call.ws = SimpleNamespace(send=AsyncMock())
+    call.outgoing.extend(b'a' * 320)
+    player = asyncio.create_task(call.play_audio())
+    await call.handle_tools({'functionCalls': [{'id': '1', 'name': 'end_call', 'args': {}}]})
+    assert call.pending_hangup
+    assert 'ending_call' in call.ws.send.await_args.args[0]
+    assert not bridge.end_dialog.called
+    call.farewell_complete = True
+    await asyncio.wait_for(call.hangup_task, 2)
+    player.cancel()
+    await asyncio.gather(player, return_exceptions=True)
+    assert transport.sendto.call_count == 2
+    bridge.end_dialog.assert_called_once_with(call)
+    transport.close.assert_called_once()
+    assert not bridge.calls
