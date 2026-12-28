@@ -57,10 +57,18 @@ function deriveCatalogFilters(cards: Card[]): CatalogFilters {
   }
 }
 
+function createSessionId(): string {
+  const bytes = crypto.getRandomValues(new Uint8Array(16))
+  bytes[6] = (bytes[6] & 0x0f) | 0x40
+  bytes[8] = (bytes[8] & 0x3f) | 0x80
+  const hex = Array.from(bytes, (byte) => byte.toString(16).padStart(2, '0')).join('')
+  return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`
+}
+
 function getOrCreateSessionId(): string {
   let id = localStorage.getItem(SESSION_KEY)
   if (!id) {
-    id = crypto.randomUUID()
+    id = createSessionId()
     localStorage.setItem(SESSION_KEY, id)
   }
   return id
@@ -345,7 +353,7 @@ export default function ConciergeChat({
 
   const startNew = () => {
     if (sending || voiceState !== 'idle') return
-    const id = crypto.randomUUID()
+    const id = createSessionId()
     localStorage.setItem(SESSION_KEY, id)
     setSessionId(id)
     setMessages([])
