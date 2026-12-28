@@ -18,29 +18,31 @@ from ..repositories import ScopedLeadRepo
 
 router = APIRouter(prefix="/internal", tags=["internal"])
 
-# Arabic (including common Iraqi variants) and Sorani aliases of catalog labels.
+# Arabic, Sorani, and Persian aliases of catalog labels.
 _ALIASES = {
     "cantori": ("كانتوري", "کانتۆری"), "creo": ("كريو", "کریۆ"),
     "faer ambienti": ("فاير", "فائر", "فایەر"),
     "frigerio": ("فريجيريو", "فريجريو", "فریجیریۆ"),
     "vittoria frigerio": ("فيتوريا فريجيريو", "ڤیتۆریا فریجیریۆ"),
-    "lube": ("لوبي", "لوبە"), "skema": ("سكيما", "سکێما"),
+    "lube": ("لوبي", "لوبە", "لوبه"), "skema": ("سكيما", "سکێما"),
     "classic": ("كلاسيك", "كلاسيكي", "کلاسیکی"),
-    "modern": ("مودرن", "حديث", "حديثة", "عصري", "عصرية", "مۆدێرن"),
+    "modern": ("مدرن", "مودرن", "حديث", "حديثة", "عصري", "عصرية", "مۆدێرن"),
     "minimal": ("مينيمال", "بسيط", "بسيطة", "مینیمال"),
     "bedroom": ("غرفة نوم", "غرف نوم", "ژووری نوستن"),
     "flooring": ("ارضيات", "أرضيات", "کەفپۆش"),
-    "kitchen": ("مطبخ", "مطابخ", "چێشتخانە"),
+    "kitchen": ("آشپزخانه", "مطبخ", "مطابخ", "چێشتخانە"),
     "living": ("غرفة معيشة", "صالة", "ژووری دانیشتن"),
     "outdoor": ("خارجي", "خارجية", "دەرەوە"),
-    "wardrobe": ("خزانة", "دولاب", "کەمدان"),
+    "wardrobe": ("کمد", "خزانة", "دولاب", "کەمدان"),
 }
 _STYLE = {
+    "fa": {"classic": "کلاسیک", "minimal": "مینیمال", "modern": "مدرن"},
     "en": {"classic": "classic", "minimal": "minimal", "modern": "modern"},
     "ar": {"classic": "الكلاسيكي", "minimal": "البسيط", "modern": "الحديث"},
     "ku": {"classic": "کلاسیکی", "minimal": "مینیمال", "modern": "مۆدێرن"},
 }
 _OVERVIEW = {
+    "چه برندهایی دارید", "چه برند و سبک هایی دارید", "برندها", "کاتالوگ",
     "overview", "general overview", "brands", "styles", "catalog", "what brands and styles do you have",
     "ما هي العلامات التجارية والأنماط المتوفرة", "ما هي العلامات التجارية المتوفرة", "ما هي الأنماط المتوفرة",
     "شنو الماركات والستايلات عندكم", "شنو الماركات عندكم", "شنو عدكم ماركات", "الماركات", "العلامات التجارية", "الانماط",
@@ -69,7 +71,8 @@ def _response(rows, limit: int, overview: bool, lang: str):
     if not overview:
         brands, styles, categories = brands[:limit], styles[:limit], categories[:limit]
     if not rows:
-        summary = {"en": "No matching catalog categories were found.",
+        summary = {"fa": "نتیجه‌ای در دسته‌های کاتالوگ پیدا نشد.",
+                   "en": "No matching catalog categories were found.",
                    "ar": "لم نعثر على نتائج مطابقة في فئات الكتالوج.",
                    "ku": "هیچ ئەنجامێکی گونجاو لە کاتەلۆگدا نەدۆزرایەوە."}[lang]
     else:
@@ -80,6 +83,9 @@ def _response(rows, limit: int, overview: bool, lang: str):
         if lang == "en":
             parts = (["Brands include " + shown_brands + (" and others" if more else "")] if brands else []) + (["styles include " + shown_styles] if styles else [])
             summary = "; ".join(parts) + "." if parts else "Catalog categories are available."
+        elif lang == "fa":
+            parts = (["برندها شامل " + shown_brands + (" و برندهای دیگر" if more else "")] if brands else []) + (["سبک‌ها شامل " + shown_styles] if styles else [])
+            summary = "، ".join(parts) + "." if parts else "دسته‌های کاتالوگ در دسترس هستند."
         elif lang == "ar":
             parts = (["من العلامات التجارية " + shown_brands + (" وغيرها" if more else "")] if brands else []) + (["ومن الأنماط " + shown_styles] if styles else [])
             summary = "، ".join(parts) + "." if parts else "تتوفر فئات في الكتالوج."
@@ -100,7 +106,7 @@ def require_internal_access(request: Request, x_internal_api_key: str = Header(d
 
 @router.get("/catalog/search", dependencies=[Depends(require_internal_access)])
 async def search_catalog(q: str = "", limit: int = Query(default=3, ge=1),
-                         lang: Literal["en", "ar", "ku"] = "en", db: Session = Depends(get_db)):
+                         lang: Literal["en", "ar", "ku", "fa"] = "en", db: Session = Depends(get_db)):
     rows = db.execute(select(CatalogItem.brand, CatalogItem.style, CatalogItem.category).distinct()).all()
     query = _normalize(q)
     overview = not query or query in {_normalize(x) for x in _OVERVIEW}
@@ -148,7 +154,7 @@ class PhoneLeadRequest(BaseModel):
     interest: str | None = Field(default=None, max_length=200)
     preferred_style: str | None = Field(default=None, max_length=40)
     city: str | None = Field(default=None, max_length=60)
-    lang: Literal["en", "ar", "ku"] = "en"
+    lang: Literal["en", "ar", "ku", "fa"] = "en"
     call_id: UUID | None = None
 
     @field_validator("phone")
@@ -160,6 +166,7 @@ class PhoneLeadRequest(BaseModel):
 
 
 _CONFIRMATION = {
+    "fa": "اطلاعات شما برای پیگیری ثبت شد.",
     "en": "Your details have been saved for follow-up.",
     "ar": "تم حفظ بياناتك للمتابعة.",
     "ku": "زانیارییەکانت بۆ پەیوەندی داهاتوو تۆمار کرا.",

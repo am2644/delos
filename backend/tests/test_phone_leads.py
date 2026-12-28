@@ -11,6 +11,7 @@ HEADERS = {'X-Internal-Api-Key': 'test-key'}
 PAYLOAD = {'customer_name': 'Nadia Test', 'phone': '+964 750 123 4567',
            'interest': 'LUBE kitchens', 'preferred_style': 'Modern', 'city': 'Erbil'}
 CONFIRMATIONS = {
+    'fa': 'اطلاعات شما برای پیگیری ثبت شد.',
     'en': 'Your details have been saved for follow-up.',
     'ar': 'تم حفظ بياناتك للمتابعة.',
     'ku': 'زانیارییەکانت بۆ پەیوەندی داهاتوو تۆمار کرا.',
@@ -37,7 +38,7 @@ def test_phone_lead_validation(client, settings_env, payload):
     assert client.post('/api/internal/leads', json=payload, headers=HEADERS).status_code == 422
 
 
-@pytest.mark.parametrize('lang', ['en', 'ar', 'ku'])
+@pytest.mark.parametrize('lang', ['en', 'ar', 'ku', 'fa'])
 def test_phone_lead_in_admin_listing(client, settings_env, lang):
     settings_env(VOICE_INTERNAL_API_KEY='test-key')
     call_id = str(uuid4())
@@ -76,7 +77,7 @@ async def test_phone_tool_forwarding_and_fallbacks(monkeypatch):
             raise httpx.ConnectError('offline')
     monkeypatch.setattr(tools.httpx, 'AsyncClient', FakeClient)
     monkeypatch.setenv('VOICE_INTERNAL_API_KEY', 'test-key')
-    for lang in ('en', 'ar', 'ku'):
+    for lang in ('en', 'ar', 'ku', 'fa'):
         result = await tools.save_customer_lead_for_voice('Nadia', '+9647501234567', lang=lang, call_id='7beabcb2-a6f6-4603-8c28-a1cd394db443')
         assert result == {'saved': False, 'spoken_confirmation': tools._LEAD_FALLBACK[lang]}
         assert calls[-1][1]['lang'] == lang and calls[-1][1]['call_id']

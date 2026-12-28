@@ -4,6 +4,7 @@ import os
 import httpx
 
 _FALLBACK = {
+    "fa": "کاتالوگ در حال حاضر در دسترس نیست. لطفاً بعداً دوباره تلاش کنید.",
     "en": "The catalog is unavailable right now. Please try again later.",
     "ar": "الكتالوج غير متاح حالياً. يرجى المحاولة لاحقاً.",
     "ku": "کاتەلۆگ لە ئێستادا بەردەست نییە. تکایە دواتر دووبارە هەوڵ بدەرەوە.",
@@ -30,6 +31,7 @@ async def search_catalog_for_voice(query: str, limit: int = 3, lang: str = "en")
         return {"brands": [], "styles": [], "categories": [], "spoken_summary": _FALLBACK[lang]}
 
 _LEAD_FALLBACK = {
+    "fa": "نتوانستم ثبت اطلاعات شما را تأیید کنم. لطفاً دوباره تلاش کنید.",
     "en": "I could not confirm that your details were saved. Please try again.",
     "ar": "لم أتمكن من تأكيد حفظ بياناتك. يرجى المحاولة مرة أخرى.",
     "ku": "نەم توانی دڵنیابم کە زانیارییەکانت تۆمار کراون. تکایە دووبارە هەوڵ بدەرەوە.",

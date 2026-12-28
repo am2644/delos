@@ -7,6 +7,7 @@ HEADERS = {'X-Internal-Api-Key': 'test-key'}
 
 @pytest.mark.parametrize('lang,query,summary_prefix', [
     ('en', '', 'Brands include '),
+    ('fa', 'چه برندهایی دارید', 'برندها شامل '),
     ('ar', 'شنو الماركات والستايلات عندكم', 'من العلامات التجارية '),
     ('ku', 'چ براند و ستایلێکتان هەیە', 'لە براندەکان '),
 ])
@@ -23,6 +24,7 @@ def test_overview_and_output_scope(client, settings_env, sample_catalog, lang, q
 
 @pytest.mark.parametrize('lang,query,field,expected', [
     ('en', 'LUBE', 'brands', 'LUBE'),
+    ('fa', 'آشپزخانه مدرن', 'styles', 'Modern'),
     ('ar', 'أريد أسلوب كلاسيكي', 'styles', 'Classic'),
     ('ar', 'شنو عدكم من لوبي', 'brands', 'LUBE'),
     ('ku', 'ستایلی مۆدێرن', 'styles', 'Modern'),
@@ -36,6 +38,7 @@ def test_localized_matches(client, settings_env, sample_catalog, lang, query, fi
 
 @pytest.mark.parametrize('lang,expected', [
     ('en', 'No matching catalog categories were found.'),
+    ('fa', 'نتیجه‌ای در دسته‌های کاتالوگ پیدا نشد.'),
     ('ar', 'لم نعثر على نتائج مطابقة في فئات الكتالوج.'),
     ('ku', 'هیچ ئەنجامێکی گونجاو لە کاتەلۆگدا نەدۆزرایەوە.'),
 ])
@@ -84,7 +87,7 @@ async def test_voice_helper_forwards_language_and_localizes_fallback(monkeypatch
             captured.update(params)
             raise httpx.ConnectError('offline')
     monkeypatch.setattr(tools.httpx, 'AsyncClient', FakeClient)
-    for lang in ('en', 'ar', 'ku'):
+    for lang in ('en', 'ar', 'ku', 'fa'):
         result = await tools.search_catalog_for_voice('test', lang=lang)
         assert captured['lang'] == lang
         assert result['spoken_summary'] == tools._FALLBACK[lang]

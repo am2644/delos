@@ -18,7 +18,7 @@ from .tools import get_voice_knowledge, save_customer_lead_for_voice, search_cat
 
 log = logging.getLogger('concierge.voice')
 LIVE_URL = 'wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent'
-LANG = {'type': 'STRING', 'enum': ['en', 'ar', 'ku']}
+LANG = {'type': 'STRING', 'enum': ['en', 'ar', 'ku', 'fa']}
 STRING = {'type': 'STRING'}
 TOOLS = [{'functionDeclarations': [
     {'name': 'search_catalog_for_voice', 'description': 'Search the catalog for a caller.',
@@ -64,7 +64,7 @@ def setup_message(model: str, caller_id: str | None = None, knowledge: dict | No
 
 async def invoke_tool(name: str, args: dict, call_id: str) -> dict:
     lang = args.get('lang', 'en')
-    lang = lang if lang in ('en', 'ar', 'ku') else 'en'
+    lang = lang if lang in ('en', 'ar', 'ku', 'fa') else 'en'
     if name == 'search_catalog_for_voice':
         return await search_catalog_for_voice(str(args.get('query', '')), lang=lang)
     if name == 'save_customer_lead_for_voice':
@@ -264,7 +264,7 @@ class Call:
                     raise RuntimeError('Gemini setup did not complete')
                 log.info('Gemini Live session ready')
                 await ws.send(json.dumps({'clientContent': {'turns': [{'role': 'user', 'parts': [
-                    {'text': 'Greet the caller briefly in English and invite them to speak in English, Arabic, or Sorani Kurdish.'}]}], 'turnComplete': True}}))
+                    {'text': 'Greet the caller briefly in English and invite them to speak in English, Arabic, Sorani Kurdish, or Persian.'}]}], 'turnComplete': True}}))
                 workers = [asyncio.create_task(self.send_audio()), asyncio.create_task(self.play_audio()),
                            asyncio.create_task(self.watch_inactivity())]
                 await self.receive()
