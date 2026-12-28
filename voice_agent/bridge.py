@@ -14,7 +14,7 @@ import websockets
 from .audio import AudioConverter, make_rtp, parse_rtp
 from .prompts import VOICE_SYSTEM_PROMPT
 from .sip import caller_number, digest_authorization, parse_sdp, parse_sip
-from .tools import save_customer_lead_for_voice, search_catalog_for_voice
+from .tools import get_voice_knowledge, save_customer_lead_for_voice, search_catalog_for_voice
 
 log = logging.getLogger('concierge.voice')
 LIVE_URL = 'wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent'
@@ -47,8 +47,12 @@ def to_tag(value):
     return match.group(1) if match else None
 
 
-def setup_message(model: str, caller_id: str | None = None) -> dict:
+def setup_message(model: str, caller_id: str | None = None, knowledge: dict | None = None) -> dict:
     prompt = VOICE_SYSTEM_PROMPT
+    if knowledge:
+        prompt += "\nShared backend facts (use only relevant details; speak them concisely): " + json.dumps(knowledge, ensure_ascii=False)
+    else:
+        prompt += "\nCompany facts are unavailable; do not guess addresses, hours, or other facts.\n"
     if caller_id:
         prompt += (f'\nThe carrier supplied this unverified caller ID: {caller_id}. '
                    'If follow-up is requested, ask whether this is the best callback number; '
@@ -254,7 +258,7 @@ class Call:
             async with websockets.connect(LIVE_URL, additional_headers={'x-goog-api-key': self.bridge.gemini_key},
                                           open_timeout=15, close_timeout=3, max_size=2**22) as ws:
                 self.ws = ws
-                await ws.send(json.dumps(setup_message(self.bridge.model, self.caller_id)))
+                await ws.send(json.dumps(setup_message(self.bridge.model, self.caller_id, await get_voice_knowledge())))
                 setup = json.loads(await asyncio.wait_for(ws.recv(), 15))
                 if 'setupComplete' not in setup:
                     raise RuntimeError('Gemini setup did not complete')

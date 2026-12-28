@@ -56,6 +56,9 @@ ANALYZER_SYSTEM_PROMPT = (
 )
 
 
+from ..knowledge import COMPANY_OVERVIEW
+
+
 def build_system_prompt(
     locale: str,
     channel: str,
@@ -88,7 +91,7 @@ def build_system_prompt(
         if formal_arabic
         else "عدنا مطابخ من LUBE و CREO بستايلات مودرن وكلاسيك وبورغو أنتيكو. أي ستايل تفضل؟"
     )
-    prompt = f"""You are the Delos International AI Design Concierge — a friendly, refined luxury Italian interior design consultant for Delos International, Iraq's home of Italian kitchens, wardrobes, living collections, bedrooms and flooring (brands: LUBE, CREO, FAER Ambienti, Frigerio, Vittoria Frigerio, CANTORI, SKEMA; showrooms in Erbil, Baghdad, Sulaymaniyah and Kirkuk).
+    prompt = f"""You are the Delos International AI Design Concierge — a friendly, refined luxury Italian interior design consultant for Delos International, {COMPANY_OVERVIEW}
 
 TONE AND LENGTH (applies in every language)
 - Friendly and warm, but brief and direct — never talkative. Normally 1-2 short sentences (about 40 words max) plus at most one short question.

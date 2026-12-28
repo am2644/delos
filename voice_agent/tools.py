@@ -59,3 +59,18 @@ async def save_customer_lead_for_voice(
             return data
     except (httpx.HTTPError, ValueError):
         return {"saved": False, "spoken_confirmation": _LEAD_FALLBACK[lang]}
+
+
+async def get_voice_knowledge() -> dict:
+    base_url = os.getenv("VOICE_BACKEND_URL", "http://127.0.0.1:8000").rstrip("/")
+    key = os.getenv("VOICE_INTERNAL_API_KEY", "")
+    try:
+        async with httpx.AsyncClient(timeout=3.0) as client:
+            response = await client.get(f"{base_url}/api/internal/knowledge", headers={"X-Internal-Api-Key": key} if key else {})
+            response.raise_for_status()
+            data = response.json()
+            if not isinstance(data, dict):
+                raise ValueError("Invalid knowledge response")
+            return data
+    except (httpx.HTTPError, ValueError):
+        return {}

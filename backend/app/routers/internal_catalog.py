@@ -12,7 +12,8 @@ from sqlalchemy.orm import Session
 
 from ..config import get_settings
 from ..database import get_db
-from ..models import CatalogItem
+from ..models import CatalogItem, FAQ, Showroom
+from ..knowledge import COMPANY_OVERVIEW
 from ..repositories import ScopedLeadRepo
 
 router = APIRouter(prefix="/internal", tags=["internal"])
@@ -118,6 +119,25 @@ async def search_catalog(q: str = "", limit: int = Query(default=3, ge=1),
             filters.append((index, {label for length, label in candidates if length == longest}))
     matched = [row for row in rows if all(row[index] in labels for index, labels in filters)] if filters else []
     return _response(matched, min(limit, 5), False, lang)
+
+
+@router.get("/faqs", dependencies=[Depends(require_internal_access)])
+def active_faqs(db: Session = Depends(get_db)):
+    return [{"key": f.key, "answer_en": f.answer_en, "answer_ar_msa": f.answer_ar_msa,
+             "answer_ar_iraqi": f.answer_ar_iraqi, "answer_ku": f.answer_ku}
+            for f in db.scalars(select(FAQ).where(FAQ.is_active.is_(True)).order_by(FAQ.key))]
+
+
+@router.get("/knowledge", dependencies=[Depends(require_internal_access)])
+def voice_knowledge(db: Session = Depends(get_db)):
+    from ..services.agent_service import STRINGS
+    heritage = [v["en"] for k, v in STRINGS.items() if k.startswith("heritage_")]
+    branches = [{"city": b.city, "address": b.address, "hours": b.working_hours,
+                 "phone": b.phone, "whatsapp": b.whatsapp_number}
+                for b in db.scalars(select(Showroom).order_by(Showroom.id))]
+    return {"company": COMPANY_OVERVIEW, "heritage": heritage, "showrooms": branches,
+            "services": "Design consultations, site survey, 3D design and individually tailored quotations; no online list prices.",
+            "faqs": active_faqs(db)}
 
 
 class PhoneLeadRequest(BaseModel):

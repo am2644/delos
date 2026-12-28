@@ -3,7 +3,7 @@
 This standalone service accepts one SIP call at a time and connects PCMU or
 PCMA audio to Gemini Live. It uses the existing internal catalog and lead APIs;
 the web chat remains independent. The voice instructions support English,
-Modern Standard Arabic, and Sorani Kurdish. The bridge gives every call a UUID
+Iraqi Arabic by default (or formal Arabic on request), and Sorani Kurdish. The bridge gives every call a UUID
 and reuses it for lead updates.
 For follow-up requests, the bridge supplies a usable, non-private SIP caller ID
 to Gemini as an unverified callback number. The agent asks the caller to confirm

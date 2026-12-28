@@ -48,6 +48,16 @@ class Showroom(Base):
     lng: Mapped[float] = mapped_column(Float)
 
 
+class FAQ(Base):
+    __tablename__ = "faqs"
+    key: Mapped[str] = mapped_column(String(80), primary_key=True)
+    answer_en: Mapped[str] = mapped_column(Text)
+    answer_ar_msa: Mapped[str] = mapped_column(Text)
+    answer_ar_iraqi: Mapped[str] = mapped_column(Text)
+    answer_ku: Mapped[str] = mapped_column(Text)
+    is_active: Mapped[bool] = mapped_column(Boolean, default=False)
+
+
 class Lead(Base):
     __tablename__ = "leads"
 
