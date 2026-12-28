@@ -74,7 +74,7 @@ async def test_lead_tool_reuses_call_id(monkeypatch):
 def test_live_setup_includes_expected_tools():
     setup = setup_message('gemini-live-1')['setup']
     assert setup['model'] == 'models/gemini-live-1'
-    assert 'Persian' in setup['systemInstruction']['parts'][0]['text']
+    assert 'Tehran Persian' in setup['systemInstruction']['parts'][0]['text']
     for tool in setup['tools'][0]['functionDeclarations'][:2]:
         assert 'fa' in tool['parameters']['properties']['lang']['enum']
     assert {t['name'] for t in setup['tools'][0]['functionDeclarations']} == {'search_catalog_for_voice', 'save_customer_lead_for_voice', 'end_call'}
